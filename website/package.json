@@ -1,0 +1,44 @@
+{
+  "name": "saas-landing",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "check": "ultracite check",
+    "fix": "ultracite fix"
+  },
+  "dependencies": {
+    "@next/swc-win32-x64-msvc": "16.5.3",
+    "@radix-ui/react-slot": "latest",
+    "class-variance-authority": "latest",
+    "clsx": "latest",
+    "framer-motion": "latest",
+    "lucide-react": "latest",
+    "next": "^16.5.3",
+    "react": "latest",
+    "react-dom": "latest",
+    "tailwind-merge": "latest"
+  },
+  "devDependencies": {
+    "@shadcn/lint": "^0.2.3",
+    "@tailwindcss/postcss": "4.3.3",
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "oxfmt": "^0.74.0",
+    "oxlint": "^1.89.0",
+    "oxlint-plugin-react-doctor": "^0.9.18",
+    "postcss": "latest",
+    "tailwindcss": "4.3.3",
+    "tw-animate-css": "latest",
+    "typescript": "latest",
+    "ultracite": "8.1.0"
+  },
+  "packageManager": "bun@1.4.4",
+  "trustedDependencies": [
+    "unrs-resolver"
+  ]
+}
