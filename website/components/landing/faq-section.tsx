@@ -40,7 +40,7 @@ export default function FaqSection() {
           <div className="text-brand text-xs font-bold tracking-[.12em] uppercase">
             Questions, answered
           </div>
-          <h2 className="mt-5 text-[clamp(2.7rem,4.8vw,4.5rem)] leading-[.98] font-semibold tracking-[-.06em]">
+          <h2 className="mt-5 text-[clamp(2.7rem,4.8vw,4.5rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.06em] lg:leading-[.98]">
             Everything before your first call.
           </h2>
           <p className="text-slate mt-5 max-w-[390px] text-base leading-7">

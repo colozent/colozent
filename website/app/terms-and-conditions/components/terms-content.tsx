@@ -62,7 +62,7 @@ export default function TermsContent() {
             <div className="text-brand text-xs font-bold tracking-[.14em] uppercase">
               Legal
             </div>
-            <h1 className="mt-5 text-[clamp(3.2rem,6vw,5.5rem)] leading-[.9] font-semibold tracking-[-.07em]">
+            <h1 className="mt-5 text-[clamp(3.2rem,6vw,5.5rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.07em] lg:leading-[.9]">
               Terms and conditions
             </h1>
             <p className="text-slate mt-6 text-sm">
@@ -84,7 +84,7 @@ export default function TermsContent() {
                     {String(index + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h2 className="text-xl font-semibold tracking-[-.02em]">
+                    <h2 className="text-xl font-[650] tracking-[-.015em] lg:font-semibold lg:tracking-[-.02em]">
                       {title}
                     </h2>
                     <p className="text-slate mt-4 text-sm leading-7">{text}</p>

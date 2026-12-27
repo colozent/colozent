@@ -79,7 +79,7 @@ export default function BillingSection() {
                 Available balance
               </div>
               <div className="mt-2 flex h-[82px] items-center">
-                <div className="flex items-center text-[clamp(3rem,6vw,5.2rem)] leading-none font-semibold tracking-[-.065em] whitespace-nowrap">
+                <div className="flex items-center text-[clamp(3rem,6vw,5.2rem)] leading-none font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.065em] whitespace-nowrap">
                   <span className="inline-flex h-[1em] items-center leading-none">
                     ₹ 00,000
                   </span>
@@ -117,7 +117,7 @@ export default function BillingSection() {
                 <div className="text-slate text-xs font-bold tracking-[.14em] uppercase">
                   Live usage
                 </div>
-                <h3 className="mt-2 text-2xl font-semibold tracking-[-.03em]">
+                <h3 className="mt-2 text-2xl font-[650] tracking-[-.015em] lg:font-semibold lg:tracking-[-.03em]">
                   Deductions as calls finish
                 </h3>
               </div>

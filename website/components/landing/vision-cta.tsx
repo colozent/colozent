@@ -37,7 +37,7 @@ export default function VisionAndCta() {
           >
             <Radio className="h-6 w-6" />
           </motion.div>
-          <h2 className="mt-8 text-[clamp(2.8rem,6vw,4.9rem)] leading-[.94] font-semibold tracking-[-.068em] text-white">
+          <h2 className="mt-8 text-[clamp(2.8rem,6vw,4.9rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.068em] lg:leading-[.94] text-white">
             Your next customer could call today.
           </h2>
           <p className="mx-auto mt-6 max-w-[610px] text-base leading-7 text-white/65 sm:text-lg">

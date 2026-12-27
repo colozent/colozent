@@ -199,7 +199,7 @@ export default function Header() {
                       <span className="bg-brand-tint text-brand grid h-11 w-11 shrink-0 place-items-center rounded-2xl transition-transform group-hover:scale-105">
                         <Icon className="h-5 w-5" />
                       </span>
-                      <span className="text-midnight-ink ml-4 flex-1 text-[clamp(1.15rem,5vw,1.45rem)] font-semibold tracking-[-.035em]">
+                      <span className="text-midnight-ink ml-4 flex-1 text-[clamp(1.15rem,5vw,1.45rem)] font-[650] tracking-[-.015em] lg:font-semibold lg:tracking-[-.035em]">
                         {item.label}
                       </span>
                       <span className="text-slate mr-3 text-[10px] font-semibold">

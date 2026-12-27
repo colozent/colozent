@@ -176,7 +176,7 @@ export default function Footer() {
             <div className="text-gold-soft text-[10px] font-bold tracking-[.16em] uppercase">
               Start a conversation
             </div>
-            <h3 className="mt-3 max-w-[700px] text-[clamp(1.8rem,3.2vw,3.2rem)] leading-[1.05] font-semibold tracking-[-.05em]">
+            <h3 className="mt-3 max-w-[700px] text-[clamp(1.8rem,3.2vw,3.2rem)] font-bold tracking-[-.025em] leading-[1.05] lg:font-semibold lg:tracking-[-.05em] lg:leading-[1.05]">
               Ready to put an AI voice agent to work?
             </h3>
           </div>

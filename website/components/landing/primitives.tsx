@@ -63,7 +63,7 @@ export const SectionHeading = ({
     <Eyebrow className={cn(align === "center" && "justify-center")}>
       {eyebrow}
     </Eyebrow>
-    <h2 className="text-midnight-ink text-[clamp(2.65rem,4.3vw,4.2rem)] leading-[1.06] font-semibold tracking-[-0.045em]">
+    <h2 className="text-midnight-ink text-[clamp(2.65rem,4.3vw,4.2rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-0.045em] lg:leading-[1.06]">
       {title}
     </h2>
     {body && (

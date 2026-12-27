@@ -203,7 +203,7 @@ export default function ConversationSection() {
   //           <span className="bg-gold-soft h-1.5 w-1.5 rounded-full" />
   //           Real AI call
   //         </Eyebrow>
-  //         <h2 className="max-w-[540px] text-[clamp(2.7rem,4.5vw,4.4rem)] leading-[1.02] font-semibold tracking-[-.055em]">
+  //         <h2 className="max-w-[540px] text-[clamp(2.7rem,4.5vw,4.4rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.055em] lg:leading-[1.02]">
   //           Hear an AI agent handle a real enquiry.
   //         </h2>
   //         <p className="mt-6 max-w-[470px] text-base leading-7 text-white/58 sm:text-lg sm:leading-8">

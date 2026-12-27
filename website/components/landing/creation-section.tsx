@@ -125,7 +125,7 @@ export default function CreationSection() {
                   <BriefcaseBusiness className="h-7 w-7" />
                 </div>
                 <div>
-                  <h3 className="text-2xl font-semibold tracking-[-.03em]">
+                  <h3 className="text-2xl font-[650] tracking-[-.015em] lg:font-semibold lg:tracking-[-.03em]">
                     Outbound sales
                   </h3>
                   <p className="mt-1 text-sm text-white/55">

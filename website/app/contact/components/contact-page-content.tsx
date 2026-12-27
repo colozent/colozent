@@ -24,7 +24,7 @@ export default function ContactPageContent() {
             <div className="text-brand text-xs font-bold tracking-[.14em] uppercase">
               Contact our team
             </div>
-            <h1 className="mt-5 max-w-[650px] text-[clamp(3.5rem,7vw,6.8rem)] leading-[.9] font-semibold tracking-[-.07em]">
+            <h1 className="mt-5 max-w-[650px] text-[clamp(3.5rem,7vw,6.8rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.07em] lg:leading-[.9]">
               Let’s plan your voice agent.
             </h1>
             <p className="text-slate mt-7 max-w-140 text-lg leading-8">

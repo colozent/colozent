@@ -120,7 +120,7 @@ export default function LanguagesIndustries() {
             <div className="text-brand text-xs font-bold tracking-[.14em] uppercase">
               Languages
             </div>
-            <h2 className="mt-4 max-w-[620px] text-[clamp(2.7rem,5vw,4.6rem)] leading-[.95] font-semibold tracking-[-.065em]">
+            <h2 className="mt-4 max-w-[620px] text-[clamp(2.7rem,5vw,4.6rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.065em] lg:leading-[.95]">
               Speak to every caller naturally.
             </h2>
           </motion.div>
@@ -262,7 +262,7 @@ export default function LanguagesIndustries() {
                   transition={{ duration: 0.32 }}
                   className="relative py-9"
                 >
-                  <div className="text-[clamp(2rem,3.4vw,3.7rem)] leading-[1.13] font-semibold tracking-[-.045em] text-white">
+                  <div className="text-[clamp(2rem,3.4vw,3.7rem)] font-bold tracking-[-.025em] leading-[1.13] lg:font-semibold lg:tracking-[-.045em] lg:leading-[1.13] text-white">
                     “{current.greeting}”
                   </div>
                   <div className="mt-5 text-xs text-white/38">

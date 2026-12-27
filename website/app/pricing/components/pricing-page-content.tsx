@@ -51,7 +51,7 @@ export default function PricingPageContent() {
             <div className="text-brand text-xs font-bold tracking-[.14em] uppercase">
               Pricing
             </div>
-            <h1 className="mt-6 text-[clamp(3.7rem,8vw,7.2rem)] leading-[.88] font-semibold tracking-[-.075em]">
+            <h1 className="mt-6 text-[clamp(3.7rem,8vw,7.2rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.075em] lg:leading-[.88]">
               Fund the wallet. Pay as calls run.
             </h1>
             <p className="text-slate mx-auto mt-8 max-w-[690px] text-lg leading-8">
@@ -74,7 +74,7 @@ export default function PricingPageContent() {
                 <div className="text-gold-soft mt-9 text-sm font-semibold">
                   Proposed wallet model
                 </div>
-                <h2 className="mt-3 text-[clamp(2.5rem,5vw,4.5rem)] leading-[.95] font-semibold tracking-[-.06em]">
+                <h2 className="mt-3 text-[clamp(2.5rem,5vw,4.5rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.06em] lg:leading-[.95]">
                   Usage stays visible as it happens.
                 </h2>
                 <p className="mt-5 max-w-[560px] text-sm leading-7 text-white/65">
@@ -134,7 +134,7 @@ export default function PricingPageContent() {
             <div className="text-brand text-xs font-bold tracking-[.14em] uppercase">
               How a call may be priced
             </div>
-            <h2 className="mt-5 text-[clamp(2.8rem,5vw,4.7rem)] leading-[.97] font-semibold tracking-[-.06em]">
+            <h2 className="mt-5 text-[clamp(2.8rem,5vw,4.7rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.06em] lg:leading-[.97]">
               Three cost layers to confirm.
             </h2>
             <p className="text-slate mt-5 text-base leading-7">

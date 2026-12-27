@@ -70,7 +70,7 @@ export default function AboutPageContent() {
             <div className="text-brand text-xs font-bold tracking-[.14em] uppercase">
               About Colozent
             </div>
-            <h1 className="mt-6 text-[clamp(3.7rem,8vw,7.5rem)] leading-[.88] font-semibold tracking-[-.075em]">
+            <h1 className="mt-6 text-[clamp(3.7rem,8vw,7.5rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.075em] lg:leading-[.88]">
               A voice workforce businesses can actually operate.
             </h1>
             <p className="text-slate mx-auto mt-8 max-w-[720px] text-lg leading-8">
@@ -92,7 +92,7 @@ export default function AboutPageContent() {
                 <div className="text-gold-soft text-xs font-bold tracking-[.14em] uppercase">
                   Why we’re building it
                 </div>
-                <h2 className="mt-5 text-[clamp(2.7rem,5vw,4.8rem)] leading-[.96] font-semibold tracking-[-.06em]">
+                <h2 className="mt-5 text-[clamp(2.7rem,5vw,4.8rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.06em] lg:leading-[.96]">
                   Business calls need a better operating layer.
                 </h2>
               </div>
@@ -115,7 +115,7 @@ export default function AboutPageContent() {
               <div className="text-brand text-xs font-bold tracking-[.14em] uppercase">
                 The company behind Colozent
               </div>
-              <h2 className="mt-5 text-[clamp(2.8rem,5vw,4.7rem)] leading-[.79] font-semibold tracking-[-.06em]">
+              <h2 className="mt-5 text-[clamp(2.8rem,5vw,4.7rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.06em] lg:leading-[.79]">
                 Developed by <br />{" "}
                 <span className="text-brand text-[clamp(2.8rem,5vw,3.8rem)]">
                   Colozent Developer Team
@@ -164,7 +164,7 @@ export default function AboutPageContent() {
             <div className="text-brand text-xs font-bold tracking-[.14em] uppercase">
               Product principles
             </div>
-            <h2 className="mt-5 text-[clamp(2.8rem,5vw,4.7rem)] leading-[.97] font-semibold tracking-[-.06em]">
+            <h2 className="mt-5 text-[clamp(2.8rem,5vw,4.7rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.06em] lg:leading-[.97]">
               Clear choices. Useful conversations.
             </h2>
           </div>
@@ -201,7 +201,7 @@ export default function AboutPageContent() {
             <div className="text-brand text-xs font-bold tracking-[.14em] uppercase">
               Build with us
             </div>
-            <h2 className="mt-4 max-w-[760px] text-[clamp(2.5rem,5vw,4.2rem)] leading-[1] font-semibold tracking-[-.055em]">
+            <h2 className="mt-4 max-w-[760px] text-[clamp(2.5rem,5vw,4.2rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.055em] lg:leading-[1]">
               Tell us which calls your business needs to handle.
             </h2>
           </div>

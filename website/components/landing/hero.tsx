@@ -96,7 +96,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.32, duration: 0.8, ease }}
-            className="max-w-[900px] text-[clamp(3rem,6.6vw,6.3rem)] leading-[.91] font-semibold tracking-[-.072em]"
+            className="max-w-[900px] text-[clamp(3rem,6.6vw,6.3rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.072em] lg:leading-[.91]"
           >
             Voice agents for
             <br />
@@ -216,7 +216,7 @@ export default function Hero() {
                         </span>
                         <div>
                           <div className="flex items-center gap-2">
-                            <h3 className="text-lg font-semibold tracking-[-.035em]">
+                            <h3 className="text-lg font-[650] tracking-[-.015em] lg:font-semibold lg:tracking-[-.035em]">
                               Priya
                             </h3>
                             <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
@@ -284,7 +284,7 @@ export default function Hero() {
                   </span>
                   <div className="min-w-0 flex-1">
                     <div className="flex items-center gap-2">
-                      <h3 className="text-base font-semibold tracking-[-.03em]">
+                      <h3 className="text-base font-[650] tracking-[-.015em] lg:font-semibold lg:tracking-[-.03em]">
                         Priya
                       </h3>
                       <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />

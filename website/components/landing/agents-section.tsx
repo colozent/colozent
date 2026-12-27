@@ -103,7 +103,7 @@ export default function VoiceLanguageSection() {
             <div className="text-brand text-xs font-bold tracking-[.14em] uppercase">
               Voices and languages
             </div>
-            <h2 className="mt-4 max-w-[720px] text-[clamp(2.7rem,4.8vw,4.7rem)] leading-[.95] font-semibold tracking-[-.065em]">
+            <h2 className="mt-4 max-w-[720px] text-[clamp(2.7rem,4.8vw,4.7rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.065em] lg:leading-[.95]">
               A familiar voice for every caller.
             </h2>
           </div>
@@ -240,7 +240,7 @@ export default function VoiceLanguageSection() {
                   className="relative py-10"
                 >
                   <MessageCircle className="text-gold-soft mb-6 h-6 w-6" />
-                  <blockquote className="max-w-[780px] text-[clamp(2rem,3.5vw,3.8rem)] leading-[1.12] font-semibold tracking-[-.045em]">
+                  <blockquote className="max-w-[780px] text-[clamp(2rem,3.5vw,3.8rem)] font-bold tracking-[-.025em] leading-[1.12] lg:font-semibold lg:tracking-[-.045em] lg:leading-[1.12]">
                     “{voice.greeting}”
                   </blockquote>
                   <div className="mt-6 flex items-center gap-2 text-xs text-white/40">

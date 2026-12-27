@@ -42,7 +42,7 @@ export default function CampaignSection() {
                   Ready
                 </span>
               </div>
-              <h3 className="mt-9 text-3xl font-semibold tracking-[-.04em]">
+              <h3 className="mt-9 text-3xl font-[650] tracking-[-.015em] lg:font-semibold lg:tracking-[-.04em]">
                 October lead follow-up
               </h3>
               <p className="mt-3 text-sm leading-6 text-white/50">
@@ -80,7 +80,7 @@ export default function CampaignSection() {
                 <div className="text-slate text-xs font-bold tracking-[.14em] uppercase">
                   Campaign progress
                 </div>
-                <h3 className="mt-2 text-2xl font-semibold tracking-[-.03em]">
+                <h3 className="mt-2 text-2xl font-[650] tracking-[-.015em] lg:font-semibold lg:tracking-[-.03em]">
                   Calls in motion
                 </h3>
               </div>
@@ -109,7 +109,7 @@ export default function CampaignSection() {
                   <div className="text-slate text-[10px] font-bold tracking-wider uppercase">
                     {key}
                   </div>
-                  <div className="mt-2 text-2xl font-semibold tracking-[-.04em]">
+                  <div className="mt-2 text-2xl font-[650] tracking-[-.015em] lg:font-semibold lg:tracking-[-.04em]">
                     {val}
                   </div>
                 </div>

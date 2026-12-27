@@ -25,7 +25,7 @@ export default function ProvidersSection() {
             <div className="text-brand-deep text-xs font-bold tracking-[.12em] uppercase">
               Resilient by design
             </div>
-            <h2 className="mt-5 max-w-[650px] text-[clamp(2.7rem,5vw,4.5rem)] leading-[.97] font-semibold tracking-[-.065em]">
+            <h2 className="mt-5 max-w-[650px] text-[clamp(2.7rem,5vw,4.5rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.065em] lg:leading-[.97]">
               Use the AI model your calls need.
             </h2>
             <p className="text-graphite mt-6 max-w-[560px] text-base leading-7 sm:text-lg">
