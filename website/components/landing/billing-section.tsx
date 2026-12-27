@@ -75,7 +75,7 @@ export default function BillingSection() {
                 </span>
               </div>
 
-              <div className="mt-9 text-sm text-white/60">
+              <div className="mt-9 text-sm text-white/78">
                 Available balance
               </div>
               <div className="mt-2 flex h-[82px] items-center">
@@ -92,7 +92,7 @@ export default function BillingSection() {
               <p className="text-sm leading-6 font-semibold text-white">
                 Simple per-minute pricing.
                 <br />
-                <span className="font-normal text-white/60">
+                <span className="font-normal text-white/78">
                   Your wallet updates after every completed call.
                 </span>
               </p>

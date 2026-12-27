@@ -45,7 +45,7 @@ export default function CampaignSection() {
               <h3 className="mt-9 text-3xl font-[650] tracking-[-.015em] lg:font-semibold lg:tracking-[-.04em]">
                 October lead follow-up
               </h3>
-              <p className="mt-3 text-sm leading-6 text-white/50">
+              <p className="mt-3 text-sm leading-6 text-white/70">
                 leads_october.csv
               </p>
               <div className="mt-8 space-y-3">

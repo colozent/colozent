@@ -106,7 +106,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.43, duration: 0.7, ease }}
-            className="mt-7 max-w-[620px] text-base leading-7 text-white/65 sm:text-xl sm:leading-8"
+            className="mt-7 max-w-[620px] text-base leading-7 text-white/82 sm:text-xl sm:leading-8"
           >
             Create multilingual AI agents for inbound calls and outbound
             campaigns. Pay only for the minutes you use.
@@ -221,12 +221,12 @@ export default function Hero() {
                             </h3>
                             <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
                           </div>
-                          <div className="mt-0.5 text-[10px] text-white/60">
+                          <div className="mt-0.5 text-[10px] text-white/78">
                             Hindi · Indian accent
                           </div>
                         </div>
                       </div>
-                      <span className="shrink-0 rounded-full border border-white/12 bg-white/[.08] px-2.5 py-1.5 text-[10px] font-semibold text-white/60">
+                      <span className="shrink-0 rounded-full border border-white/12 bg-white/[.08] px-2.5 py-1.5 text-[10px] font-semibold text-white/78">
                         Appointment agent
                       </span>
                     </div>
@@ -245,7 +245,7 @@ export default function Hero() {
                           transition={{ duration: 0.1 }}
                         />
                       </div>
-                      <span className="w-8 text-right text-[10px] font-semibold text-white/40">
+                      <span className="w-8 text-right text-[10px] font-semibold text-white/78">
                         {formatTime(duration)}
                       </span>
                     </div>
@@ -289,7 +289,7 @@ export default function Hero() {
                       </h3>
                       <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
                     </div>
-                    <div className="mt-1 truncate text-[11px] text-white/60">
+                    <div className="mt-1 truncate text-[11px] text-white/78">
                       Hindi · Indian accent
                     </div>
                   </div>

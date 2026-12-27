@@ -211,7 +211,7 @@ export default function ConversationSection() {
   //           integration requirement, and records the customer’s next step in one
   //           continuous call.
   //         </p>
-  //         <div className="mt-7 inline-flex items-center gap-3 rounded-full border border-white/10 bg-white/[.05] px-4 py-2.5 text-xs font-semibold text-white/60">
+  //         <div className="mt-7 inline-flex items-center gap-3 rounded-full border border-white/10 bg-white/[.05] px-4 py-2.5 text-xs font-semibold text-white/78">
   //           <span className="h-2 w-2 rounded-full bg-emerald-400" />
   //           Real two-way voice recording
   //         </div>
@@ -245,7 +245,7 @@ export default function ConversationSection() {
   //                 <div className="text-sm font-semibold">
   //                   Live AI service enquiry
   //                 </div>
-  //                 <div className="mt-1 flex items-center gap-2 text-[11px] text-white/40">
+  //                 <div className="mt-1 flex items-center gap-2 text-[11px] text-white/78">
   //                   <span>Ashutosh · AI agent</span>
   //                   <span>•</span>
   //                   <span>Customer</span>
@@ -274,7 +274,7 @@ export default function ConversationSection() {
   //                       : {}
   //                   }
   //                   transition={{ duration: 1.4, repeat: Infinity }}
-  //                   className={`relative grid h-16 w-16 place-items-center rounded-full border sm:h-20 sm:w-20 ${agentSpeaking && playing ? 'border-gold-soft/60 bg-brand text-white' : 'border-white/10 bg-white/[.06] text-white/40'}`}
+  //                   className={`relative grid h-16 w-16 place-items-center rounded-full border sm:h-20 sm:w-20 ${agentSpeaking && playing ? 'border-gold-soft/60 bg-brand text-white' : 'border-white/10 bg-white/[.06] text-white/78'}`}
   //                 >
   //                   <Bot className="h-6 w-6 sm:h-7 sm:w-7" />
   //                   {agentSpeaking && playing && (
@@ -289,7 +289,7 @@ export default function ConversationSection() {
   //                 </div>
   //               </div>
   //               <div className="min-w-0">
-  //                 <div className="mb-3 flex items-center justify-center gap-2 text-[9px] font-bold tracking-[.14em] text-white/35 uppercase">
+  //                 <div className="mb-3 flex items-center justify-center gap-2 text-[9px] font-bold tracking-[.14em] text-white/75 uppercase">
   //                   <PhoneCall className="h-3 w-3" />
   //                   {playing
   //                     ? agentSpeaking
@@ -352,7 +352,7 @@ export default function ConversationSection() {
   //                       : {}
   //                   }
   //                   transition={{ duration: 1.4, repeat: Infinity }}
-  //                   className={`relative grid h-16 w-16 place-items-center rounded-full border sm:h-20 sm:w-20 ${!agentSpeaking && playing ? 'border-gold-soft/50 bg-brand-tint text-brand' : 'border-white/10 bg-white/[.06] text-white/40'}`}
+  //                   className={`relative grid h-16 w-16 place-items-center rounded-full border sm:h-20 sm:w-20 ${!agentSpeaking && playing ? 'border-gold-soft/50 bg-brand-tint text-brand' : 'border-white/10 bg-white/[.06] text-white/78'}`}
   //                 >
   //                   <UserRound className="h-6 w-6 sm:h-7 sm:w-7" />
   //                   {!agentSpeaking && playing && (
@@ -362,7 +362,7 @@ export default function ConversationSection() {
   //                   )}
   //                 </motion.div>
   //                 <div className="mt-3 text-xs font-semibold">Customer</div>
-  //                 <div className="mt-1 text-[9px] tracking-[.12em] text-white/35 uppercase">
+  //                 <div className="mt-1 text-[9px] tracking-[.12em] text-white/75 uppercase">
   //                   Caller
   //                 </div>
   //               </div>
@@ -430,7 +430,7 @@ export default function ConversationSection() {
   //                     transition={{ duration: 0.1 }}
   //                   />
   //                 </button>
-  //                 <div className="mt-2 flex justify-between text-[10px] text-white/35">
+  //                 <div className="mt-2 flex justify-between text-[10px] text-white/75">
   //                   <span>{formatTime(currentTime)}</span>
   //                   <span>{formatTime(totalDuration)}</span>
   //                 </div>

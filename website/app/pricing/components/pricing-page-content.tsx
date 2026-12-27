@@ -77,7 +77,7 @@ export default function PricingPageContent() {
                 <h2 className="mt-3 text-[clamp(2.5rem,5vw,4.5rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.06em] lg:leading-[.95]">
                   Usage stays visible as it happens.
                 </h2>
-                <p className="mt-5 max-w-[560px] text-sm leading-7 text-white/65">
+                <p className="mt-5 max-w-[560px] text-sm leading-7 text-white/82">
                   Add funds to a business wallet, see the applicable call rate,
                   and review the deduction after each completed call.
                 </p>

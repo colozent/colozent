@@ -217,7 +217,7 @@ export default function VoiceLanguageSection() {
                     />
                   </span>
                   <div>
-                    <div className="text-[10px] font-bold tracking-[.16em] text-white/40 uppercase">
+                    <div className="text-[10px] font-bold tracking-[.16em] text-white/78 uppercase">
                       Language preview
                     </div>
                     <div className="mt-1 text-sm font-semibold">
@@ -225,7 +225,7 @@ export default function VoiceLanguageSection() {
                     </div>
                   </div>
                 </div>
-                <span className="rounded-full border border-white/10 bg-white/[.06] px-3 py-1.5 text-[10px] font-semibold text-white/55">
+                <span className="rounded-full border border-white/10 bg-white/[.06] px-3 py-1.5 text-[10px] font-semibold text-white/75">
                   {voice.lang}
                 </span>
               </div>
@@ -243,7 +243,7 @@ export default function VoiceLanguageSection() {
                   <blockquote className="max-w-[780px] text-[clamp(2rem,3.5vw,3.8rem)] font-bold tracking-[-.025em] leading-[1.12] lg:font-semibold lg:tracking-[-.045em] lg:leading-[1.12]">
                     “{voice.greeting}”
                   </blockquote>
-                  <div className="mt-6 flex items-center gap-2 text-xs text-white/40">
+                  <div className="mt-6 flex items-center gap-2 text-xs text-white/78">
                     <Sparkles className="text-gold-soft h-3.5 w-3.5" />A
                     natural greeting written in {voice.language}
                   </div>
@@ -253,7 +253,7 @@ export default function VoiceLanguageSection() {
               <div className="relative border-t border-white/10 pt-6">
                 <div className="flex items-center justify-between gap-4">
                   <div>
-                    <div className="text-[10px] font-bold tracking-[.14em] text-white/35 uppercase">
+                    <div className="text-[10px] font-bold tracking-[.14em] text-white/75 uppercase">
                       Selected combination
                     </div>
                     <div className="mt-2 text-sm font-semibold">

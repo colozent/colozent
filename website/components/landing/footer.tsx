@@ -106,7 +106,7 @@ export default function Footer() {
         <div className="relative grid gap-16 pb-10 lg:grid-cols-[1fr_1.35fr] lg:gap-24 lg:pb-12">
           <div>
             <LogoMark dark size="lg" />
-            <p className="mt-7 max-w-[430px] text-base leading-8 text-white/50">
+            <p className="mt-7 max-w-[430px] text-base leading-8 text-white/70">
               AI voice agents for inbound calls, outbound conversations, and
               multilingual business operations.
             </p>
@@ -116,7 +116,7 @@ export default function Footer() {
             >
               <Mail className="text-gold-soft h-4 w-4" />
               info@colozent.com
-              <ArrowUpRight className="h-3.5 w-3.5 text-white/35 transition-all group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white" />
+              <ArrowUpRight className="h-3.5 w-3.5 text-white/75 transition-all group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white" />
             </a>
             <div className="mt-8 flex flex-wrap gap-2.5">
               {socials.map((social) => (
@@ -149,7 +149,7 @@ export default function Footer() {
           <div className="grid grid-cols-2 gap-x-10 gap-y-10 sm:grid-cols-3">
             {groups.map((group) => (
               <div key={group.title}>
-                <div className="text-[11px] font-bold tracking-[.14em] text-white/35 uppercase">
+                <div className="text-[11px] font-bold tracking-[.14em] text-white/75 uppercase">
                   {group.title}
                 </div>
                 <div className="mt-6 space-y-4">
@@ -159,7 +159,7 @@ export default function Footer() {
                       href={href}
                       target={href.startsWith("http") ? "_blank" : undefined}
                       rel={href.startsWith("http") ? "noreferrer" : undefined}
-                      className="group flex w-fit items-center gap-1.5 text-sm text-white/62 transition-colors hover:text-white"
+                      className="group flex w-fit items-center gap-1.5 text-sm text-white/78 transition-colors hover:text-white"
                     >
                       {label}
                       <ArrowUpRight className="h-3 w-3 opacity-0 transition-all group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:opacity-100" />
@@ -191,7 +191,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="relative flex flex-col gap-5 pt-8 text-xs text-white/35 sm:flex-row sm:items-center sm:justify-between">
+        <div className="relative flex flex-col gap-5 pt-8 text-xs text-white/75 sm:flex-row sm:items-center sm:justify-between">
           <span>
             © 2026 Colozent. A product developed by{" "}
             <a

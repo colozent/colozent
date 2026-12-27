@@ -40,7 +40,7 @@ export default function VisionAndCta() {
           <h2 className="mt-8 text-[clamp(2.8rem,6vw,4.9rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.068em] lg:leading-[.94] text-white">
             Your next customer could call today.
           </h2>
-          <p className="mx-auto mt-6 max-w-[610px] text-base leading-7 text-white/65 sm:text-lg">
+          <p className="mx-auto mt-6 max-w-[610px] text-base leading-7 text-white/82 sm:text-lg">
             Create an agent that answers in your business’s voice—or start with
             a premade role.
           </p>

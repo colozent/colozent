@@ -46,7 +46,7 @@
   --font-display: var(--font-sora);
 
   /* type scale */
-  --text-caption: 0.75rem;
+  --text-caption: 0.8125rem;
   --text-caption--line-height: 1.5;
   --text-caption--letter-spacing: 0.1em;
   --text-body-sm: 0.875rem;
@@ -94,8 +94,8 @@
   --gold-tint: #fff4d6;
   --flame: #ff6b3d;
   --midnight-ink: #141011;
-  --graphite: #45403c;
-  --slate: #6f6a66;
+  --graphite: #3f3a36;
+  --slate: #57534e;
   --pure-white: #ffffff;
   --fog: #f6f4f2;
   --mist: #e7e2dd;
@@ -173,6 +173,8 @@
   body {
     @apply bg-background text-foreground antialiased;
     overflow-x: clip;
+    /* professional reading weight: clearly legible at every size */
+    font-weight: 450;
     font-feature-settings:
       'ss01' 1,
       'cv02' 1,
@@ -187,14 +189,6 @@
 
   p {
     text-wrap: pretty;
-    /* slightly heavier body text on small screens stays legible */
-    font-weight: 420;
-  }
-
-  @media (min-width: 640px) {
-    p {
-      font-weight: 400;
-    }
   }
 
   a,
@@ -218,17 +212,17 @@
   }
 }
 
-/* A slightly denser desktop scale keeps complete scenes visible on common
-   1080p displays while staying comfortably readable. */
+/* Desktop type scale: large enough to read comfortably on laptop screens
+   (15px base) and full-size on big displays (16px base). */
 @media (min-width: 1024px) and (max-width: 1599px) {
   html {
-    font-size: 14px;
+    font-size: 15px;
   }
 }
 
 @media (min-width: 1600px) {
   html {
-    font-size: 14.5px;
+    font-size: 16px;
   }
 }
 

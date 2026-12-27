@@ -96,7 +96,7 @@ export default function AboutPageContent() {
                   Business calls need a better operating layer.
                 </h2>
               </div>
-              <p className="max-w-155 text-base leading-8 text-white/60">
+              <p className="max-w-155 text-base leading-8 text-white/78">
                 Phone conversations still carry important customer intent, but
                 traditional automation often makes them harder. Colozent is
                 being designed to let teams define the work clearly, choose how

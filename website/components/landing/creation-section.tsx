@@ -128,7 +128,7 @@ export default function CreationSection() {
                   <h3 className="text-2xl font-[650] tracking-[-.015em] lg:font-semibold lg:tracking-[-.03em]">
                     Outbound sales
                   </h3>
-                  <p className="mt-1 text-sm text-white/55">
+                  <p className="mt-1 text-sm text-white/75">
                     Lead qualification agent
                   </p>
                 </div>
@@ -145,7 +145,7 @@ export default function CreationSection() {
                     key={key}
                     className="flex items-center justify-between border-b border-white/10 py-4 text-sm"
                   >
-                    <span className="text-white/50">{key}</span>
+                    <span className="text-white/70">{key}</span>
                     <span className="font-medium">{value}</span>
                   </div>
                 ))}

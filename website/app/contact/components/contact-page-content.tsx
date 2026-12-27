@@ -79,7 +79,7 @@ export default function ContactPageContent() {
                   <MessageSquare className="h-5 w-5" />
                 </span>
                 <div>
-                  <div className="text-[10px] font-bold tracking-[.15em] text-white/40 uppercase">
+                  <div className="text-[10px] font-bold tracking-[.15em] text-white/78 uppercase">
                     Start a conversation
                   </div>
                   <h2 className="mt-1 text-xl font-semibold">

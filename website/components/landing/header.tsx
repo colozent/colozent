@@ -97,7 +97,7 @@ export default function Header() {
 
         <LogoMark />
 
-        <nav className="text-graphite absolute left-1/2 hidden -translate-x-1/2 items-center gap-0.5 text-sm font-medium lg:flex">
+        <nav className="text-graphite absolute left-1/2 hidden -translate-x-1/2 items-center gap-0.5 text-sm font-semibold lg:flex">
           {links.map((item) => {
             const Icon = item.icon;
             return (
@@ -215,7 +215,7 @@ export default function Header() {
                     <div className="text-sm font-semibold">
                       Ready to plan your voice agent?
                     </div>
-                    <p className="mt-1 text-xs leading-5 text-white/50">
+                    <p className="mt-1 text-xs leading-5 text-white/70">
                       Tell us which calls your business needs to handle.
                     </p>
                   </div>
