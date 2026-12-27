@@ -74,10 +74,19 @@ Audio lives in `public/audio/demo/`:
 Generate real Sarvam samples with your own key (key stays on your machine):
 
 ```bash
-SARVAM_API_KEY=your-key npm run samples:generate
+# 1. put the key in website/.env (gitignored — never commit it)
+echo "SARVAM_API_KEY=your-key" > .env
+
+# 2. generate all 40 script clips + 8 greetings
+npm run samples:generate
+
 # optional: only some languages
-SARVAM_API_KEY=your-key npm run samples:generate -- --only=hi-IN,ta-IN
+npm run samples:generate -- --only=hi-IN,ta-IN
 ```
+
+The script reads `SARVAM_API_KEY` from `.env` automatically (or from the
+shell if you export it). Commit the generated mp3 files afterwards so the
+live site serves them.
 
 Scripts and languages are edited in `content/voice-demo.json` (single source
 for the UI, the JSON-LD-free demo player, and the generator).

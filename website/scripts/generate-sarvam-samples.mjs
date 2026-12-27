@@ -17,7 +17,7 @@
  * If a 400 error mentions invalid speakers, adjust the SPEAKERS map below —
  * the API response lists the valid speaker names for the chosen model.
  */
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -25,6 +25,46 @@ import manifest from "../content/voice-demo.json" with { type: "json" };
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const OUT_DIR = path.join(HERE, "..", "public", "audio", "demo");
+
+/** Reads SARVAM_API_KEY from website/.env (or repo-root .env) if not already
+ *  exported in the shell. The file is gitignored — the key never commits. */
+async function loadEnvFile() {
+  if (process.env.SARVAM_API_KEY) {
+    return;
+  }
+  const candidates = [
+    path.join(HERE, "..", ".env"),
+    path.join(HERE, "..", "..", ".env"),
+  ];
+  for (const file of candidates) {
+    let text;
+    try {
+      text = await readFile(file, "utf8");
+    } catch {
+      continue;
+    }
+    for (const line of text.split(/\r?\n/)) {
+      const match = line.match(/^\s*(?:export\s+)?([A-Z0-9_]+)\s*=\s*(.*)\s*$/);
+      if (!match) {
+        continue;
+      }
+      let value = match[2];
+      if (
+        (value.startsWith('"') && value.endsWith('"')) ||
+        (value.startsWith("'") && value.endsWith("'"))
+      ) {
+        value = value.slice(1, -1);
+      }
+      if (!(match[1] in process.env)) {
+        process.env[match[1]] = value;
+      }
+    }
+    console.log(`Loaded environment from ${file}`);
+    return;
+  }
+}
+
+await loadEnvFile();
 
 const API_KEY = process.env.SARVAM_API_KEY;
 const MODEL = process.env.SARVAM_MODEL || "bulbul:v3";
