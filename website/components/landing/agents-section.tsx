@@ -15,7 +15,7 @@ const voices = [
     language: 'Hindi',
     name: 'Priya',
     native: 'हिंदी',
-    surface: '#eee5ff',
+    surface: '#fdeceb',
   },
   {
     greeting: 'Hello, how can I help you today?',
@@ -24,7 +24,7 @@ const voices = [
     language: 'English',
     name: 'Kabir',
     native: 'English',
-    surface: '#e5edf2',
+    surface: '#f6f1ea',
   },
   {
     greeting: 'வணக்கம், இன்று நான் உங்களுக்கு எப்படி உதவலாம்?',
@@ -42,7 +42,7 @@ const voices = [
     language: 'Marathi',
     name: 'Arjun',
     native: 'मराठी',
-    surface: '#e4edf8',
+    surface: '#fff4d6',
   },
   {
     greeting: 'নমস্কার, আজ আমি আপনাকে কীভাবে সাহায্য করতে পারি?',
@@ -51,7 +51,7 @@ const voices = [
     language: 'Bengali',
     name: 'Nisha',
     native: 'বাংলা',
-    surface: '#e5f1e9',
+    surface: '#f3e9e0',
   },
   {
     greeting: 'નમસ્તે, આજે હું તમને કેવી રીતે મદદ કરી શકું?',
@@ -69,7 +69,7 @@ const voices = [
     language: 'Kannada',
     name: 'Tara',
     native: 'ಕನ್ನಡ',
-    surface: '#f2e2e8',
+    surface: '#fbe3e0',
   },
   {
     greeting: 'నమస్కారం, నేను ఈరోజు మీకు ఎలా సహాయం చేయగలను?',
@@ -78,7 +78,7 @@ const voices = [
     language: 'Telugu',
     name: 'Rohan',
     native: 'తెలుగు',
-    surface: '#e0f0ef',
+    surface: '#f9ead2',
   },
 ];
 
@@ -100,10 +100,10 @@ export default function VoiceLanguageSection() {
           className="grid gap-7 lg:grid-cols-[.9fr_1.1fr] lg:items-end"
         >
           <div>
-            <div className="text-voltage-violet text-xs font-bold tracking-[.14em] uppercase">
+            <div className="text-brand text-xs font-bold tracking-[.14em] uppercase">
               Voices and languages
             </div>
-            <h2 className="mt-4 max-w-[720px] text-[clamp(2.7rem,4.8vw,4.7rem)] leading-[.95] font-semibold tracking-[-.065em]">
+            <h2 className="mt-4 max-w-[720px] text-[clamp(2.7rem,4.8vw,4.7rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.065em] lg:leading-[.95]">
               A familiar voice for every caller.
             </h2>
           </div>
@@ -118,9 +118,9 @@ export default function VoiceLanguageSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ margin: '-70px', once: true }}
           transition={{ duration: 0.65 }}
-          className="bg-muted border-accent relative mt-11 overflow-hidden rounded-[38px] border p-3 shadow-[0_28px_80px_rgba(54,31,79,.08)] sm:p-4"
+          className="bg-muted border-accent relative mt-11 overflow-hidden rounded-[38px] border p-3 shadow-[0_28px_80px_rgba(82,26,26,.08)] sm:p-4"
         >
-          <div className="bg-lavender-field/75 pointer-events-none absolute -top-28 -left-24 h-80 w-80 rounded-full blur-[95px]" />
+          <div className="bg-brand-tint/75 pointer-events-none absolute -top-28 -left-24 h-80 w-80 rounded-full blur-[95px]" />
           <div className="bg-muted/45 pointer-events-none absolute right-[18%] -bottom-40 h-80 w-80 rounded-full blur-[100px]" />
 
           <div className="relative grid gap-3 lg:grid-cols-[.42fr_.58fr]">
@@ -134,7 +134,7 @@ export default function VoiceLanguageSection() {
                     One persona for each language
                   </div>
                 </div>
-                <span className="bg-lavender-field text-voltage-violet grid h-10 w-10 place-items-center rounded-2xl">
+                <span className="bg-brand-tint text-brand grid h-10 w-10 place-items-center rounded-2xl">
                   <Languages className="h-4 w-4" />
                 </span>
               </div>
@@ -151,7 +151,7 @@ export default function VoiceLanguageSection() {
                       className={cn(
                         'group relative flex min-h-[68px] items-center gap-3 overflow-hidden rounded-[19px] border p-2.5 text-left transition-all duration-300',
                         active
-                          ? 'border-lavender-mist bg-white shadow-[0_10px_28px_rgba(95,37,158,.1)]'
+                          ? 'border-gold-soft bg-white shadow-[0_10px_28px_rgba(165,13,18,.1)]'
                           : 'bg-fog/65 hover:border-mist border-transparent hover:bg-white'
                       )}
                     >
@@ -161,7 +161,7 @@ export default function VoiceLanguageSection() {
                       >
                         <Image
                           src={item.image}
-                          alt=""
+                          alt={`${item.name} — ${item.language} AI voice agent persona`}
                           fill
                           className="object-cover object-top mix-blend-multiply"
                           sizes="44px"
@@ -178,7 +178,7 @@ export default function VoiceLanguageSection() {
                       {active && (
                         <motion.span
                           layoutId="voice-language-check"
-                          className="bg-voltage-violet absolute top-2 right-2 grid h-4 w-4 place-items-center rounded-full text-white"
+                          className="bg-brand absolute top-2 right-2 grid h-4 w-4 place-items-center rounded-full text-white"
                         >
                           <Check className="h-2.5 w-2.5" />
                         </motion.span>
@@ -197,9 +197,9 @@ export default function VoiceLanguageSection() {
                   ease: 'easeInOut',
                   repeat: Infinity,
                 }}
-                className="bg-voltage-violet/35 pointer-events-none absolute -top-24 -right-16 h-96 w-96 rounded-full blur-[95px]"
+                className="bg-brand/35 pointer-events-none absolute -top-24 -right-16 h-96 w-96 rounded-full blur-[95px]"
               />
-              <div className="bg-lavender-mist/20 pointer-events-none absolute -bottom-36 left-[5%] h-80 w-80 rounded-full blur-[95px]" />
+              <div className="bg-gold-soft/20 pointer-events-none absolute -bottom-36 left-[5%] h-80 w-80 rounded-full blur-[95px]" />
               <div className="pointer-events-none absolute inset-0 [background-image:radial-gradient(white_1px,transparent_1px)] [background-size:18px_18px] opacity-[.045]" />
 
               <div className="relative flex items-start justify-between gap-4">
@@ -210,14 +210,14 @@ export default function VoiceLanguageSection() {
                   >
                     <Image
                       src={voice.image}
-                      alt=""
+                      alt={`${voice.name} — ${voice.language} AI voice agent persona`}
                       fill
                       className="object-cover object-top mix-blend-multiply"
                       sizes="48px"
                     />
                   </span>
                   <div>
-                    <div className="text-[10px] font-bold tracking-[.16em] text-white/40 uppercase">
+                    <div className="text-[10px] font-bold tracking-[.16em] text-white/78 uppercase">
                       Language preview
                     </div>
                     <div className="mt-1 text-sm font-semibold">
@@ -225,7 +225,7 @@ export default function VoiceLanguageSection() {
                     </div>
                   </div>
                 </div>
-                <span className="rounded-full border border-white/10 bg-white/[.06] px-3 py-1.5 text-[10px] font-semibold text-white/55">
+                <span className="rounded-full border border-white/10 bg-white/[.06] px-3 py-1.5 text-[10px] font-semibold text-white/75">
                   {voice.lang}
                 </span>
               </div>
@@ -239,12 +239,12 @@ export default function VoiceLanguageSection() {
                   transition={{ duration: 0.34 }}
                   className="relative py-10"
                 >
-                  <MessageCircle className="text-lavender-mist mb-6 h-6 w-6" />
-                  <blockquote className="max-w-[780px] text-[clamp(2rem,3.5vw,3.8rem)] leading-[1.12] font-semibold tracking-[-.045em]">
+                  <MessageCircle className="text-gold-soft mb-6 h-6 w-6" />
+                  <blockquote className="max-w-[780px] text-[clamp(2rem,3.5vw,3.8rem)] font-bold tracking-[-.025em] leading-[1.12] lg:font-semibold lg:tracking-[-.045em] lg:leading-[1.12]">
                     “{voice.greeting}”
                   </blockquote>
-                  <div className="mt-6 flex items-center gap-2 text-xs text-white/40">
-                    <Sparkles className="text-lavender-mist h-3.5 w-3.5" />A
+                  <div className="mt-6 flex items-center gap-2 text-xs text-white/78">
+                    <Sparkles className="text-gold-soft h-3.5 w-3.5" />A
                     natural greeting written in {voice.language}
                   </div>
                 </motion.div>
@@ -253,7 +253,7 @@ export default function VoiceLanguageSection() {
               <div className="relative border-t border-white/10 pt-6">
                 <div className="flex items-center justify-between gap-4">
                   <div>
-                    <div className="text-[10px] font-bold tracking-[.14em] text-white/35 uppercase">
+                    <div className="text-[10px] font-bold tracking-[.14em] text-white/75 uppercase">
                       Selected combination
                     </div>
                     <div className="mt-2 text-sm font-semibold">
@@ -271,7 +271,7 @@ export default function VoiceLanguageSection() {
                           ease: 'easeInOut',
                           repeat: Infinity,
                         }}
-                        className="bg-lavender-mist/45 w-1 rounded-full"
+                        className="bg-gold-soft/45 w-1 rounded-full"
                       />
                     ))}
                   </div>

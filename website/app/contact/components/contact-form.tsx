@@ -181,7 +181,7 @@ export default function ContactForm() {
   };
 
   const inputClass = (name: FieldName) =>
-    `mt-2 h-12 w-full rounded-2xl border bg-fog/60 px-4 text-sm outline-none transition focus:bg-white ${errors[name] ? "border-red-400 focus:border-red-500" : "border-mist focus:border-lavender-mist"}`;
+    `mt-2 h-12 w-full rounded-2xl border bg-fog/60 px-4 text-sm outline-none transition focus:bg-white ${errors[name] ? "border-red-400 focus:border-red-500" : "border-mist focus:border-gold-soft"}`;
 
   return (
     <form
@@ -280,7 +280,7 @@ export default function ContactForm() {
             aria-describedby={
               errors.message ? "message-error" : "message-count"
             }
-            className={`mt-2 w-full resize-none rounded-2xl border bg-fog/60 p-4 text-sm leading-6 outline-none transition focus:bg-white ${errors.message ? "border-red-400 focus:border-red-500" : "border-mist focus:border-lavender-mist"}`}
+            className={`mt-2 w-full resize-none rounded-2xl border bg-fog/60 p-4 text-sm leading-6 outline-none transition focus:bg-white ${errors.message ? "border-red-400 focus:border-red-500" : "border-mist focus:border-gold-soft"}`}
           />
           {errors.message ? (
             <span
@@ -310,7 +310,7 @@ export default function ContactForm() {
       <button
         type="submit"
         disabled={submitting}
-        className="group mt-5 inline-flex min-h-12 w-full items-center justify-center gap-3 rounded-full bg-voltage-violet px-6 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-ultra-violet disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0"
+        className="group mt-5 inline-flex min-h-12 w-full items-center justify-center gap-3 rounded-full bg-brand px-6 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-brand-deep disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0"
       >
         {submitting ? (
           <>

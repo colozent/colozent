@@ -40,7 +40,7 @@ export default function PricingPageContent() {
     <main id="top" className="text-midnight-ink bg-white">
       <Header />
       <section className="relative overflow-hidden px-5 pt-36 pb-16 sm:px-8 lg:pt-44">
-        <div className="bg-lavender-field absolute top-24 left-[12%] h-80 w-80 rounded-full blur-[100px]" />
+        <div className="bg-brand-tint absolute top-24 left-[12%] h-80 w-80 rounded-full blur-[100px]" />
         <div className="bg-muted/60 absolute top-28 right-[9%] h-72 w-72 rounded-full blur-[100px]" />
         <div className="relative mx-auto max-w-[1440px]">
           <motion.div
@@ -48,10 +48,10 @@ export default function PricingPageContent() {
             animate={{ opacity: 1, y: 0 }}
             className="mx-auto max-w-[850px] text-center"
           >
-            <div className="text-voltage-violet text-xs font-bold tracking-[.14em] uppercase">
+            <div className="text-brand text-xs font-bold tracking-[.14em] uppercase">
               Pricing
             </div>
-            <h1 className="mt-6 text-[clamp(3.7rem,8vw,7.2rem)] leading-[.88] font-semibold tracking-[-.075em]">
+            <h1 className="mt-6 text-[clamp(3.7rem,8vw,7.2rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.075em] lg:leading-[.88]">
               Fund the wallet. Pay as calls run.
             </h1>
             <p className="text-slate mx-auto mt-8 max-w-[690px] text-lg leading-8">
@@ -64,26 +64,26 @@ export default function PricingPageContent() {
             <motion.div
               initial={{ opacity: 0, x: -20 }}
               animate={{ opacity: 1, x: 0 }}
-              className="bg-voltage-violet relative overflow-hidden rounded-[38px] p-8 text-white sm:p-10"
+              className="bg-brand relative overflow-hidden rounded-[38px] p-8 text-white sm:p-10"
             >
-              <div className="bg-lavender-mist/30 absolute -top-20 -right-20 h-72 w-72 rounded-full blur-[70px]" />
+              <div className="bg-gold-soft/30 absolute -top-20 -right-20 h-72 w-72 rounded-full blur-[70px]" />
               <div className="relative">
                 <span className="grid h-12 w-12 place-items-center rounded-2xl bg-white/15">
                   <WalletCards className="h-5 w-5" />
                 </span>
-                <div className="text-lavender-mist mt-9 text-sm font-semibold">
+                <div className="text-gold-soft mt-9 text-sm font-semibold">
                   Proposed wallet model
                 </div>
-                <h2 className="mt-3 text-[clamp(2.5rem,5vw,4.5rem)] leading-[.95] font-semibold tracking-[-.06em]">
+                <h2 className="mt-3 text-[clamp(2.5rem,5vw,4.5rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.06em] lg:leading-[.95]">
                   Usage stays visible as it happens.
                 </h2>
-                <p className="mt-5 max-w-[560px] text-sm leading-7 text-white/65">
+                <p className="mt-5 max-w-[560px] text-sm leading-7 text-white/82">
                   Add funds to a business wallet, see the applicable call rate,
                   and review the deduction after each completed call.
                 </p>
                 <a
                   href="/contact"
-                  className="group text-voltage-violet mt-8 inline-flex min-h-12 items-center gap-3 rounded-full bg-white px-6 text-sm font-semibold"
+                  className="group text-brand mt-8 inline-flex min-h-12 items-center gap-3 rounded-full bg-white px-6 text-sm font-semibold"
                 >
                   Discuss pricing{' '}
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
@@ -96,7 +96,7 @@ export default function PricingPageContent() {
               className="border-mist rounded-[38px] border bg-white p-8 sm:p-10"
             >
               <div className="flex items-center gap-3">
-                <span className="bg-fog text-voltage-violet grid h-11 w-11 place-items-center rounded-2xl">
+                <span className="bg-fog text-brand grid h-11 w-11 place-items-center rounded-2xl">
                   <BadgeIndianRupee className="h-5 w-5" />
                 </span>
                 <div>
@@ -114,7 +114,7 @@ export default function PricingPageContent() {
                     key={item}
                     className="text-graphite flex items-start gap-3 text-sm"
                   >
-                    <Check className="text-voltage-violet mt-0.5 h-4 w-4 shrink-0" />
+                    <Check className="text-brand mt-0.5 h-4 w-4 shrink-0" />
                     {item}
                   </div>
                 ))}
@@ -131,10 +131,10 @@ export default function PricingPageContent() {
       <section className="px-5 py-16 sm:px-8 lg:py-24">
         <div className="mx-auto max-w-[1440px]">
           <div className="max-w-[720px]">
-            <div className="text-voltage-violet text-xs font-bold tracking-[.14em] uppercase">
+            <div className="text-brand text-xs font-bold tracking-[.14em] uppercase">
               How a call may be priced
             </div>
-            <h2 className="mt-5 text-[clamp(2.8rem,5vw,4.7rem)] leading-[.97] font-semibold tracking-[-.06em]">
+            <h2 className="mt-5 text-[clamp(2.8rem,5vw,4.7rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.06em] lg:leading-[.97]">
               Three cost layers to confirm.
             </h2>
             <p className="text-slate mt-5 text-base leading-7">
@@ -152,7 +152,7 @@ export default function PricingPageContent() {
                 key={item.title}
                 className="border-mist rounded-[28px] border p-7"
               >
-                <div className="text-voltage-violet text-xs font-bold">
+                <div className="text-brand text-xs font-bold">
                   0{index + 1}
                 </div>
                 <h3 className="mt-8 text-xl font-semibold">{item.title}</h3>
@@ -161,7 +161,7 @@ export default function PricingPageContent() {
             ))}
           </div>
           <div className="bg-fog text-graphite mt-5 flex items-center gap-3 rounded-3xl p-5 text-sm">
-            <PhoneCall className="text-voltage-violet h-5 w-5 shrink-0" />
+            <PhoneCall className="text-brand h-5 w-5 shrink-0" />
             Final rates and billing rules will be added after commercial,
             provider, and compliance review.
           </div>

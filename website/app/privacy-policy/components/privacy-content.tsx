@@ -59,32 +59,32 @@ export default function PrivacyContent() {
       <section className="px-5 pt-36 pb-20 sm:px-8 lg:pt-44">
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[.55fr_1.45fr]">
           <aside className="lg:sticky lg:top-32 lg:self-start">
-            <div className="text-voltage-violet text-xs font-bold tracking-[.14em] uppercase">
+            <div className="text-brand text-xs font-bold tracking-[.14em] uppercase">
               Privacy
             </div>
-            <h1 className="mt-5 text-[clamp(3.2rem,6vw,5.5rem)] leading-[.9] font-semibold tracking-[-.07em]">
+            <h1 className="mt-5 text-[clamp(3.2rem,6vw,5.5rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.07em] lg:leading-[.9]">
               Privacy policy
             </h1>
             <p className="text-slate mt-6 text-sm">
               Draft · Last updated 2 October 2026
             </p>
-            <div className="bg-lavender-field text-graphite mt-7 rounded-[22px] p-5 text-xs leading-6">
+            <div className="bg-brand-tint text-graphite mt-7 rounded-[22px] p-5 text-xs leading-6">
               This draft must be aligned with the production data flow,
               providers, retention controls, and applicable law before launch.
             </div>
           </aside>
-          <article className="overflow-hidden rounded-l-[34px] bg-white shadow-[0_24px_70px_rgba(49,29,72,.27)]">
+          <article className="overflow-hidden rounded-l-[34px] bg-white shadow-[0_24px_70px_rgba(30,15,15,.27)]">
             {sections.map(([title, text], index) => (
               <section
                 key={title}
                 className="border-mist border-b p-6 last:border-0 sm:p-8"
               >
                 <div className="flex gap-5">
-                  <span className="text-lavender-mist mt-1 text-xs font-bold">
+                  <span className="text-gold-soft mt-1 text-xs font-bold">
                     {String(index + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h2 className="text-xl font-semibold tracking-[-.02em]">
+                    <h2 className="text-xl font-[650] tracking-[-.015em] lg:font-semibold lg:tracking-[-.02em]">
                       {title}
                     </h2>
                     <p className="text-slate mt-4 text-sm leading-7">{text}</p>

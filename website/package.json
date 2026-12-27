@@ -5,13 +5,13 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "samples:generate": "node scripts/generate-sarvam-samples.mjs",
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "check": "ultracite check",
     "fix": "ultracite fix"
   },
   "dependencies": {
-    "@next/swc-win32-x64-msvc": "16.5.3",
     "@radix-ui/react-slot": "latest",
     "class-variance-authority": "latest",
     "clsx": "latest",

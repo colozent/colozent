@@ -51,7 +51,7 @@ export default function CreationSection() {
               key={step}
               className="flex items-center gap-3 rounded-[18px] bg-white px-4 py-3"
             >
-              <span className="bg-lavender-field text-voltage-violet grid h-7 w-7 place-items-center rounded-full text-[10px] font-bold">
+              <span className="bg-brand-tint text-brand grid h-7 w-7 place-items-center rounded-full text-[10px] font-bold">
                 {step}
               </span>
               <span className="text-midnight-ink text-sm font-semibold">
@@ -62,14 +62,14 @@ export default function CreationSection() {
         </motion.div>
         <motion.div
           variants={reveal}
-          className="border-lavender-mist/20 rounded-featured bg-muted mt-4 grid overflow-hidden border lg:grid-cols-[1.08fr_.92fr]"
+          className="border-gold-soft/20 rounded-featured bg-muted mt-4 grid overflow-hidden border lg:grid-cols-[1.08fr_.92fr]"
         >
           <div className="noise relative min-h-[540px] overflow-hidden p-5 sm:p-9">
-            <div className="bg-voltage-violet/20 absolute top-20 -left-32 h-80 w-80 rounded-full blur-[80px]" />
-            <div className="bg-magenta-spark/20 absolute -right-20 bottom-0 h-72 w-72 rounded-full blur-[90px]" />
-            <div className="relative mx-auto max-w-[560px] rounded-[28px] border border-white/80 bg-white/80 p-4 shadow-[0_24px_70px_rgba(95,37,158,.12)] backdrop-blur-xl sm:p-5">
+            <div className="bg-brand/20 absolute top-20 -left-32 h-80 w-80 rounded-full blur-[80px]" />
+            <div className="bg-gold/20 absolute -right-20 bottom-0 h-72 w-72 rounded-full blur-[90px]" />
+            <div className="relative mx-auto max-w-[560px] rounded-[28px] border border-white/80 bg-white/80 p-4 shadow-[0_24px_70px_rgba(165,13,18,.12)] backdrop-blur-xl sm:p-5">
               <div className="border-mist/70 flex items-center gap-3 border-b pb-4">
-                <div className="bg-voltage-violet grid h-9 w-9 place-items-center rounded-xl text-white">
+                <div className="bg-brand grid h-9 w-9 place-items-center rounded-xl text-white">
                   <Sparkles className="h-4 w-4" />
                 </div>
                 <div>
@@ -85,7 +85,7 @@ export default function CreationSection() {
                 <div className="bg-fog text-graphite max-w-[86%] rounded-2xl rounded-tl-md p-4">
                   What should your new agent help your business with?
                 </div>
-                <div className="bg-voltage-violet ml-auto max-w-[82%] rounded-2xl rounded-tr-md p-4 text-white">
+                <div className="bg-brand ml-auto max-w-[82%] rounded-2xl rounded-tr-md p-4 text-white">
                   Qualify leads for our software business and follow up in Hindi
                   or English.
                 </div>
@@ -94,7 +94,7 @@ export default function CreationSection() {
                   calls brief or explore requirements in detail?
                 </div>
                 <div className="flex gap-2 pl-1">
-                  <button className="border-voltage-violet/25 text-ultra-violet rounded-full border bg-white px-3 py-2 text-xs font-semibold">
+                  <button className="border-brand/25 text-brand-deep rounded-full border bg-white px-3 py-2 text-xs font-semibold">
                     Brief qualification
                   </button>
                   <button className="border-mist text-graphite rounded-full border bg-white px-3 py-2 text-xs font-semibold">
@@ -113,7 +113,7 @@ export default function CreationSection() {
           <div className="bg-midnight-ink relative flex flex-col justify-between p-7 text-white sm:p-10">
             <div>
               <div className="mb-8 flex items-center justify-between">
-                <span className="text-lavender-mist text-xs font-bold tracking-[.14em] uppercase">
+                <span className="text-gold-soft text-xs font-bold tracking-[.14em] uppercase">
                   Agent prepared
                 </span>
                 <span className="rounded-full bg-white/10 px-3 py-1.5 text-xs">
@@ -121,14 +121,14 @@ export default function CreationSection() {
                 </span>
               </div>
               <div className="flex items-center gap-4">
-                <div className="from-voltage-violet to-magenta-spark grid h-16 w-16 place-items-center rounded-2xl bg-gradient-to-br">
+                <div className="from-brand to-gold grid h-16 w-16 place-items-center rounded-2xl bg-gradient-to-br">
                   <BriefcaseBusiness className="h-7 w-7" />
                 </div>
                 <div>
-                  <h3 className="text-2xl font-semibold tracking-[-.03em]">
+                  <h3 className="text-2xl font-[650] tracking-[-.015em] lg:font-semibold lg:tracking-[-.03em]">
                     Outbound sales
                   </h3>
-                  <p className="mt-1 text-sm text-white/55">
+                  <p className="mt-1 text-sm text-white/75">
                     Lead qualification agent
                   </p>
                 </div>
@@ -145,7 +145,7 @@ export default function CreationSection() {
                     key={key}
                     className="flex items-center justify-between border-b border-white/10 py-4 text-sm"
                   >
-                    <span className="text-white/50">{key}</span>
+                    <span className="text-white/70">{key}</span>
                     <span className="font-medium">{value}</span>
                   </div>
                 ))}

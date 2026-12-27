@@ -103,10 +103,10 @@ export default function IndustryTrustSection() {
   //             className="mt-14 grid gap-10 md:grid-cols-[1fr_.75fr] md:items-end"
   //           >
   //             <div>
-  //               <span className="bg-lavender-field text-voltage-violet grid h-14 w-14 place-items-center rounded-2xl">
+  //               <span className="bg-brand-tint text-brand grid h-14 w-14 place-items-center rounded-2xl">
   //                 <Icon className="h-6 w-6" />
   //               </span>
-  //               <h3 className="mt-7 max-w-[550px] text-[clamp(2.5rem,4vw,3.8rem)] leading-[1.04] font-semibold tracking-[-.05em]">
+  //               <h3 className="mt-7 max-w-[550px] text-[clamp(2.5rem,4vw,3.8rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.05em] lg:leading-[1.04]">
   //                 {data.title}
   //               </h3>
   //             </div>
@@ -123,20 +123,20 @@ export default function IndustryTrustSection() {
   //             </div>
   //           </motion.div>
   //         </div>
-  //         <div className="bg-lavender-field flex flex-col justify-between rounded-[36px] p-7 sm:p-10">
+  //         <div className="bg-brand-tint flex flex-col justify-between rounded-[36px] p-7 sm:p-10">
   //           <div className="flex items-start justify-between">
   //             <span className="grid h-12 w-12 place-items-center rounded-2xl bg-white">
-  //               <ShieldCheck className="text-voltage-violet h-5 w-5" />
+  //               <ShieldCheck className="text-brand h-5 w-5" />
   //             </span>
   //             <span className="border-midnight-ink/10 rounded-full border bg-white/50 px-3 py-1.5 text-xs font-semibold">
   //               DLT registered
   //             </span>
   //           </div>
   //           <div className="py-14">
-  //             <div className="text-voltage-violet text-[clamp(4.5rem,9vw,7rem)] leading-none font-semibold tracking-[-.08em]">
+  //             <div className="text-brand text-[clamp(4.5rem,9vw,7rem)] leading-none font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.08em]">
   //               40+
   //             </div>
-  //             <h3 className="mt-3 text-2xl font-semibold tracking-[-.035em]">
+  //             <h3 className="mt-3 text-2xl font-[650] tracking-[-.015em] lg:font-semibold lg:tracking-[-.035em]">
   //               businesses building with Colozent
   //             </h3>
   //             <p className="text-graphite mt-4 max-w-[400px] text-sm leading-6">

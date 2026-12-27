@@ -1,8 +1,12 @@
+import type { Metadata } from "next";
+
 import AboutPageContent from "./components/about-page-content";
 
-export const metadata = {
-  description: "Learn about Colozent and the product we are building.",
-  title: "About Colozent",
+export const metadata: Metadata = {
+  alternates: { canonical: "/about" },
+  description:
+    "Meet Colozent, the team building a multilingual AI voice agent platform for inbound and outbound business calls in 11+ languages.",
+  title: "About — Building Multilingual AI Voice Agents",
 };
 
 export default function AboutPage() {

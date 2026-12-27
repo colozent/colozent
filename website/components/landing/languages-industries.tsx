@@ -117,10 +117,10 @@ export default function LanguagesIndustries() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
-            <div className="text-voltage-violet text-xs font-bold tracking-[.14em] uppercase">
+            <div className="text-brand text-xs font-bold tracking-[.14em] uppercase">
               Languages
             </div>
-            <h2 className="mt-4 max-w-[620px] text-[clamp(2.7rem,5vw,4.6rem)] leading-[.95] font-semibold tracking-[-.065em]">
+            <h2 className="mt-4 max-w-[620px] text-[clamp(2.7rem,5vw,4.6rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.065em] lg:leading-[.95]">
               Speak to every caller naturally.
             </h2>
           </motion.div>
@@ -138,7 +138,7 @@ export default function LanguagesIndustries() {
             </p>
             <a
               href="#final-cta"
-              className="group text-voltage-violet mt-5 inline-flex items-center gap-2 text-sm font-semibold"
+              className="group text-brand mt-5 inline-flex items-center gap-2 text-sm font-semibold"
             >
               Request a language
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
@@ -151,9 +151,9 @@ export default function LanguagesIndustries() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ margin: '-70px', once: true }}
           transition={{ duration: 0.65 }}
-          className="border-accent bg-muted relative mt-11 overflow-hidden rounded-[38px] border p-3 shadow-[0_28px_80px_rgba(54,31,79,.08)] sm:p-4"
+          className="border-accent bg-muted relative mt-11 overflow-hidden rounded-[38px] border p-3 shadow-[0_28px_80px_rgba(82,26,26,.08)] sm:p-4"
         >
-          <div className="bg-lavender-field/75 pointer-events-none absolute -top-32 -left-20 h-80 w-80 rounded-full blur-[90px]" />
+          <div className="bg-brand-tint/75 pointer-events-none absolute -top-32 -left-20 h-80 w-80 rounded-full blur-[90px]" />
           <div className="bg-muted/45 pointer-events-none absolute right-[20%] -bottom-36 h-72 w-72 rounded-full blur-[100px]" />
 
           <div className="relative grid gap-3 lg:grid-cols-[.42fr_.58fr]">
@@ -167,7 +167,7 @@ export default function LanguagesIndustries() {
                     Preview how your agent sounds
                   </div>
                 </div>
-                <span className="bg-lavender-field text-voltage-violet grid h-10 w-10 place-items-center rounded-2xl">
+                <span className="bg-brand-tint text-brand grid h-10 w-10 place-items-center rounded-2xl">
                   <Languages className="h-4 w-4" />
                 </span>
               </div>
@@ -185,7 +185,7 @@ export default function LanguagesIndustries() {
                         'relative flex min-h-14 items-center justify-between overflow-hidden rounded-2xl px-3.5 text-left transition-colors',
                         selected
                           ? 'text-white'
-                          : 'bg-fog/70 text-graphite hover:bg-lavender-field/60'
+                          : 'bg-fog/70 text-graphite hover:bg-brand-tint/60'
                       )}
                     >
                       {selected && (
@@ -206,14 +206,14 @@ export default function LanguagesIndustries() {
                         <span
                           className={cn(
                             'mt-0.5 block truncate text-[11px]',
-                            selected ? 'text-white/55' : 'text-slate'
+                            selected ? 'text-white/75' : 'text-slate'
                           )}
                         >
                           {item.native}
                         </span>
                       </span>
                       {selected && (
-                        <Check className="text-lavender-mist relative h-3.5 w-3.5 shrink-0" />
+                        <Check className="text-gold-soft relative h-3.5 w-3.5 shrink-0" />
                       )}
                     </button>
                   );
@@ -229,18 +229,18 @@ export default function LanguagesIndustries() {
                   ease: 'easeInOut',
                   repeat: Infinity,
                 }}
-                className="bg-voltage-violet/35 pointer-events-none absolute -top-20 -right-16 h-80 w-80 rounded-full blur-[85px]"
+                className="bg-brand/35 pointer-events-none absolute -top-20 -right-16 h-80 w-80 rounded-full blur-[85px]"
               />
-              <div className="bg-lavender-mist/20 pointer-events-none absolute -bottom-28 left-[8%] h-72 w-72 rounded-full blur-[90px]" />
+              <div className="bg-gold-soft/20 pointer-events-none absolute -bottom-28 left-[8%] h-72 w-72 rounded-full blur-[90px]" />
               <div className="pointer-events-none absolute inset-0 [background-image:radial-gradient(white_1px,transparent_1px)] [background-size:18px_18px] opacity-[.045]" />
 
               <div className="relative flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <span className="text-lavender-mist grid h-11 w-11 place-items-center rounded-2xl bg-white/10">
+                  <span className="text-gold-soft grid h-11 w-11 place-items-center rounded-2xl bg-white/10">
                     <Languages className="h-5 w-5" />
                   </span>
                   <div>
-                    <div className="text-[10px] font-bold tracking-[.16em] text-white/40 uppercase">
+                    <div className="text-[10px] font-bold tracking-[.16em] text-white/78 uppercase">
                       Live language preview
                     </div>
                     <div className="mt-1 text-sm font-semibold">
@@ -248,7 +248,7 @@ export default function LanguagesIndustries() {
                     </div>
                   </div>
                 </div>
-                <span className="hidden rounded-full border border-white/10 bg-white/[.06] px-3 py-1.5 text-[10px] font-semibold text-white/55 sm:inline-flex">
+                <span className="hidden rounded-full border border-white/10 bg-white/[.06] px-3 py-1.5 text-[10px] font-semibold text-white/75 sm:inline-flex">
                   {current.lang}
                 </span>
               </div>
@@ -262,10 +262,10 @@ export default function LanguagesIndustries() {
                   transition={{ duration: 0.32 }}
                   className="relative py-9"
                 >
-                  <div className="text-[clamp(2rem,3.4vw,3.7rem)] leading-[1.13] font-semibold tracking-[-.045em] text-white">
+                  <div className="text-[clamp(2rem,3.4vw,3.7rem)] font-bold tracking-[-.025em] leading-[1.13] lg:font-semibold lg:tracking-[-.045em] lg:leading-[1.13] text-white">
                     “{current.greeting}”
                   </div>
-                  <div className="mt-5 text-xs text-white/38">
+                  <div className="mt-5 text-xs text-white/70">
                     A natural greeting in {current.name}
                   </div>
                 </motion.div>
@@ -276,7 +276,7 @@ export default function LanguagesIndustries() {
                   onClick={speak}
                   className="group text-midnight-ink inline-flex min-h-12 shrink-0 items-center justify-center gap-3 rounded-full bg-white px-5 text-sm font-semibold transition-transform hover:-translate-y-0.5"
                 >
-                  <span className="bg-voltage-violet grid h-7 w-7 place-items-center rounded-full text-white">
+                  <span className="bg-brand grid h-7 w-7 place-items-center rounded-full text-white">
                     {playing ? (
                       <Square className="h-3 w-3 fill-current" />
                     ) : (
@@ -303,7 +303,7 @@ export default function LanguagesIndustries() {
                       }}
                       className={cn(
                         'w-0.75 shrink-0 rounded-full',
-                        playing ? 'bg-lavender-mist' : 'bg-white/20'
+                        playing ? 'bg-gold-soft' : 'bg-white/20'
                       )}
                     />
                   ))}

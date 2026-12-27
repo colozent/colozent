@@ -36,16 +36,16 @@ export default function CampaignSection() {
             <div>
               <div className="flex items-center justify-between">
                 <span className="grid h-12 w-12 place-items-center rounded-2xl bg-white/10">
-                  <FileSpreadsheet className="text-lavender-mist h-5 w-5" />
+                  <FileSpreadsheet className="text-gold-soft h-5 w-5" />
                 </span>
                 <span className="rounded-full bg-emerald-400/10 px-3 py-1.5 text-xs font-semibold text-emerald-300">
                   Ready
                 </span>
               </div>
-              <h3 className="mt-9 text-3xl font-semibold tracking-[-.04em]">
+              <h3 className="mt-9 text-3xl font-[650] tracking-[-.015em] lg:font-semibold lg:tracking-[-.04em]">
                 October lead follow-up
               </h3>
-              <p className="mt-3 text-sm leading-6 text-white/50">
+              <p className="mt-3 text-sm leading-6 text-white/70">
                 leads_october.csv
               </p>
               <div className="mt-8 space-y-3">
@@ -80,7 +80,7 @@ export default function CampaignSection() {
                 <div className="text-slate text-xs font-bold tracking-[.14em] uppercase">
                   Campaign progress
                 </div>
-                <h3 className="mt-2 text-2xl font-semibold tracking-[-.03em]">
+                <h3 className="mt-2 text-2xl font-[650] tracking-[-.015em] lg:font-semibold lg:tracking-[-.03em]">
                   Calls in motion
                 </h3>
               </div>
@@ -103,13 +103,13 @@ export default function CampaignSection() {
                   key={key}
                   className={cn(
                     'rounded-2xl p-4',
-                    i === 0 ? 'bg-lavender-field' : 'bg-fog'
+                    i === 0 ? 'bg-brand-tint' : 'bg-fog'
                   )}
                 >
                   <div className="text-slate text-[10px] font-bold tracking-wider uppercase">
                     {key}
                   </div>
-                  <div className="mt-2 text-2xl font-semibold tracking-[-.04em]">
+                  <div className="mt-2 text-2xl font-[650] tracking-[-.015em] lg:font-semibold lg:tracking-[-.04em]">
                     {val}
                   </div>
                 </div>
@@ -127,7 +127,7 @@ export default function CampaignSection() {
                   className="border-mist/80 grid grid-cols-[1fr_auto] items-center gap-3 rounded-2xl border p-3.5 sm:grid-cols-[1fr_100px_60px_70px]"
                 >
                   <div className="flex items-center gap-3">
-                    <span className="bg-fog text-voltage-violet grid h-8 w-8 place-items-center rounded-full text-xs font-bold">
+                    <span className="bg-fog text-brand grid h-8 w-8 place-items-center rounded-full text-xs font-bold">
                       {name[0]}
                     </span>
                     <span className="text-sm font-semibold">{name}</span>
@@ -136,7 +136,7 @@ export default function CampaignSection() {
                     className={cn(
                       'text-right text-xs font-semibold sm:text-left',
                       status === 'On call'
-                        ? 'text-voltage-violet'
+                        ? 'text-brand'
                         : 'text-slate'
                     )}
                   >

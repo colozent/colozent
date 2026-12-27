@@ -23,24 +23,24 @@ export default function VisionAndCta() {
         <motion.div
           animate={{ x: [0, 30, 0], y: [0, 14, 0] }}
           transition={{ duration: 10, repeat: Infinity }}
-          className="bg-voltage-violet/25 absolute top-[-30%] left-[8%] h-96 w-96 rounded-full blur-[90px]"
+          className="bg-brand/25 absolute top-[-30%] left-[8%] h-96 w-96 rounded-full blur-[90px]"
         />
         <motion.div
           animate={{ x: [0, -25, 0] }}
           transition={{ duration: 12, repeat: Infinity }}
-          className="bg-magenta-spark/20 absolute right-[5%] bottom-[-55%] h-96 w-96 rounded-full blur-[100px]"
+          className="bg-gold/20 absolute right-[5%] bottom-[-55%] h-96 w-96 rounded-full blur-[100px]"
         />
         <div className="relative z-10 mx-auto max-w-[790px]">
           <motion.div
             whileHover={{ rotate: 8, scale: 1.05 }}
-            className="text-voltage-violet mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-white shadow-[0_16px_40px_rgba(95,37,158,.15)]"
+            className="text-brand mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-white shadow-[0_16px_40px_rgba(165,13,18,.15)]"
           >
             <Radio className="h-6 w-6" />
           </motion.div>
-          <h2 className="mt-8 text-[clamp(2.8rem,6vw,4.9rem)] leading-[.94] font-semibold tracking-[-.068em] text-white">
+          <h2 className="mt-8 text-[clamp(2.8rem,6vw,4.9rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.068em] lg:leading-[.94] text-white">
             Your next customer could call today.
           </h2>
-          <p className="mx-auto mt-6 max-w-[610px] text-base leading-7 text-white/65 sm:text-lg">
+          <p className="mx-auto mt-6 max-w-[610px] text-base leading-7 text-white/82 sm:text-lg">
             Create an agent that answers in your business’s voice—or start with
             a premade role.
           </p>
@@ -57,7 +57,7 @@ export default function VisionAndCta() {
               (item) => (
                 <span key={item} className="flex items-center gap-2">
                   <span className="grid h-5 w-5 place-items-center rounded-full bg-white">
-                    <Check className="text-voltage-violet h-3 w-3" />
+                    <Check className="text-brand h-3 w-3" />
                   </span>
                   {item}
                 </span>

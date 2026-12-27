@@ -22,19 +22,19 @@ const totalDuration = 157.36;
 //     end: 8.72,
 //     speaker: "agent",
 //     start: 3.72,
-//     text: "Hello, my name is Ashutosh and I am calling from Kriscent Techno Hub. How may I help you today?",
+//     text: "Hello, my name is Ashutosh and I am calling from Colozent. How may I help you today?",
 //   },
 //   {
 //     end: 16.18,
 //     speaker: "caller",
 //     start: 9.16,
-//     text: "Hello Ashutosh, I want to know more about Kriscent Techno Hub and what kind of services your company provides.",
+//     text: "Hello Ashutosh, I want to know more about Colozent and what kind of services your company provides.",
 //   },
 //   {
 //     end: 29.2,
 //     speaker: "agent",
 //     start: 19.08,
-//     text: "Certainly. Kriscent provides web and mobile solutions, UI/UX design, digital marketing, AI and ML solutions, data engineering, consultancy, and more.",
+//     text: "Certainly. Colozent provides web and mobile solutions, UI/UX design, digital marketing, AI and ML solutions, data engineering, consultancy, and more.",
 //   },
 //   {
 //     end: 35.4,
@@ -46,19 +46,19 @@ const totalDuration = 157.36;
 //     end: 45.46,
 //     speaker: "agent",
 //     start: 37.76,
-//     text: "Sure. Kriscent builds AI calling agents for customer support, appointment booking, lead qualification, and business automation tasks.",
+//     text: "Sure. Colozent builds AI calling agents for customer support, appointment booking, lead qualification, and business automation tasks.",
 //   },
 //   {
 //     end: 57.72,
 //     speaker: "caller",
 //     start: 46.46,
-//     text: "I’m planning to develop a product and want to integrate an AI voice agent. Can Kriscent help with the integration and technical support?",
+//     text: "I’m planning to develop a product and want to integrate an AI voice agent. Can Colozent help with the integration and technical support?",
 //   },
 //   {
 //     end: 65.48,
 //     speaker: "agent",
 //     start: 59.66,
-//     text: "Absolutely. Kriscent Techno Hub can assist with AI-agent integration and provide technical support throughout.",
+//     text: "Absolutely. Colozent can assist with AI-agent integration and provide technical support throughout.",
 //   },
 //   {
 //     end: 71.94,
@@ -190,8 +190,8 @@ export default function ConversationSection() {
   // };
   // return (
   //   <section className="bg-midnight-ink relative overflow-hidden px-5 py-16 text-white sm:px-8 sm:py-20">
-  //     <div className="bg-voltage-violet/15 pointer-events-none absolute top-[12%] left-[8%] h-80 w-80 rounded-full blur-[110px]" />
-  //     <div className="bg-lavender-mist/10 pointer-events-none absolute right-[8%] bottom-[-15%] h-96 w-96 rounded-full blur-[120px]" />
+  //     <div className="bg-brand/15 pointer-events-none absolute top-[12%] left-[8%] h-80 w-80 rounded-full blur-[110px]" />
+  //     <div className="bg-gold-soft/10 pointer-events-none absolute right-[8%] bottom-[-15%] h-96 w-96 rounded-full blur-[120px]" />
   //     <div className="relative mx-auto grid max-w-[1440px] items-center gap-10 lg:grid-cols-[.6fr_1.4fr]">
   //       <motion.div
   //         initial={{ opacity: 0, y: 28 }}
@@ -199,11 +199,11 @@ export default function ConversationSection() {
   //         viewport={{ margin: '-100px', once: true }}
   //         transition={{ duration: 0.7, ease }}
   //       >
-  //         <Eyebrow className="text-lavender-mist">
-  //           <span className="bg-lavender-mist h-1.5 w-1.5 rounded-full" />
+  //         <Eyebrow className="text-gold-soft">
+  //           <span className="bg-gold-soft h-1.5 w-1.5 rounded-full" />
   //           Real AI call
   //         </Eyebrow>
-  //         <h2 className="max-w-[540px] text-[clamp(2.7rem,4.5vw,4.4rem)] leading-[1.02] font-semibold tracking-[-.055em]">
+  //         <h2 className="max-w-[540px] text-[clamp(2.7rem,4.5vw,4.4rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.055em] lg:leading-[1.02]">
   //           Hear an AI agent handle a real enquiry.
   //         </h2>
   //         <p className="mt-6 max-w-[470px] text-base leading-7 text-white/58 sm:text-lg sm:leading-8">
@@ -211,7 +211,7 @@ export default function ConversationSection() {
   //           integration requirement, and records the customer’s next step in one
   //           continuous call.
   //         </p>
-  //         <div className="mt-7 inline-flex items-center gap-3 rounded-full border border-white/10 bg-white/[.05] px-4 py-2.5 text-xs font-semibold text-white/60">
+  //         <div className="mt-7 inline-flex items-center gap-3 rounded-full border border-white/10 bg-white/[.05] px-4 py-2.5 text-xs font-semibold text-white/78">
   //           <span className="h-2 w-2 rounded-full bg-emerald-400" />
   //           Real two-way voice recording
   //         </div>
@@ -238,14 +238,14 @@ export default function ConversationSection() {
   //         <div className="bg-midnight-ink/65 overflow-hidden rounded-[26px] border border-white/[.08]">
   //           <div className="flex flex-col gap-4 border-b border-white/10 p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
   //             <div className="flex items-center gap-3">
-  //               <span className="bg-voltage-violet grid h-11 w-11 place-items-center rounded-2xl text-white">
+  //               <span className="bg-brand grid h-11 w-11 place-items-center rounded-2xl text-white">
   //                 <Bot className="h-5 w-5" />
   //               </span>
   //               <div>
   //                 <div className="text-sm font-semibold">
   //                   Live AI service enquiry
   //                 </div>
-  //                 <div className="mt-1 flex items-center gap-2 text-[11px] text-white/40">
+  //                 <div className="mt-1 flex items-center gap-2 text-[11px] text-white/78">
   //                   <span>Ashutosh · AI agent</span>
   //                   <span>•</span>
   //                   <span>Customer</span>
@@ -258,8 +258,8 @@ export default function ConversationSection() {
   //             </span>
   //           </div>
   //           <div className="relative h-[310px] overflow-hidden px-5 py-6 sm:px-7">
-  //             <div className="bg-voltage-violet/15 pointer-events-none absolute top-[6%] left-[8%] h-40 w-40 rounded-full blur-[65px]" />
-  //             <div className="bg-lavender-mist/10 pointer-events-none absolute top-[8%] right-[7%] h-40 w-40 rounded-full blur-[65px]" />
+  //             <div className="bg-brand/15 pointer-events-none absolute top-[6%] left-[8%] h-40 w-40 rounded-full blur-[65px]" />
+  //             <div className="bg-gold-soft/10 pointer-events-none absolute top-[8%] right-[7%] h-40 w-40 rounded-full blur-[65px]" />
   //             <div className="relative grid grid-cols-[auto_1fr_auto] items-center gap-4 sm:gap-7">
   //               <div className="flex flex-col items-center text-center">
   //                 <motion.div
@@ -267,14 +267,14 @@ export default function ConversationSection() {
   //                     playing && agentSpeaking
   //                       ? {
   //                           boxShadow: [
-  //                             '0 0 0 0 rgba(134,47,231,.38)',
-  //                             '0 0 0 14px rgba(134,47,231,0)',
+  //                             '0 0 0 0 rgba(215,20,26,.38)',
+  //                             '0 0 0 14px rgba(215,20,26,0)',
   //                           ],
   //                         }
   //                       : {}
   //                   }
   //                   transition={{ duration: 1.4, repeat: Infinity }}
-  //                   className={`relative grid h-16 w-16 place-items-center rounded-full border sm:h-20 sm:w-20 ${agentSpeaking && playing ? 'border-lavender-mist/60 bg-voltage-violet text-white' : 'border-white/10 bg-white/[.06] text-white/40'}`}
+  //                   className={`relative grid h-16 w-16 place-items-center rounded-full border sm:h-20 sm:w-20 ${agentSpeaking && playing ? 'border-gold-soft/60 bg-brand text-white' : 'border-white/10 bg-white/[.06] text-white/78'}`}
   //                 >
   //                   <Bot className="h-6 w-6 sm:h-7 sm:w-7" />
   //                   {agentSpeaking && playing && (
@@ -284,12 +284,12 @@ export default function ConversationSection() {
   //                   )}
   //                 </motion.div>
   //                 <div className="mt-3 text-xs font-semibold">Ashutosh</div>
-  //                 <div className="text-lavender-mist mt-1 text-[9px] tracking-[.12em] uppercase">
+  //                 <div className="text-gold-soft mt-1 text-[9px] tracking-[.12em] uppercase">
   //                   AI agent
   //                 </div>
   //               </div>
   //               <div className="min-w-0">
-  //                 <div className="mb-3 flex items-center justify-center gap-2 text-[9px] font-bold tracking-[.14em] text-white/35 uppercase">
+  //                 <div className="mb-3 flex items-center justify-center gap-2 text-[9px] font-bold tracking-[.14em] text-white/75 uppercase">
   //                   <PhoneCall className="h-3 w-3" />
   //                   {playing
   //                     ? agentSpeaking
@@ -308,7 +308,7 @@ export default function ConversationSection() {
   //                         ease: 'linear',
   //                         repeat: Infinity,
   //                       }}
-  //                       className="via-lavender-mist absolute top-1/2 h-px w-1/3 -translate-y-1/2 bg-gradient-to-r from-transparent to-transparent"
+  //                       className="via-gold-soft absolute top-1/2 h-px w-1/3 -translate-y-1/2 bg-gradient-to-r from-transparent to-transparent"
   //                     />
   //                   )}
   //                   {Array.from({ length: 34 }).map((_, index) => (
@@ -327,7 +327,7 @@ export default function ConversationSection() {
   //                             }
   //                           : { duration: 0.2 }
   //                       }
-  //                       className={`relative w-[3px] shrink-0 rounded-full ${agentSpeaking ? 'bg-lavender-mist' : 'bg-white/55'}`}
+  //                       className={`relative w-[3px] shrink-0 rounded-full ${agentSpeaking ? 'bg-gold-soft' : 'bg-white/55'}`}
   //                     />
   //                   ))}
   //                 </div>
@@ -345,14 +345,14 @@ export default function ConversationSection() {
   //                     playing && !agentSpeaking
   //                       ? {
   //                           boxShadow: [
-  //                             '0 0 0 0 rgba(218,185,255,.3)',
-  //                             '0 0 0 14px rgba(218,185,255,0)',
+  //                             '0 0 0 0 rgba(255,214,102,.3)',
+  //                             '0 0 0 14px rgba(255,214,102,0)',
   //                           ],
   //                         }
   //                       : {}
   //                   }
   //                   transition={{ duration: 1.4, repeat: Infinity }}
-  //                   className={`relative grid h-16 w-16 place-items-center rounded-full border sm:h-20 sm:w-20 ${!agentSpeaking && playing ? 'border-lavender-mist/50 bg-lavender-field text-voltage-violet' : 'border-white/10 bg-white/[.06] text-white/40'}`}
+  //                   className={`relative grid h-16 w-16 place-items-center rounded-full border sm:h-20 sm:w-20 ${!agentSpeaking && playing ? 'border-gold-soft/50 bg-brand-tint text-brand' : 'border-white/10 bg-white/[.06] text-white/78'}`}
   //                 >
   //                   <UserRound className="h-6 w-6 sm:h-7 sm:w-7" />
   //                   {!agentSpeaking && playing && (
@@ -362,7 +362,7 @@ export default function ConversationSection() {
   //                   )}
   //                 </motion.div>
   //                 <div className="mt-3 text-xs font-semibold">Customer</div>
-  //                 <div className="mt-1 text-[9px] tracking-[.12em] text-white/35 uppercase">
+  //                 <div className="mt-1 text-[9px] tracking-[.12em] text-white/75 uppercase">
   //                   Caller
   //                 </div>
   //               </div>
@@ -387,10 +387,10 @@ export default function ConversationSection() {
   //                     y: -6,
   //                   }}
   //                   transition={{ duration: 0.34, ease }}
-  //                   className={`max-w-[88%] border px-4 py-3 shadow-[0_12px_30px_rgba(0,0,0,.12)] sm:px-5 ${agentSpeaking ? 'border-voltage-violet/25 bg-voltage-violet/18 rounded-[20px] rounded-tl-md text-white' : 'bg-lavender-field text-midnight-ink rounded-[20px] rounded-tr-md border-white/60'}`}
+  //                   className={`max-w-[88%] border px-4 py-3 shadow-[0_12px_30px_rgba(0,0,0,.12)] sm:px-5 ${agentSpeaking ? 'border-brand/25 bg-brand/18 rounded-[20px] rounded-tl-md text-white' : 'bg-brand-tint text-midnight-ink rounded-[20px] rounded-tr-md border-white/60'}`}
   //                 >
   //                   <div
-  //                     className={`text-[9px] font-bold tracking-[.13em] uppercase ${agentSpeaking ? 'text-lavender-mist' : 'text-voltage-violet'}`}
+  //                     className={`text-[9px] font-bold tracking-[.13em] uppercase ${agentSpeaking ? 'text-gold-soft' : 'text-brand'}`}
   //                   >
   //                     {agentSpeaking ? 'Ashutosh · AI agent' : 'Customer'}
   //                   </div>
@@ -407,7 +407,7 @@ export default function ConversationSection() {
   //             <div className="flex items-center gap-4">
   //               <button
   //                 onClick={togglePlayback}
-  //                 className="text-voltage-violet grid h-12 w-12 shrink-0 place-items-center rounded-full bg-white transition-transform hover:scale-105"
+  //                 className="text-brand grid h-12 w-12 shrink-0 place-items-center rounded-full bg-white transition-transform hover:scale-105"
   //                 aria-label={
   //                   playing ? 'Pause conversation' : 'Play conversation'
   //                 }
@@ -425,12 +425,12 @@ export default function ConversationSection() {
   //                   aria-label="Seek through conversation"
   //                 >
   //                   <motion.span
-  //                     className="bg-lavender-mist block h-full rounded-full"
+  //                     className="bg-gold-soft block h-full rounded-full"
   //                     animate={{ width: `${progress}%` }}
   //                     transition={{ duration: 0.1 }}
   //                   />
   //                 </button>
-  //                 <div className="mt-2 flex justify-between text-[10px] text-white/35">
+  //                 <div className="mt-2 flex justify-between text-[10px] text-white/75">
   //                   <span>{formatTime(currentTime)}</span>
   //                   <span>{formatTime(totalDuration)}</span>
   //                 </div>

@@ -24,29 +24,29 @@
   --color-input: var(--input);
   --color-ring: var(--ring);
 
-  /* brand palette */
-  --color-voltage-violet: var(--voltage-violet);
-  --color-ultra-violet: var(--ultra-violet);
-  --color-lavender-mist: var(--lavender-mist);
-  --color-orchid-wash: var(--orchid-wash);
-  --color-magenta-spark: var(--magenta-spark);
-  --color-hot-pink-ray: var(--hot-pink-ray);
-  --color-amber-pulse: var(--amber-pulse);
+  /* Colozent brand palette — signal red & voice gold */
+  --color-brand: var(--brand);
+  --color-brand-deep: var(--brand-deep);
+  --color-brand-tint: var(--brand-tint);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+  --color-gold-wash: var(--gold-wash);
+  --color-gold-deep: var(--gold-deep);
+  --color-gold-tint: var(--gold-tint);
+  --color-flame: var(--flame);
   --color-midnight-ink: var(--midnight-ink);
   --color-graphite: var(--graphite);
   --color-slate: var(--slate);
   --color-pure-white: var(--pure-white);
   --color-fog: var(--fog);
   --color-mist: var(--mist);
-  --color-mint-wash: var(--mint-wash);
-  --color-lavender-field: var(--lavender-field);
 
   /* Sora is the only project typeface */
   --font-sans: var(--font-sora);
   --font-display: var(--font-sora);
 
   /* type scale */
-  --text-caption: 0.75rem;
+  --text-caption: 0.8125rem;
   --text-caption--line-height: 1.5;
   --text-caption--letter-spacing: 0.1em;
   --text-body-sm: 0.875rem;
@@ -83,22 +83,22 @@
 }
 
 :root {
-  /* raw brand palette */
-  --voltage-violet: #862fe7;
-  --ultra-violet: #5f259e;
-  --lavender-mist: #ad6df4;
-  --orchid-wash: #bd8ff0;
-  --magenta-spark: #ff5fe4;
-  --hot-pink-ray: #e22ba4;
-  --amber-pulse: #dc5f05;
-  --midnight-ink: #111827;
-  --graphite: #3f4654;
-  --slate: #6b7589;
+  /* raw brand palette — sampled from the Colozent logo */
+  --brand: #d7141a;
+  --brand-deep: #a50d12;
+  --brand-tint: #fdeceb;
+  --gold: #ffb800;
+  --gold-soft: #ffc554;
+  --gold-wash: #ffe3a3;
+  --gold-deep: #c98a00;
+  --gold-tint: #fff4d6;
+  --flame: #ff6b3d;
+  --midnight-ink: #141011;
+  --graphite: #3f3a36;
+  --slate: #57534e;
   --pure-white: #ffffff;
-  --fog: #f1f5f9;
-  --mist: #d8e0ea;
-  --mint-wash: #d6fcf4;
-  --lavender-field: #ebdafd;
+  --fog: #f6f4f2;
+  --mist: #e7e2dd;
 
   /* shadcn semantic mapping */
   --background: var(--pure-white);
@@ -107,18 +107,18 @@
   --card-foreground: var(--midnight-ink);
   --popover: var(--pure-white);
   --popover-foreground: var(--midnight-ink);
-  --primary: var(--voltage-violet);
+  --primary: var(--brand);
   --primary-foreground: var(--pure-white);
   --secondary: var(--fog);
   --secondary-foreground: var(--midnight-ink);
   --muted: var(--fog);
   --muted-foreground: var(--slate);
-  --accent: var(--lavender-field);
+  --accent: var(--gold-tint);
   --accent-foreground: var(--midnight-ink);
   --destructive: #dc2626;
   --border: var(--mist);
   --input: var(--mist);
-  --ring: var(--voltage-violet);
+  --ring: var(--brand);
 
   /* shape system */
   --radius: 0.75rem;
@@ -136,26 +136,26 @@
   --element-gap: 1rem;
 
   /* elevation */
-  --shadow-inset-ring: inset 0 0 0 1px rgb(11 61 121 / 16%);
-  --shadow-product-preview: 0 20px 40px rgb(124 58 237 / 15%);
+  --shadow-inset-ring: inset 0 0 0 1px rgb(165 13 18 / 14%);
+  --shadow-product-preview: 0 20px 40px rgb(215 20 26 / 16%);
 
   /* decorative atmosphere recipes */
-  --gradient-orb-violet: radial-gradient(
+  --gradient-orb-red: radial-gradient(
     circle at 0 -50%,
     rgb(255 255 255 / 0%) 15%,
-    rgb(152 26 249 / 40%) 38%,
+    rgb(215 20 26 / 38%) 38%,
     rgb(255 255 255 / 0%) 65%
   );
-  --gradient-orb-pink: linear-gradient(
+  --gradient-orb-flame: linear-gradient(
     214deg,
     rgb(255 255 255 / 0%),
-    rgb(255 52 143 / 30%) 25%,
+    rgb(255 107 61 / 30%) 25%,
     rgb(255 255 255 / 0%) 71%
   );
-  --gradient-orb-amber: radial-gradient(
+  --gradient-orb-gold: radial-gradient(
     circle at 0 -50%,
     rgb(255 255 255 / 0%) 15%,
-    rgb(249 167 26 / 40%) 38%,
+    rgb(255 184 0 / 40%) 38%,
     rgb(255 255 255 / 0%) 65%
   );
 }
@@ -167,10 +167,14 @@
 
   html {
     font-family: var(--font-sora), ui-sans-serif, system-ui, sans-serif;
+    scroll-behavior: smooth;
   }
 
   body {
     @apply bg-background text-foreground antialiased;
+    overflow-x: clip;
+    /* professional reading weight: clearly legible at every size */
+    font-weight: 450;
     font-feature-settings:
       'ss01' 1,
       'cv02' 1,
@@ -193,22 +197,47 @@
   }
 
   :focus-visible {
-    outline: 2px solid var(--voltage-violet);
+    outline: 2px solid var(--brand);
     outline-offset: 3px;
+  }
+
+  ::selection {
+    background: rgb(255 184 0 / 45%);
+    color: var(--midnight-ink);
+  }
+
+  /* keep anchored sections clear of the fixed header */
+  [id] {
+    scroll-margin-top: 6.5rem;
   }
 }
 
-/* A denser desktop scale keeps complete scenes visible on common 1080p displays. */
+/* Desktop type scale: large enough to read comfortably on laptop screens
+   (15px base) and full-size on big displays (16px base). */
 @media (min-width: 1024px) and (max-width: 1599px) {
   html {
-    font-size: 13.5px;
+    font-size: 15px;
   }
 }
 
 @media (min-width: 1600px) {
   html {
-    font-size: 14px;
+    font-size: 16px;
   }
+}
+
+/* Brand gradient headline treatment */
+.text-gradient-brand {
+  background: linear-gradient(
+    94deg,
+    var(--gold-soft) 0%,
+    var(--gold) 38%,
+    var(--flame) 78%,
+    #ff8f6b 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 .noise::after {
@@ -285,7 +314,7 @@
 }
 
 .hero-liquid-field {
-  background: #160925;
+  background: #1a0a0a;
   isolation: isolate;
 }
 
@@ -303,8 +332,8 @@
   top: -22%;
   background: radial-gradient(
     circle at 40% 40%,
-    rgb(155 80 255 / 92%),
-    rgb(95 37 158 / 55%) 48%,
+    rgb(215 20 26 / 92%),
+    rgb(140 10 14 / 55%) 48%,
     transparent 72%
   );
   animation: hero-liquid-a 11s cubic-bezier(0.45, 0, 0.2, 1) infinite;
@@ -315,8 +344,8 @@
   top: 2%;
   background: radial-gradient(
     circle at 55% 45%,
-    rgb(255 62 207 / 72%),
-    rgb(134 47 231 / 48%) 52%,
+    rgb(255 122 26 / 72%),
+    rgb(215 20 26 / 48%) 52%,
     transparent 74%
   );
   animation: hero-liquid-b 13s cubic-bezier(0.45, 0, 0.2, 1) infinite;
@@ -327,8 +356,8 @@
   bottom: -38%;
   background: radial-gradient(
     circle,
-    rgb(190 143 240 / 82%),
-    rgb(220 95 5 / 28%) 45%,
+    rgb(255 184 0 / 82%),
+    rgb(255 106 0 / 28%) 45%,
     transparent 70%
   );
   animation: hero-liquid-c 8s ease-in-out infinite;
@@ -341,7 +370,7 @@
   background: linear-gradient(
     90deg,
     transparent,
-    rgb(255 255 255 / 14%),
+    rgb(255 214 102 / 16%),
     transparent
   );
   filter: blur(28px);
@@ -349,6 +378,10 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
   *:not(.hero-liquid-blob):not(.hero-liquid-shimmer),
   *::before,
   *::after {
