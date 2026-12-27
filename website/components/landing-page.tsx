@@ -1,6 +1,5 @@
 import AgentsSection from "./landing/agents-section";
 import BillingSection from "./landing/billing-section";
-import ComplianceSection from "./landing/compliance-section";
 import ConversationSection from "./landing/conversation-section";
 import CreationSection from "./landing/creation-section";
 import FaqSection from "./landing/faq-section";
@@ -20,7 +19,6 @@ export default function LandingPage() {
       <main>
         <Hero />
         <CreationSection />
-        <ComplianceSection />
         {/* <ConversationSection /> */}
         <AgentsSection />
         <ProvidersSection />

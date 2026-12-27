@@ -20,7 +20,6 @@ const groups = [
   },
   {
     links: [
-      ["Compliance", "/#compliance"],
       ["Privacy policy", "/privacy-policy"],
       ["Terms & conditions", "/terms-and-conditions"],
     ],

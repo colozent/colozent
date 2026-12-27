@@ -8,7 +8,6 @@ import {
   Languages,
   Menu,
   MessageCircle,
-  ShieldCheck,
   Sparkles,
   UserRound,
   X,
@@ -21,7 +20,6 @@ const links = [
   { href: "/about", icon: UserRound, label: "About" },
   { href: "/#agents", icon: AudioLines, label: "Voices" },
   { href: "/#languages", icon: Languages, label: "Languages" },
-  { href: "/#compliance", icon: ShieldCheck, label: "Compliance" },
   { href: "/pricing", icon: BadgeIndianRupee, label: "Pricing" },
 ];
 
