@@ -5,6 +5,7 @@ import {
   ArrowUpRight,
   AudioLines,
   BadgeIndianRupee,
+  Headphones,
   Languages,
   Menu,
   MessageCircle,
@@ -19,6 +20,7 @@ import { ArrowButton, LogoMark } from "./primitives";
 const links = [
   { href: "/about", icon: UserRound, label: "About" },
   { href: "/#agents", icon: AudioLines, label: "Voices" },
+  { href: "/#demo", icon: Headphones, label: "Free demo" },
   { href: "/#languages", icon: Languages, label: "Languages" },
   { href: "/pricing", icon: BadgeIndianRupee, label: "Pricing" },
 ];

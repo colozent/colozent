@@ -61,6 +61,27 @@ website/
 - Red `#D7141A` · Gold `#FFB800` · Ink `#141011`
 - Logo, wordmark, favicon and share image live in `public/`
 
+## Free voice demo (Sarvam TTS)
+
+The landing page has a **Free demo** section: 5 business scripts
+(real estate, doctor appointment, customer support, insurance, hotel booking)
+× 8 Indian languages. Customers can play every sample free — no signup.
+
+Audio lives in `public/audio/demo/`:
+- `<industry>-<lang>.mp3` — full business script per language
+- `greeting-<lang>.mp3` — fallback greeting until scripts exist
+
+Generate real Sarvam samples with your own key (key stays on your machine):
+
+```bash
+SARVAM_API_KEY=your-key npm run samples:generate
+# optional: only some languages
+SARVAM_API_KEY=your-key npm run samples:generate -- --only=hi-IN,ta-IN
+```
+
+Scripts and languages are edited in `content/voice-demo.json` (single source
+for the UI, the JSON-LD-free demo player, and the generator).
+
 ## SEO — built in
 
 - Keyword-rich titles + descriptions and canonical URL on every page

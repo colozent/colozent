@@ -7,6 +7,7 @@ const groups = [
     links: [
       ["Platform", "/#platform"],
       ["Voice agents", "/#agents"],
+      ["Free demo", "/#demo"],
       ["Languages", "/#languages"],
     ],
     title: "Product",
