@@ -3,10 +3,11 @@ import localFont from "next/font/local";
 
 import "./globals.css";
 
-// Self-hosted variable font: no third-party requests, no layout shift.
+// Self-hosted variable font (vendored, OFL-1.1): no third-party requests,
+// no layout shift, and no dependency on node_modules being installed.
 const sora = localFont({
   display: "swap",
-  src: "../node_modules/@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-wght-normal.woff2",
+  src: "./fonts/bricolage-grotesque-latin-wght-normal.woff2",
   variable: "--font-sora",
   weight: "200 800",
 });
