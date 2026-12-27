@@ -60,9 +60,9 @@ export default function BillingSection() {
         />
 
         <div className="mt-10 grid gap-4 md:grid-cols-[.85fr_1.15fr]">
-          <div className="relative flex min-h-[445px] flex-col justify-between overflow-hidden rounded-[34px] bg-[linear-gradient(145deg,#6f24d9_0%,#862fe7_48%,#a347ed_100%)] p-7 text-white shadow-[0_28px_70px_rgba(134,47,231,.2)] sm:p-9">
-            <div className="bg-lavender-mist/35 absolute -top-24 -right-24 h-72 w-72 rounded-full blur-[70px]" />
-            <div className="bg-orchid-wash/25 absolute -bottom-32 -left-20 h-72 w-72 rounded-full blur-[85px]" />
+          <div className="relative flex min-h-[445px] flex-col justify-between overflow-hidden rounded-[34px] bg-[linear-gradient(145deg,#8f0b10_0%,#d7141a_48%,#ff6b3d_100%)] p-7 text-white shadow-[0_28px_70px_rgba(215,20,26,.2)] sm:p-9">
+            <div className="bg-gold-soft/35 absolute -top-24 -right-24 h-72 w-72 rounded-full blur-[70px]" />
+            <div className="bg-gold-wash/25 absolute -bottom-32 -left-20 h-72 w-72 rounded-full blur-[85px]" />
             <div className="absolute inset-0 bg-[radial-gradient(circle_at_18%_12%,rgba(255,255,255,.16),transparent_32%)]" />
 
             <div className="relative">
@@ -97,7 +97,7 @@ export default function BillingSection() {
                 </span>
               </p>
               <div className="mt-5 flex flex-wrap items-center gap-2">
-                <button className="text-voltage-violet rounded-full bg-white px-5 py-3 text-sm font-semibold transition-transform hover:-translate-y-1">
+                <button className="text-brand rounded-full bg-white px-5 py-3 text-sm font-semibold transition-transform hover:-translate-y-1">
                   Recharge wallet
                 </button>
                 <a
@@ -121,7 +121,7 @@ export default function BillingSection() {
                   Deductions as calls finish
                 </h3>
               </div>
-              <ReceiptText className="text-voltage-violet h-6 w-6" />
+              <ReceiptText className="text-brand h-6 w-6" />
             </div>
 
             <div className="mt-7 h-[292px] overflow-hidden">
@@ -142,7 +142,7 @@ export default function BillingSection() {
                       }}
                       className="border-mist/70 flex h-[58px] items-center gap-3 border-b"
                     >
-                      <span className="bg-fog text-voltage-violet grid h-9 w-9 shrink-0 place-items-center rounded-xl">
+                      <span className="bg-fog text-brand grid h-9 w-9 shrink-0 place-items-center rounded-xl">
                         <Phone className="h-4 w-4" />
                       </span>
                       <div className="min-w-0 flex-1">

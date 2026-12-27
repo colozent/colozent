@@ -37,7 +37,7 @@ export default function FaqSection() {
     <section className="px-5 py-14 sm:px-8 sm:py-16 lg:py-20">
       <div className="mx-auto grid max-w-[1440px] gap-12 lg:grid-cols-[.62fr_1.38fr] lg:gap-20">
         <div>
-          <div className="text-voltage-violet text-xs font-bold tracking-[.12em] uppercase">
+          <div className="text-brand text-xs font-bold tracking-[.12em] uppercase">
             Questions, answered
           </div>
           <h2 className="mt-5 text-[clamp(2.7rem,4.8vw,4.5rem)] leading-[.98] font-semibold tracking-[-.06em]">

@@ -29,20 +29,6 @@ const groups = [
 ];
 
 const socials = [
-  // {
-  //   color: "#1877F2",
-  //   fill: "#1877F2",
-  //   href: "https://www.facebook.com/KriscentTechnoHub/",
-  //   label: "Facebook",
-  //   platform: "facebook",
-  // },
-  // {
-  //   color: "#E4405F",
-  //   fill: "linear-gradient(135deg,#833AB4,#E1306C 52%,#FCAF45)",
-  //   href: "https://www.instagram.com/kriscenttechnohub/",
-  //   label: "Instagram",
-  //   platform: "instagram",
-  // },
   {
     color: "#0A66C2",
     fill: "#0A66C2",
@@ -50,20 +36,6 @@ const socials = [
     label: "LinkedIn",
     platform: "linkedin",
   },
-  // {
-  //   color: "#FF0033",
-  //   fill: "#FF0033",
-  //   href: "https://www.youtube.com/channel/UC_xjC_bZgHtGWwGfRN4Qnug",
-  //   label: "YouTube",
-  //   platform: "youtube",
-  // },
-  // {
-  //   color: "#FFFFFF",
-  //   fill: "#111111",
-  //   href: "https://x.com/kriscent_kth",
-  //   label: "X",
-  //   platform: "x",
-  // },
 ];
 
 const SocialIcon = ({ platform }: { platform: string }) => {
@@ -129,12 +101,12 @@ export default function Footer() {
   return (
     <footer className="px-5 pb-6 sm:px-8">
       <div className="bg-midnight-ink relative mx-auto flex min-h-[590px] max-w-[1440px] flex-col justify-between overflow-hidden rounded-[44px] p-8 text-white sm:p-12 lg:p-20">
-        <div className="bg-voltage-violet/20 pointer-events-none absolute -top-40 -right-32 h-[430px] w-[430px] rounded-full blur-[110px]" />
-        <div className="bg-lavender-mist/10 pointer-events-none absolute -bottom-48 left-[18%] h-96 w-96 rounded-full blur-[120px]" />
+        <div className="bg-brand/20 pointer-events-none absolute -top-40 -right-32 h-[430px] w-[430px] rounded-full blur-[110px]" />
+        <div className="bg-gold-soft/10 pointer-events-none absolute -bottom-48 left-[18%] h-96 w-96 rounded-full blur-[120px]" />
 
         <div className="relative grid gap-16 pb-10 lg:grid-cols-[1fr_1.35fr] lg:gap-24 lg:pb-12">
-          <div className="[&>a>span:first-child]:h-14 [&>a>span:first-child]:w-14 [&>a>span:first-child]:rounded-[18px] [&>a>span:first-child>svg]:h-6 [&>a>span:first-child>svg]:w-6 [&>a>span:last-child]:text-3xl [&>a>span:last-child]:text-white">
-            <LogoMark />
+          <div>
+            <LogoMark dark size="lg" />
             <p className="mt-7 max-w-[430px] text-base leading-8 text-white/50">
               AI voice agents for inbound calls, outbound conversations, and
               multilingual business operations.
@@ -143,7 +115,7 @@ export default function Footer() {
               href="mailto:info@colozent.com"
               className="group mt-7 inline-flex items-center gap-3 rounded-full border border-white/12 bg-white/[.055] px-5 py-3 text-sm font-semibold transition-colors hover:bg-white/10"
             >
-              <Mail className="text-lavender-mist h-4 w-4" />
+              <Mail className="text-gold-soft h-4 w-4" />
               info@colozent.com
               <ArrowUpRight className="h-3.5 w-3.5 text-white/35 transition-all group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white" />
             </a>
@@ -202,7 +174,7 @@ export default function Footer() {
 
         <div className="relative flex flex-col gap-7 border-y border-white/10 py-8 sm:flex-row sm:items-center sm:justify-between lg:py-10">
           <div>
-            <div className="text-lavender-mist text-[10px] font-bold tracking-[.16em] uppercase">
+            <div className="text-gold-soft text-[10px] font-bold tracking-[.16em] uppercase">
               Start a conversation
             </div>
             <h3 className="mt-3 max-w-[700px] text-[clamp(1.8rem,3.2vw,3.2rem)] leading-[1.05] font-semibold tracking-[-.05em]">
@@ -210,14 +182,6 @@ export default function Footer() {
             </h3>
           </div>
           <div className="flex shrink-0 flex-wrap gap-2.5">
-            {/* <a
-              href="https://agents.kriscenttechnohub.com/"
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/12 bg-white/[.055] px-5 text-sm font-semibold text-white transition-colors hover:bg-white/10"
-            >
-              Login
-            </a> */}
             <a
               href="/contact"
               className="group text-midnight-ink inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-white px-5 text-sm font-semibold transition-transform hover:-translate-y-0.5"
@@ -235,13 +199,13 @@ export default function Footer() {
               href="https://colozent.com/"
               target="_blank"
               rel="noreferrer"
-              className="text-lavender-mist decoration-lavender-mist/35 font-semibold underline underline-offset-4 transition-colors hover:text-white"
+              className="text-gold-soft decoration-gold-soft/35 font-semibold underline underline-offset-4 transition-colors hover:text-white"
             >
               Colozent.
             </a>
           </span>
           <span className="flex items-center gap-2">
-            <Radio className="text-lavender-mist h-3.5 w-3.5" /> Built for real
+            <Radio className="text-gold-soft h-3.5 w-3.5" /> Built for real
             business conversations
           </span>
         </div>

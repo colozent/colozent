@@ -23,17 +23,17 @@ export default function VisionAndCta() {
         <motion.div
           animate={{ x: [0, 30, 0], y: [0, 14, 0] }}
           transition={{ duration: 10, repeat: Infinity }}
-          className="bg-voltage-violet/25 absolute top-[-30%] left-[8%] h-96 w-96 rounded-full blur-[90px]"
+          className="bg-brand/25 absolute top-[-30%] left-[8%] h-96 w-96 rounded-full blur-[90px]"
         />
         <motion.div
           animate={{ x: [0, -25, 0] }}
           transition={{ duration: 12, repeat: Infinity }}
-          className="bg-magenta-spark/20 absolute right-[5%] bottom-[-55%] h-96 w-96 rounded-full blur-[100px]"
+          className="bg-gold/20 absolute right-[5%] bottom-[-55%] h-96 w-96 rounded-full blur-[100px]"
         />
         <div className="relative z-10 mx-auto max-w-[790px]">
           <motion.div
             whileHover={{ rotate: 8, scale: 1.05 }}
-            className="text-voltage-violet mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-white shadow-[0_16px_40px_rgba(95,37,158,.15)]"
+            className="text-brand mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-white shadow-[0_16px_40px_rgba(165,13,18,.15)]"
           >
             <Radio className="h-6 w-6" />
           </motion.div>
@@ -57,7 +57,7 @@ export default function VisionAndCta() {
               (item) => (
                 <span key={item} className="flex items-center gap-2">
                   <span className="grid h-5 w-5 place-items-center rounded-full bg-white">
-                    <Check className="text-voltage-violet h-3 w-3" />
+                    <Check className="text-brand h-3 w-3" />
                   </span>
                   {item}
                 </span>

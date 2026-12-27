@@ -19,10 +19,10 @@ const providers = [
 export default function ProvidersSection() {
   return (
     <section className="px-5 py-14 sm:px-8 sm:py-16 lg:py-20">
-      <div className="bg-lavender-field rounded-featured mx-auto max-w-[1440px] overflow-hidden p-7 sm:p-12 lg:p-16">
+      <div className="bg-brand-tint rounded-featured mx-auto max-w-[1440px] overflow-hidden p-7 sm:p-12 lg:p-16">
         <div className="grid gap-14 lg:grid-cols-[.9fr_1.1fr] lg:items-center">
           <div>
-            <div className="text-ultra-violet text-xs font-bold tracking-[.12em] uppercase">
+            <div className="text-brand-deep text-xs font-bold tracking-[.12em] uppercase">
               Resilient by design
             </div>
             <h2 className="mt-5 max-w-[650px] text-[clamp(2.7rem,5vw,4.5rem)] leading-[.97] font-semibold tracking-[-.065em]">
@@ -45,7 +45,7 @@ export default function ProvidersSection() {
                     key={label as string}
                     className="rounded-[22px] border border-white/70 bg-white/55 p-4 backdrop-blur"
                   >
-                    <I className="text-voltage-violet h-4 w-4" />
+                    <I className="text-brand h-4 w-4" />
                     <div className="mt-5 text-sm font-semibold">
                       {label as string}
                     </div>
@@ -54,7 +54,7 @@ export default function ProvidersSection() {
               })}
             </div>
           </div>
-          <div className="relative rounded-4xl border border-white/75 bg-white/70 p-5 shadow-[0_30px_80px_rgba(95,37,158,.12)] backdrop-blur-xl sm:p-7">
+          <div className="relative rounded-4xl border border-white/75 bg-white/70 p-5 shadow-[0_30px_80px_rgba(165,13,18,.12)] backdrop-blur-xl sm:p-7">
             <div className="border-mist flex items-center justify-between border-b pb-5">
               <div>
                 <div className="text-sm font-semibold">Model routing</div>
@@ -62,7 +62,7 @@ export default function ProvidersSection() {
                   Configured for this agent
                 </div>
               </div>
-              <span className="bg-lavender-field text-ultra-violet rounded-full px-3 py-1.5 text-xs font-semibold">
+              <span className="bg-brand-tint text-brand-deep rounded-full px-3 py-1.5 text-xs font-semibold">
                 One selected
               </span>
             </div>
@@ -74,7 +74,7 @@ export default function ProvidersSection() {
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.08 }}
                   key={provider.name}
-                  className="group border-mist/70 hover:border-lavender-mist flex items-center gap-4 rounded-[22px] border bg-white p-4 transition-all hover:shadow-[0_12px_30px_rgba(95,37,158,.08)]"
+                  className="group border-mist/70 hover:border-gold-soft flex items-center gap-4 rounded-[22px] border bg-white p-4 transition-all hover:shadow-[0_12px_30px_rgba(165,13,18,.08)]"
                 >
                   <span className="bg-fog grid h-11 w-11 place-items-center rounded-2xl">
                     <Image

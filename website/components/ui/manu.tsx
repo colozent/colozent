@@ -38,20 +38,20 @@ void main() {
   float f3 = field(p, c3, 0.30);
   float f4 = field(p, c4, 0.18);
 
-  vec3 base = vec3(0.035, 0.012, 0.070);
-  vec3 violet = vec3(0.36, 0.08, 0.78);
-  vec3 blueViolet = vec3(0.16, 0.20, 0.62);
-  vec3 lavender = vec3(0.46, 0.28, 0.82);
-  vec3 warm = vec3(0.34, 0.10, 0.38);
+  vec3 base = vec3(0.055, 0.010, 0.010);
+  vec3 crimson = vec3(0.72, 0.05, 0.07);
+  vec3 ember = vec3(0.52, 0.30, 0.02);
+  vec3 scarlet = vec3(0.88, 0.22, 0.14);
+  vec3 warm = vec3(0.45, 0.18, 0.02);
 
   vec3 col = base;
-  col += violet * f1 * 0.95;
-  col += blueViolet * f2 * 0.82;
-  col += lavender * f3 * 0.70;
+  col += crimson * f1 * 0.95;
+  col += ember * f2 * 0.82;
+  col += scarlet * f3 * 0.70;
   col += warm * f4 * 0.24;
 
   float wave = 0.5 + 0.5*sin((p.x*3.4 + p.y*2.2) + t*0.28);
-  col += vec3(0.09, 0.035, 0.16) * wave * 0.18;
+  col += vec3(0.16, 0.05, 0.02) * wave * 0.18;
   float vignette = smoothstep(0.95, 0.18, length(uv - 0.5));
   col *= 0.66 + vignette * 0.44;
   float grain = fract(52.9829189 * fract(dot(gl_FragCoord.xy, vec2(0.06711056, 0.00583715)))) - 0.5;
@@ -77,7 +77,7 @@ export const ShaderBackground = ({ className }: { className?: string }) => {
     });
     if (!gl) {
       canvas.style.background =
-        'radial-gradient(circle at 25% 25%, #6422b7, transparent 42%), radial-gradient(circle at 78% 35%, #293b9d, transparent 45%), #12071f';
+        'radial-gradient(circle at 25% 25%, #8f0b10, transparent 42%), radial-gradient(circle at 78% 35%, #8a5a00, transparent 45%), #150707';
       return;
     }
 
@@ -103,7 +103,7 @@ export const ShaderBackground = ({ className }: { className?: string }) => {
     const fragment = compile(gl.FRAGMENT_SHADER, FRAG);
     if (!vertex || !fragment) {
       canvas.style.background =
-        'radial-gradient(circle at 25% 25%, #6422b7, transparent 42%), radial-gradient(circle at 78% 35%, #293b9d, transparent 45%), #12071f';
+        'radial-gradient(circle at 25% 25%, #8f0b10, transparent 42%), radial-gradient(circle at 78% 35%, #8a5a00, transparent 45%), #150707';
       return;
     }
 

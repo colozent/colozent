@@ -14,7 +14,7 @@ import VisionAndCta from "./landing/vision-cta";
 
 export default function LandingPage() {
   return (
-    <div className="text-midnight-ink selection:bg-lavender-field selection:text-ultra-violet min-h-screen overflow-x-hidden bg-white">
+    <div className="text-midnight-ink selection:bg-brand-tint selection:text-brand-deep min-h-screen overflow-x-hidden bg-white">
       <ScrollProgress />
       <Header />
       <main>

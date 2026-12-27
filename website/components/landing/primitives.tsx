@@ -1,5 +1,6 @@
 "use client";
-import { ArrowRight, Radio } from "lucide-react";
+import { ArrowRight } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 
 import { cn } from "@/lib/utils";
@@ -13,11 +14,11 @@ export const Eyebrow = ({
 }) => (
   <div
     className={cn(
-      "text-caption text-voltage-violet mb-4 flex items-center gap-2 font-bold uppercase",
+      "text-caption text-brand mb-4 flex items-center gap-2 font-bold uppercase",
       className,
     )}
   >
-    <span className="bg-voltage-violet h-1.5 w-1.5 rounded-full" />
+    <span className="bg-brand h-1.5 w-1.5 rounded-full" />
     {children}
   </div>
 );
@@ -37,7 +38,7 @@ export const ArrowButton = ({
       "group inline-flex min-h-12 items-center justify-center gap-3 rounded-full px-6 py-3 text-base font-semibold transition-all duration-300 active:scale-[.98]",
       dark
         ? "bg-midnight-ink hover:bg-graphite text-white"
-        : "bg-voltage-violet shadow-subtle hover:bg-ultra-violet text-white hover:-translate-y-0.5 hover:shadow-[0_12px_30px_rgba(134,47,231,.22)]",
+        : "bg-brand shadow-subtle hover:bg-brand-deep text-white hover:-translate-y-0.5 hover:shadow-[0_12px_30px_rgba(215,20,26,.22)]",
     )}
   >
     {children}
@@ -73,15 +74,47 @@ export const SectionHeading = ({
   </div>
 );
 
-export const LogoMark = () => (
+export const LogoMark = ({
+  className,
+  dark = false,
+  size = "md",
+}: {
+  className?: string;
+  dark?: boolean;
+  size?: "md" | "lg";
+}) => (
   <Link
     href="/"
-    className="group text-midnight-ink flex items-center gap-2.5 font-semibold tracking-[-0.03em]"
+    aria-label="Colozent — home"
+    className={cn(
+      "group flex shrink-0 items-center",
+      size === "lg" ? "gap-3.5" : "gap-2.5",
+      className,
+    )}
   >
-    <span className="bg-voltage-violet shadow-subtle relative grid h-8 w-8 place-items-center overflow-hidden rounded-md text-white transition-transform duration-300 group-hover:rotate-6">
-      <span className="absolute inset-0 bg-[radial-gradient(circle_at_70%_20%,rgba(255,255,255,.7),transparent_35%)]" />
-      <Radio className="relative h-4 w-4" />
-    </span>
-    <span className="text-lg">Colozent</span>
+    <Image
+      src="/logo-mark.png"
+      alt=""
+      width={493}
+      height={512}
+      priority
+      sizes={size === "lg" ? "56px" : "36px"}
+      className={cn(
+        "shrink-0 object-contain transition-transform duration-300 group-hover:rotate-6",
+        size === "lg" ? "h-12 w-12 sm:h-14 sm:w-14" : "h-8 w-8 sm:h-9 sm:w-9",
+      )}
+    />
+    <Image
+      src={dark ? "/logo-wordmark-white.png" : "/logo-wordmark.png"}
+      alt="Colozent"
+      width={1507}
+      height={160}
+      priority
+      sizes={size === "lg" ? "150px" : "100px"}
+      className={cn(
+        "w-auto shrink-0",
+        size === "lg" ? "h-5 sm:h-6" : "h-3.5 sm:h-4",
+      )}
+    />
   </Link>
 );

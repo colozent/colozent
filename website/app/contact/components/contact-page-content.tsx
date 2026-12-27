@@ -13,7 +13,7 @@ export default function ContactPageContent() {
     <main id="top" className="text-midnight-ink min-h-screen bg-white">
       <Header />
       <section className="relative overflow-hidden px-5 pt-36 pb-16 sm:px-8 lg:pt-44 lg:pb-24">
-        <div className="bg-lavender-field/70 absolute top-20 left-[8%] h-72 w-72 rounded-full blur-[90px]" />
+        <div className="bg-brand-tint/70 absolute top-20 left-[8%] h-72 w-72 rounded-full blur-[90px]" />
         <div className="bg-muted/55 absolute top-36 right-[5%] h-80 w-80 rounded-full blur-[100px]" />
 
         <div className="relative mx-auto grid max-w-[1440px] gap-12 lg:grid-cols-[.82fr_1.18fr] lg:items-start">
@@ -21,7 +21,7 @@ export default function ContactPageContent() {
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
           >
-            <div className="text-voltage-violet text-xs font-bold tracking-[.14em] uppercase">
+            <div className="text-brand text-xs font-bold tracking-[.14em] uppercase">
               Contact our team
             </div>
             <h1 className="mt-5 max-w-[650px] text-[clamp(3.5rem,7vw,6.8rem)] leading-[.9] font-semibold tracking-[-.07em]">
@@ -47,9 +47,9 @@ export default function ContactPageContent() {
 
             <a
               href="mailto:info@colozent.com"
-              className="group border-mist hover:border-lavender-mist mt-10 inline-flex items-center gap-4 rounded-[22px] border bg-white/80 p-4 pr-6 shadow-[0_16px_45px_rgba(61,28,95,.07)] backdrop-blur transition-all hover:-translate-y-1"
+              className="group border-mist hover:border-gold-soft mt-10 inline-flex items-center gap-4 rounded-[22px] border bg-white/80 p-4 pr-6 shadow-[0_16px_45px_rgba(70,25,25,.07)] backdrop-blur transition-all hover:-translate-y-1"
             >
-              <span className="bg-lavender-field text-voltage-violet grid h-11 w-11 place-items-center rounded-2xl">
+              <span className="bg-brand-tint text-brand grid h-11 w-11 place-items-center rounded-2xl">
                 <Mail className="h-5 w-5" />
               </span>
               <span>
@@ -67,15 +67,15 @@ export default function ContactPageContent() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.12 }}
-            className="bg-midnight-ink relative overflow-hidden rounded-[38px] p-6 text-white shadow-[0_28px_80px_rgba(38,17,59,.18)] sm:p-9"
+            className="bg-midnight-ink relative overflow-hidden rounded-[38px] p-6 text-white shadow-[0_28px_80px_rgba(22,10,10,.18)] sm:p-9"
           >
-            <div className="bg-voltage-violet/35 absolute -top-28 -right-24 h-80 w-80 rounded-full blur-[85px]" />
-            <div className="bg-lavender-mist/15 absolute -bottom-28 left-[12%] h-72 w-72 rounded-full blur-[90px]" />
+            <div className="bg-brand/35 absolute -top-28 -right-24 h-80 w-80 rounded-full blur-[85px]" />
+            <div className="bg-gold-soft/15 absolute -bottom-28 left-[12%] h-72 w-72 rounded-full blur-[90px]" />
             <div className="absolute inset-0 [background-image:radial-gradient(white_1px,transparent_1px)] [background-size:18px_18px] opacity-[.04]" />
 
             <div className="relative">
               <div className="flex items-center gap-3">
-                <span className="text-lavender-mist grid h-11 w-11 place-items-center rounded-2xl bg-white/10">
+                <span className="text-gold-soft grid h-11 w-11 place-items-center rounded-2xl bg-white/10">
                   <MessageSquare className="h-5 w-5" />
                 </span>
                 <div>

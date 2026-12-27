@@ -59,7 +59,7 @@ export default function TermsContent() {
       <section className="px-5 pt-36 pb-20 sm:px-8 lg:pt-44">
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[.55fr_1.45fr]">
           <aside className="lg:sticky lg:top-32 lg:self-start">
-            <div className="text-voltage-violet text-xs font-bold tracking-[.14em] uppercase">
+            <div className="text-brand text-xs font-bold tracking-[.14em] uppercase">
               Legal
             </div>
             <h1 className="mt-5 text-[clamp(3.2rem,6vw,5.5rem)] leading-[.9] font-semibold tracking-[-.07em]">
@@ -73,14 +73,14 @@ export default function TermsContent() {
               legal counsel before launch.
             </div>
           </aside>
-          <article className="overflow-hidden rounded-l-[34px] bg-white shadow-[0_24px_70px_rgba(49,29,72,.27)]">
+          <article className="overflow-hidden rounded-l-[34px] bg-white shadow-[0_24px_70px_rgba(30,15,15,.27)]">
             {sections.map(([title, text], index) => (
               <section
                 key={title}
                 className="border-mist border-b p-6 last:border-0 sm:p-8"
               >
                 <div className="flex gap-5">
-                  <span className="text-lavender-mist mt-1 text-xs font-bold">
+                  <span className="text-gold-soft mt-1 text-xs font-bold">
                     {String(index + 1).padStart(2, "0")}
                   </span>
                   <div>
