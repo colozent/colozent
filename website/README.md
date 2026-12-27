@@ -1,14 +1,14 @@
-# SaaS Landing Page
+# Colozent Website
 
-Technical boilerplate only. Page content and visual design will be added after the product brief is complete.
+The Colozent marketing site — landing, about, pricing, contact, privacy and terms pages.
+See the [root README](../README.md) for the full command list and SEO checklist.
 
 ## Stack
 
-- Next.js 16.3.8 (App Router)
-- React + TypeScript
-- Tailwind CSS 4.3.3
+- Next.js 16 (App Router)
+- React 19 + TypeScript
+- Tailwind CSS 4
 - Framer Motion
-- shadcn-compatible CSS variables and aliases
 
 ## Run locally
 
@@ -17,4 +17,11 @@ npm install
 npm run dev
 ```
 
-Then open http://localhost:3000.
+Then open http://localhost:3000
+
+## Build for production
+
+```bash
+npm run build
+npm run start
+```
