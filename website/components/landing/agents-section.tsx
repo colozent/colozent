@@ -161,7 +161,7 @@ export default function VoiceLanguageSection() {
                       >
                         <Image
                           src={item.image}
-                          alt=""
+                          alt={`${item.name} — ${item.language} AI voice agent persona`}
                           fill
                           className="object-cover object-top mix-blend-multiply"
                           sizes="44px"
@@ -210,7 +210,7 @@ export default function VoiceLanguageSection() {
                   >
                     <Image
                       src={voice.image}
-                      alt=""
+                      alt={`${voice.name} — ${voice.language} AI voice agent persona`}
                       fill
                       className="object-cover object-top mix-blend-multiply"
                       sizes="48px"

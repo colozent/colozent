@@ -114,14 +114,6 @@ export default function Header() {
         </nav>
 
         <div className="hidden items-center gap-2 lg:flex">
-          <a
-            href="https://www.colozent.com"
-            target="_blank"
-            rel="noreferrer"
-            className="hover:bg-fog rounded-full px-4 py-2.5 text-sm font-semibold transition-colors"
-          >
-            Login
-          </a>
           <ArrowButton href="/contact">Contact sales</ArrowButton>
         </div>
 
