@@ -1,8 +1,9 @@
 "use client";
 
-import { AudioLines, Brain, Ear, Link2, Link2Off, PhoneOff } from "lucide-react";
+import { AudioLines, Brain, Ear, PhoneOff } from "lucide-react";
 import { useMemo, useState } from "react";
 
+import { WHATSAPP_HREF } from "@/components/floating-contact";
 import {
   BPO_PER_MINUTE,
   HUMAN_SEAT_MINUTES,
@@ -12,7 +13,6 @@ import {
   ttsModels,
   type VoiceModel,
 } from "@/content/model-rates";
-import { WHATSAPP_HREF } from "@/components/floating-contact";
 
 import { Eyebrow } from "./primitives";
 
@@ -52,70 +52,60 @@ const MIN = 500;
 const MAX = 50000;
 const STEP = 250;
 
-const inr = (value: number) =>
-  `₹${Math.round(value).toLocaleString("en-IN")}`;
-const rate = (value: number) =>
-  `₹${value.toFixed(2)}/min`;
+const inr = (value: number) => `₹${Math.round(value).toLocaleString("en-IN")}`;
+const rate = (value: number) => `₹${value.toFixed(2)}/min`;
 
 export default function CostCalculatorSection() {
-  const [minutes, setMinutes] = useState<Record<LayerKey, number>>({
-    llm: 5000,
-    stt: 5000,
-    tts: 5000,
-  });
-  const [linked, setLinked] = useState(true);
+  const [minutes, setMinutes] = useState(5000);
   const [picks, setPicks] = useState<Record<LayerKey, string>>({
     llm: "gpt-4o-mini",
     stt: "sarvam-asr",
     tts: "sarvam-bulbul",
   });
 
-  const setMinutesFor = (key: LayerKey, value: number) => {
-    setMinutes((prev) =>
-      linked ? { llm: value, stt: value, tts: value } : { ...prev, [key]: value },
-    );
-  };
-
   const chosen = (key: LayerKey) =>
-    layers.find((layer) => layer.key === key)!.models.find(
-      (model) => model.id === picks[key],
-    )!;
+    layers
+      .find((layer) => layer.key === key)!
+      .models.find((model) => model.id === picks[key])!;
 
   const costs = useMemo(
     () => ({
-      llm: chosen("llm").rate * minutes.llm,
-      stt: chosen("stt").rate * minutes.stt,
-      tts: chosen("tts").rate * minutes.tts,
+      llm: chosen("llm").rate * minutes,
+      stt: chosen("stt").rate * minutes,
+      tts: chosen("tts").rate * minutes,
     }),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [minutes, picks],
   );
   const total = costs.stt + costs.llm + costs.tts;
+  const pct = ((minutes - MIN) / (MAX - MIN)) * 100;
 
-  const callMinutes = minutes.stt;
-  const humanSeats = Math.max(1, Math.ceil(callMinutes / HUMAN_SEAT_MINUTES));
+  const humanSeats = Math.max(1, Math.ceil(minutes / HUMAN_SEAT_MINUTES));
+  const humanCost = humanSeats * HUMAN_SEAT_MONTH;
   const comparisons = [
     {
+      bar: "bg-[linear-gradient(90deg,#d7141a,#ff6b3d_70%,#ffb800)]",
+      dot: "bg-brand",
       label: "Colozent AI build (your configuration)",
       note: "model costs, telephony separate",
       value: total,
-      brand: true,
     },
     {
+      bar: "bg-gold-deep",
+      dot: "bg-gold-deep",
       label: "Traditional BPO desk",
       note: `₹${BPO_PER_MINUTE}/min all-in`,
-      value: callMinutes * BPO_PER_MINUTE,
-      brand: false,
+      value: minutes * BPO_PER_MINUTE,
     },
     {
+      bar: "bg-graphite",
+      dot: "bg-graphite",
       label: "In-house human reception",
       note: `${humanSeats} seat${humanSeats > 1 ? "s" : ""} × ₹32,000`,
-      value: humanSeats * HUMAN_SEAT_MONTH,
-      brand: false,
+      value: humanCost,
     },
   ];
   const maxValue = Math.max(...comparisons.map((item) => item.value), 1);
-  const humanCost = humanSeats * HUMAN_SEAT_MONTH;
   const saving = humanCost - total;
 
   return (
@@ -131,9 +121,9 @@ export default function CostCalculatorSection() {
             </h2>
           </div>
           <p className="text-slate max-w-[480px] text-base leading-7">
-            Slide the minutes, pick your STT, LLM and TTS models — the monthly
-            cost updates instantly. Telephony rental and carrier charges are
-            quoted separately, never hidden inside.
+            Pick your STT, LLM and TTS models, then drag the minutes slider —
+            the monthly cost updates instantly. Telephony rental and carrier
+            charges are quoted separately, never hidden inside.
           </p>
         </div>
 
@@ -141,32 +131,9 @@ export default function CostCalculatorSection() {
           <div className="grid lg:grid-cols-[1.3fr_.7fr]">
             {/* controls */}
             <div className="p-6 sm:p-9">
-              <button
-                type="button"
-                onClick={() => {
-                  setLinked((value) => !value);
-                }}
-                className={`inline-flex items-center gap-2 rounded-full border px-4 py-2 text-xs font-semibold transition-colors ${
-                  linked
-                    ? "border-brand bg-brand-tint text-brand-deep"
-                    : "border-mist text-slate hover:bg-fog"
-                }`}
-              >
-                {linked ? (
-                  <Link2 className="h-3.5 w-3.5" />
-                ) : (
-                  <Link2Off className="h-3.5 w-3.5" />
-                )}
-                {linked
-                  ? "Minutes synced across STT · LLM · TTS"
-                  : "Set minutes per layer"}
-              </button>
-
-              <div className="mt-7 space-y-8">
+              <div className="space-y-7">
                 {layers.map((layer) => {
                   const model = chosen(layer.key);
-                  const value = minutes[layer.key];
-                  const pct = ((value - MIN) / (MAX - MIN)) * 100;
                   const Icon = layer.icon;
                   return (
                     <div key={layer.key}>
@@ -179,7 +146,9 @@ export default function CostCalculatorSection() {
                             <div className="text-midnight-ink text-sm font-bold">
                               {layer.title}
                             </div>
-                            <div className="text-slate text-xs">{layer.role}</div>
+                            <div className="text-slate text-xs">
+                              {layer.role}
+                            </div>
                           </div>
                         </div>
                         <span className="bg-fog text-graphite rounded-full px-3 py-1.5 text-xs font-semibold">
@@ -209,7 +178,9 @@ export default function CostCalculatorSection() {
                               {option.name}
                               <span
                                 className={
-                                  active ? "ml-1.5 text-white/85" : "text-slate ml-1.5"
+                                  active
+                                    ? "ml-1.5 text-white/85"
+                                    : "text-slate ml-1.5"
                                 }
                               >
                                 {rate(option.rate)}
@@ -218,31 +189,42 @@ export default function CostCalculatorSection() {
                           );
                         })}
                       </div>
-
-                      <div className="mt-4 flex items-center gap-4">
-                        <input
-                          type="range"
-                          min={MIN}
-                          max={MAX}
-                          step={STEP}
-                          value={value}
-                          aria-label={`${layer.title} minutes per month`}
-                          onChange={(event) => {
-                            setMinutesFor(layer.key, Number(event.target.value));
-                          }}
-                          style={{ "--fill": `${pct}%` } as React.CSSProperties}
-                          className="range-brand w-full"
-                        />
-                        <span className="text-midnight-ink w-28 shrink-0 text-right text-sm font-bold">
-                          {value.toLocaleString("en-IN")} min
-                        </span>
-                      </div>
-                      <div className="text-slate mt-1.5 text-right text-xs">
-                        ≈ {inr(costs[layer.key])} /month for this layer
+                      <div className="text-slate mt-2 text-xs">
+                        ≈ {inr(costs[layer.key])} /month for this layer at{" "}
+                        {minutes.toLocaleString("en-IN")} min
                       </div>
                     </div>
                   );
                 })}
+              </div>
+
+              {/* single master volume slider */}
+              <div className="bg-fog mt-8 rounded-3xl p-5 sm:p-6">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className="text-midnight-ink text-sm font-bold">
+                    Monthly call minutes — one volume for all three layers
+                  </div>
+                  <span className="text-midnight-ink shadow-subtle rounded-full bg-white px-3.5 py-1.5 text-sm font-bold">
+                    {minutes.toLocaleString("en-IN")} min
+                  </span>
+                </div>
+                <input
+                  type="range"
+                  min={MIN}
+                  max={MAX}
+                  step={STEP}
+                  value={minutes}
+                  aria-label="Monthly call minutes for all layers"
+                  onChange={(event) => {
+                    setMinutes(Number(event.target.value));
+                  }}
+                  style={{ "--fill": `${pct}%` } as React.CSSProperties}
+                  className="range-brand mt-5 w-full"
+                />
+                <div className="text-slate mt-2 flex justify-between text-[11px] font-semibold">
+                  <span>500 min</span>
+                  <span>50,000 min</span>
+                </div>
               </div>
             </div>
 
@@ -276,7 +258,7 @@ export default function CostCalculatorSection() {
                   </div>
                 </div>
                 <div className="mt-5 flex items-start gap-2.5 rounded-2xl border border-white/12 bg-white/[.06] p-3.5 text-xs leading-5 text-white/78">
-                  <PhoneOff className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
+                  <PhoneOff className="text-gold mt-0.5 h-4 w-4 shrink-0" />
                   Excludes telephony: number rental and carrier charges per
                   minute are billed separately at actuals.
                 </div>
@@ -318,9 +300,12 @@ export default function CostCalculatorSection() {
             {comparisons.map((item) => (
               <div key={item.label}>
                 <div className="flex flex-wrap items-baseline justify-between gap-2 text-sm">
-                  <span className="text-graphite font-semibold">
+                  <span className="text-graphite flex items-center gap-2 font-semibold">
+                    <span
+                      className={`h-2.5 w-2.5 shrink-0 rounded-full ${item.dot}`}
+                    />
                     {item.label}
-                    <span className="text-slate ml-2 text-xs font-normal">
+                    <span className="text-slate text-xs font-normal">
                       {item.note}
                     </span>
                   </span>
@@ -330,12 +315,10 @@ export default function CostCalculatorSection() {
                 </div>
                 <div className="bg-fog mt-2 h-3.5 overflow-hidden rounded-full">
                   <div
-                    className={`h-full rounded-full transition-all duration-500 ${
-                      item.brand
-                        ? "bg-[linear-gradient(90deg,#d7141a,#ff6b3d_70%,#ffb800)]"
-                        : "bg-mist"
-                    }`}
-                    style={{ width: `${Math.max(4, (item.value / maxValue) * 100)}%` }}
+                    className={`h-full rounded-full transition-all duration-500 ${item.bar}`}
+                    style={{
+                      width: `${Math.max(4, (item.value / maxValue) * 100)}%`,
+                    }}
                   />
                 </div>
               </div>
