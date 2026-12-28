@@ -191,7 +191,10 @@ export default function VoiceDemoSection() {
             </div>
 
             {/* language / voice picker */}
-            <div className="bg-white/80 p-4 backdrop-blur sm:p-5">
+            <div
+              id="languages"
+              className="bg-white/80 p-4 backdrop-blur sm:p-5"
+            >
               <div className="text-graphite px-1 text-[11px] font-bold tracking-[.14em] uppercase">
                 Choose a language
               </div>
