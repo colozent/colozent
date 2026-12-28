@@ -59,7 +59,7 @@ export default function AboutPageContent() {
   return (
     <main id="top" className="text-midnight-ink bg-white">
       <Header />
-      <section className="relative overflow-hidden px-5 pt-36 pb-20 sm:px-8 lg:pt-44">
+      <section className="relative overflow-hidden px-5 pt-32 pb-10 sm:px-8 lg:pt-36">
         <div className="absolute top-20 left-1/2 h-[480px] w-[760px] -translate-x-1/2 rounded-full bg-[radial-gradient(circle,rgba(255,110,110,.36),rgba(255,196,87,.17)_45%,transparent_72%)] blur-2xl" />
         <div className="relative mx-auto max-w-[1440px]">
           <motion.div
@@ -108,7 +108,7 @@ export default function AboutPageContent() {
         </div>
       </section>
 
-      <section className="px-5 py-16 sm:px-8 lg:py-24">
+      <section className="px-5 py-8 sm:px-8 lg:py-12">
         <div className="mx-auto max-w-360">
           <div className="grid gap-10 lg:grid-cols-[.78fr_1.22fr] lg:items-end">
             <div>
@@ -158,7 +158,7 @@ export default function AboutPageContent() {
         </div>
       </section>
 
-      <section className="px-5 py-16 sm:px-8 lg:py-24">
+      <section className="px-5 py-8 sm:px-8 lg:py-12">
         <div className="mx-auto max-w-360">
           <div className="max-w-175">
             <div className="text-brand text-xs font-bold tracking-[.14em] uppercase">
@@ -195,7 +195,7 @@ export default function AboutPageContent() {
         </div>
       </section>
 
-      <section className="px-5 py-16 sm:px-8">
+      <section className="px-5 py-8 sm:px-8">
         <div className="bg-brand-tint mx-auto flex max-w-[1440px] flex-col items-start justify-between gap-8 rounded-[38px] p-8 sm:p-12 lg:flex-row lg:items-end">
           <div>
             <div className="text-brand text-xs font-bold tracking-[.14em] uppercase">

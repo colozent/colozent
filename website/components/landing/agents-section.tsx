@@ -89,7 +89,7 @@ export default function VoiceLanguageSection() {
   return (
     <section
       id="agents"
-      className="relative px-5 py-14 sm:px-8 sm:py-16 lg:py-20"
+      className="relative px-5 py-8 sm:px-8 sm:py-10 lg:py-12"
     >
       <span id="languages" className="absolute top-0" aria-hidden="true" />
       <div className="mx-auto max-w-[1440px]">

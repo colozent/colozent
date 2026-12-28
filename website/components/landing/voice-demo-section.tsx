@@ -98,7 +98,7 @@ export default function VoiceDemoSection() {
   };
 
   return (
-    <section id="demo" className="px-5 py-14 sm:px-8 sm:py-16 lg:py-24">
+    <section id="demo" className="px-5 py-8 sm:px-8 sm:py-10 lg:py-12">
       <div className="mx-auto max-w-[1440px]">
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
           <div>

@@ -56,7 +56,7 @@ export default function PrivacyContent() {
   return (
     <main id="top" className="text-midnight-ink bg-white">
       <Header />
-      <section className="px-5 pt-36 pb-20 sm:px-8 lg:pt-44">
+      <section className="px-5 pt-32 pb-10 sm:px-8 lg:pt-36">
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[.55fr_1.45fr]">
           <aside className="lg:sticky lg:top-32 lg:self-start">
             <div className="text-brand text-xs font-bold tracking-[.14em] uppercase">

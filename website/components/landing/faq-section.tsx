@@ -9,7 +9,7 @@ import { faqs } from "@/content/faqs";
 export default function FaqSection() {
   const [open, setOpen] = useState(0);
   return (
-    <section className="px-5 py-14 sm:px-8 sm:py-16 lg:py-20">
+    <section className="px-5 py-8 sm:px-8 sm:py-10 lg:py-12">
       <div className="mx-auto grid max-w-[1440px] gap-12 lg:grid-cols-[.62fr_1.38fr] lg:gap-20">
         <div>
           <div className="text-brand text-xs font-bold tracking-[.12em] uppercase">

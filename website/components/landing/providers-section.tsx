@@ -18,7 +18,7 @@ const providers = [
 
 export default function ProvidersSection() {
   return (
-    <section className="px-5 py-14 sm:px-8 sm:py-16 lg:py-20">
+    <section className="px-5 py-8 sm:px-8 sm:py-10 lg:py-12">
       <div className="bg-brand-tint rounded-featured mx-auto max-w-[1440px] overflow-hidden p-7 sm:p-12 lg:p-16">
         <div className="grid gap-14 lg:grid-cols-[.9fr_1.1fr] lg:items-center">
           <div>

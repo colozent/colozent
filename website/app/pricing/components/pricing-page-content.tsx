@@ -141,7 +141,7 @@ export default function PricingPageContent() {
     <main id="top" className="text-midnight-ink bg-white">
       <Header />
 
-      <section className="relative overflow-hidden px-5 pt-36 pb-14 sm:px-8 sm:pb-16 lg:pt-44">
+      <section className="relative overflow-hidden px-5 pt-32 pb-10 sm:px-8 sm:pb-10 lg:pt-36">
         <div className="bg-brand-tint absolute top-24 left-[10%] h-80 w-80 rounded-full blur-[100px]" />
         <div className="bg-gold-tint absolute top-32 right-[8%] h-72 w-72 rounded-full blur-[100px]" />
         <div className="relative mx-auto max-w-[1440px]">
@@ -167,7 +167,7 @@ export default function PricingPageContent() {
         </div>
       </section>
 
-      <section className="px-5 pb-14 sm:px-8 sm:pb-16">
+      <section className="px-5 pb-8 sm:px-8 sm:pb-10">
         <div className="bg-brand-tint mx-auto max-w-[1440px] rounded-[36px] p-8 sm:p-12">
           <h2 className="text-[clamp(1.9rem,3vw,2.8rem)] leading-[1.05] font-bold tracking-[-.04em] lg:font-semibold">
             What is included in every package?
@@ -190,7 +190,7 @@ export default function PricingPageContent() {
         </div>
       </section>
 
-      <section className="px-5 pb-14 sm:px-8 sm:pb-16">
+      <section className="px-5 pb-8 sm:px-8 sm:pb-10">
         <div className="border-mist mx-auto max-w-[1440px] rounded-[32px] border p-8 sm:p-10">
           <div className="flex items-center gap-3">
             <span className="bg-gold-tint text-gold-deep grid h-11 w-11 place-items-center rounded-2xl">
@@ -214,7 +214,7 @@ export default function PricingPageContent() {
         </div>
       </section>
 
-      <section className="px-5 pb-16 sm:px-8 sm:pb-20">
+      <section className="px-5 pb-8 sm:px-8 sm:pb-10">
         <div className="bg-midnight-ink relative mx-auto max-w-[1440px] overflow-hidden rounded-[44px] p-9 text-center text-white sm:p-16">
           <div className="bg-brand/30 pointer-events-none absolute -top-32 -left-24 h-96 w-96 rounded-full blur-[110px]" />
           <div className="bg-gold/15 pointer-events-none absolute -right-24 -bottom-32 h-96 w-96 rounded-full blur-[110px]" />

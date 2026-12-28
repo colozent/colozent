@@ -12,7 +12,7 @@ export default function ContactPageContent() {
   return (
     <main id="top" className="text-midnight-ink min-h-screen bg-white">
       <Header />
-      <section className="relative overflow-hidden px-5 pt-36 pb-16 sm:px-8 lg:pt-44 lg:pb-24">
+      <section className="relative overflow-hidden px-5 pt-32 pb-10 sm:px-8 lg:pt-36 lg:pb-12">
         <div className="bg-brand-tint/70 absolute top-20 left-[8%] h-72 w-72 rounded-full blur-[90px]" />
         <div className="bg-muted/55 absolute top-36 right-[5%] h-80 w-80 rounded-full blur-[100px]" />
 
