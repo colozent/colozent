@@ -55,7 +55,7 @@ const STEP = 250;
 const inr = (value: number) => `₹${Math.round(value).toLocaleString("en-IN")}`;
 const rate = (value: number) => `₹${value.toFixed(2)}/min`;
 
-export default function CostCalculatorSection() {
+export default function CostCalculatorSection({ standalone = false }: { standalone?: boolean }) {
   const [minutes, setMinutes] = useState(5000);
   const [picks, setPicks] = useState<Record<LayerKey, string>>({
     llm: "gpt-4o-mini",
@@ -111,6 +111,7 @@ export default function CostCalculatorSection() {
   return (
     <section id="calculator" className="px-5 py-8 sm:px-8 sm:py-10 lg:py-12">
       <div className="mx-auto max-w-[1440px]">
+{!standalone && (
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div>
             <Eyebrow>Live cost calculator</Eyebrow>
@@ -126,6 +127,7 @@ export default function CostCalculatorSection() {
             charges are quoted separately, never hidden inside.
           </p>
         </div>
+        )}
 
         <div className="border-mist mt-10 overflow-hidden rounded-[36px] border bg-white shadow-[0_30px_80px_rgba(82,26,26,.08)]">
           <div className="grid lg:grid-cols-[1.3fr_.7fr]">

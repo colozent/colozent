@@ -55,13 +55,14 @@ const captured = [
   { icon: Smile, label: "Sentiment", value: "Positive" },
 ];
 
-export default function InsideCallSection() {
+export default function InsideCallSection({ standalone = false }: { standalone?: boolean }) {
   return (
     <section
       id="inside-call"
       className="px-5 py-8 sm:px-8 sm:py-10 lg:py-12"
     >
       <div className="mx-auto max-w-[1440px]">
+{!standalone && (
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div>
             <Eyebrow>Inside every call</Eyebrow>
@@ -77,6 +78,7 @@ export default function InsideCallSection() {
             dashboard the moment the call ends.
           </p>
         </div>
+        )}
 
         <div className="mt-10 grid gap-5 lg:grid-cols-[1.15fr_.85fr] lg:gap-6">
           {/* conversation replay */}
