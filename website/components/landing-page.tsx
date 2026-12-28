@@ -1,4 +1,4 @@
-import AgentsSection from "./landing/agents-section";
+import InsideCallSection from "./landing/inside-call-section";
 import CostCalculatorSection from "./landing/cost-calculator-section";
 import ConversationSection from "./landing/conversation-section";
 import CreationSection from "./landing/creation-section";
@@ -23,7 +23,7 @@ export default function LandingPage() {
         <Hero />
         <CreationSection />
         {/* <ConversationSection /> */}
-        <AgentsSection />
+        <InsideCallSection />
         <VoiceDemoSection />
         <ProvidersSection />
         <CostCalculatorSection />
