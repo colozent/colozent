@@ -4,8 +4,8 @@ import { AnimatePresence, motion } from "framer-motion";
 import {
   ArrowUpRight,
   BadgeIndianRupee,
+  Calculator,
   Headphones,
-  Languages,
   Menu,
   MessageCircle,
   MessageSquare,
@@ -13,16 +13,16 @@ import {
   UserRound,
   X,
 } from "lucide-react";
+import Link from "next/link";
 import { useEffect, useState } from "react";
 
 import { ArrowButton, LogoMark } from "./primitives";
-import { useSectionNav } from "@/components/section-link";
 
 const links = [
   { href: "/about", icon: UserRound, label: "About" },
-  { href: "/#inside-call", icon: MessageSquare, label: "Inside a call" },
-  { href: "/#demo", icon: Headphones, label: "Free demo" },
-  { href: "/#languages", icon: Languages, label: "Languages" },
+  { href: "/inside-call", icon: MessageSquare, label: "Inside a call" },
+  { href: "/demo", icon: Headphones, label: "Free demo" },
+  { href: "/calculator", icon: Calculator, label: "Cost calculator" },
   { href: "/pricing", icon: BadgeIndianRupee, label: "Pricing" },
 ];
 
@@ -47,13 +47,6 @@ const linkVariants = {
 export default function Header() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const navigateToSection = useSectionNav();
-
-  /** intercept in-page anchors so the URL never gains a #fragment */
-  const clickTo = (href: string) =>
-    href.startsWith("/#")
-      ? navigateToSection(href.slice(2))
-      : () => {};
 
   useEffect(() => {
     window.history.scrollRestoration = "manual";
@@ -111,15 +104,14 @@ export default function Header() {
           {links.map((item) => {
             const Icon = item.icon;
             return (
-              <a
+              <Link
                 key={item.href}
                 href={item.href}
-                onClick={clickTo(item.href)}
                 className="group hover:bg-fog hover:text-brand relative flex items-center gap-1.5 rounded-full px-3 py-2 transition-all"
               >
                 <Icon className="text-slate group-hover:text-brand h-3.5 w-3.5 transition-colors" />
                 {item.label}
-              </a>
+              </Link>
             );
           })}
         </nav>
@@ -190,13 +182,11 @@ export default function Header() {
                 {links.map((item, index) => {
                   const Icon = item.icon;
                   return (
-                    <motion.a
-                      variants={linkVariants}
-                      key={item.href}
+                    <motion.div variants={linkVariants} key={item.href}>
+                    <Link
                       href={item.href}
-                      onClick={(event) => {
+                      onClick={() => {
                         setOpen(false);
-                        clickTo(item.href)(event);
                       }}
                       className="group flex min-h-[66px] items-center rounded-[22px] border border-white/80 bg-white/65 px-3.5 shadow-[0_10px_35px_rgba(70,25,25,.05)] backdrop-blur-xl transition-colors hover:bg-white"
                     >
@@ -210,7 +200,8 @@ export default function Header() {
                         0{index + 1}
                       </span>
                       <ArrowUpRight className="text-slate group-hover:text-brand h-4 w-4 transition-all group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                    </motion.a>
+                    </Link>
+                    </motion.div>
                   );
                 })}
               </nav>
