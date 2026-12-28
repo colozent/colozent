@@ -1,172 +1,249 @@
-'use client';
-import { motion } from 'framer-motion';
+import { ArrowRight, Check, CircleAlert, Sparkles } from "lucide-react";
+
+import Footer from "@/components/landing/footer";
+import Header from "@/components/landing/header";
+import { Eyebrow } from "@/components/landing/primitives";
+import { WHATSAPP_HREF } from "@/components/floating-contact";
 import {
-  ArrowRight,
-  BadgeIndianRupee,
-  Check,
-  CircleAlert,
-  PhoneCall,
-  WalletCards,
-} from 'lucide-react';
+  importantPackageInfo,
+  includedInEveryPackage,
+  pricingPlans,
+  type PricingPlan,
+} from "@/content/pricing-plans";
 
-import Footer from '@/components/landing/footer';
-import Header from '@/components/landing/header';
+const cardStyles: Record<PricingPlan["variant"], string> = {
+  dark: "bg-midnight-ink border-gold/35 text-white border shadow-[0_34px_90px_rgba(20,16,17,.35)]",
+  featured:
+    "bg-[linear-gradient(160deg,#8f0b10_0%,#d7141a_55%,#ff6b3d_130%)] text-white shadow-[0_36px_90px_rgba(215,20,26,.30)] lg:-translate-y-4",
+  light: "border-mist bg-white border shadow-[0_24px_70px_rgba(82,26,26,.08)]",
+};
 
-const included = [
-  'Create and configure voice agents',
-  'Inbound and outbound calling',
-  'Voice and language selection',
-  'Call history and usage visibility',
-  'One selected AI model per agent',
-];
+const isDarkCard = (variant: PricingPlan["variant"]) => variant !== "light";
 
-const layers = [
-  {
-    text: 'The core per-minute platform charge for running the agent.',
-    title: 'Voice-agent usage',
-  },
-  {
-    text: 'Model cost can vary based on the model assigned to the agent.',
-    title: 'Selected AI model',
-  },
-  {
-    text: 'Phone-number and carrier costs can vary by destination and provider.',
-    title: 'Telephony',
-  },
-];
+function PlanCard({ plan }: { plan: PricingPlan }) {
+  const dark = isDarkCard(plan.variant);
+  return (
+    <article
+      className={`relative flex flex-col overflow-hidden rounded-[32px] p-7 sm:p-8 ${cardStyles[plan.variant]}`}
+    >
+      {plan.badge && (
+        <span className="bg-gold text-midnight-ink absolute top-6 right-6 rounded-full px-3.5 py-1.5 text-[11px] font-bold tracking-[.08em] uppercase shadow-[0_10px_26px_rgba(255,184,0,.4)]">
+          {plan.badge}
+        </span>
+      )}
+
+      <div className="text-[13px] font-bold tracking-[.12em] uppercase">
+        {plan.name}
+      </div>
+
+      <div className="mt-4 flex items-end gap-2">
+        <span className="text-[clamp(2.5rem,3.4vw,3.3rem)] leading-[1] font-bold tracking-[-.04em]">
+          {plan.price}
+        </span>
+        <span className={dark ? "pb-1.5 text-sm text-white/70" : "text-slate pb-1.5 text-sm"}>
+          per month
+        </span>
+      </div>
+
+      <span
+        className={`mt-4 inline-flex w-fit items-center gap-2 rounded-full px-3.5 py-2 text-xs font-semibold ${
+          plan.variant === "featured"
+            ? "bg-white/15 text-white"
+            : dark
+              ? "bg-gold/15 text-gold-soft"
+              : "bg-brand-tint text-brand-deep"
+        }`}
+      >
+        <Sparkles className="h-3.5 w-3.5" />
+        {plan.minutes}
+      </span>
+
+      <p className="mt-5 text-base leading-6 font-semibold">{plan.tagline}</p>
+      <p
+        className={`mt-3 text-sm leading-6 ${
+          dark ? "text-white/78" : "text-slate"
+        }`}
+      >
+        {plan.description}
+      </p>
+
+      <a
+        href="/contact"
+        className={`group mt-6 inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 text-sm font-semibold transition-all hover:-translate-y-0.5 ${
+          plan.variant === "featured"
+            ? "bg-white text-brand shadow-[0_14px_34px_rgba(20,16,17,.25)]"
+            : plan.variant === "dark"
+              ? "bg-gold text-midnight-ink shadow-[0_14px_34px_rgba(255,184,0,.3)]"
+              : "bg-brand text-white shadow-[0_14px_34px_rgba(215,20,26,.25)]"
+        }`}
+      >
+        Get {plan.name}
+        <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+      </a>
+
+      <div
+        className={`mt-8 border-t pt-6 ${dark ? "border-white/12" : "border-mist"}`}
+      >
+        <div
+          className={`text-[11px] font-bold tracking-[.14em] uppercase ${
+            dark ? "text-gold-soft" : "text-brand"
+          }`}
+        >
+          Specifications
+        </div>
+        <ul className="mt-4 space-y-2.5">
+          {plan.specs.map((spec) => (
+            <li key={spec} className="flex items-start gap-2.5 text-sm leading-6">
+              <Check
+                className={`mt-1 h-4 w-4 shrink-0 ${
+                  dark ? "text-gold" : "text-brand"
+                }`}
+              />
+              <span className={dark ? "text-white/82" : "text-graphite"}>
+                {spec}
+              </span>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div
+        className={`mt-7 border-t pt-6 ${dark ? "border-white/12" : "border-mist"}`}
+      >
+        <div
+          className={`text-[11px] font-bold tracking-[.14em] uppercase ${
+            dark ? "text-gold-soft" : "text-brand"
+          }`}
+        >
+          Ideal use cases
+        </div>
+        <ul className="mt-4 space-y-2.5">
+          {plan.useCases.map((useCase) => (
+            <li key={useCase} className="flex items-start gap-2.5 text-sm leading-6">
+              <span
+                className={`mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full ${
+                  dark ? "bg-gold" : "bg-gold-deep"
+                }`}
+              />
+              <span className={dark ? "text-white/82" : "text-graphite"}>
+                {useCase}
+              </span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </article>
+  );
+}
 
 export default function PricingPageContent() {
   return (
     <main id="top" className="text-midnight-ink bg-white">
       <Header />
-      <section className="relative overflow-hidden px-5 pt-36 pb-16 sm:px-8 lg:pt-44">
-        <div className="bg-brand-tint absolute top-24 left-[12%] h-80 w-80 rounded-full blur-[100px]" />
-        <div className="bg-muted/60 absolute top-28 right-[9%] h-72 w-72 rounded-full blur-[100px]" />
+
+      <section className="relative overflow-hidden px-5 pt-36 pb-14 sm:px-8 sm:pb-16 lg:pt-44">
+        <div className="bg-brand-tint absolute top-24 left-[10%] h-80 w-80 rounded-full blur-[100px]" />
+        <div className="bg-gold-tint absolute top-32 right-[8%] h-72 w-72 rounded-full blur-[100px]" />
         <div className="relative mx-auto max-w-[1440px]">
-          <motion.div
-            initial={{ opacity: 0, y: 22 }}
-            animate={{ opacity: 1, y: 0 }}
-            className="mx-auto max-w-[850px] text-center"
-          >
-            <div className="text-brand text-xs font-bold tracking-[.14em] uppercase">
-              Pricing
-            </div>
-            <h1 className="mt-6 text-[clamp(3.7rem,8vw,7.2rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.075em] lg:leading-[.88]">
-              Fund the wallet. Pay as calls run.
+          <div className="mx-auto max-w-[880px] text-center">
+            <Eyebrow className="justify-center">Pricing</Eyebrow>
+            <h1 className="text-[clamp(3rem,6.4vw,5.6rem)] leading-[.95] font-bold tracking-[-.055em] lg:font-semibold lg:tracking-[-.07em] lg:leading-[.9]">
+              Pick a plan.
+              <br />
+              We answer the calls.
             </h1>
-            <p className="text-slate mx-auto mt-8 max-w-[690px] text-lg leading-8">
-              We are currently shaping the final commercial plans. This page
-              presents the proposed usage-based structure for internal
-              review—not a final price commitment.
-            </p>
-          </motion.div>
-          <div className="mx-auto mt-14 grid max-w-[1120px] gap-4 lg:grid-cols-[1.08fr_.92fr]">
-            <motion.div
-              initial={{ opacity: 0, x: -20 }}
-              animate={{ opacity: 1, x: 0 }}
-              className="bg-brand relative overflow-hidden rounded-[38px] p-8 text-white sm:p-10"
-            >
-              <div className="bg-gold-soft/30 absolute -top-20 -right-20 h-72 w-72 rounded-full blur-[70px]" />
-              <div className="relative">
-                <span className="grid h-12 w-12 place-items-center rounded-2xl bg-white/15">
-                  <WalletCards className="h-5 w-5" />
-                </span>
-                <div className="text-gold-soft mt-9 text-sm font-semibold">
-                  Proposed wallet model
-                </div>
-                <h2 className="mt-3 text-[clamp(2.5rem,5vw,4.5rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.06em] lg:leading-[.95]">
-                  Usage stays visible as it happens.
-                </h2>
-                <p className="mt-5 max-w-[560px] text-sm leading-7 text-white/82">
-                  Add funds to a business wallet, see the applicable call rate,
-                  and review the deduction after each completed call.
-                </p>
-                <a
-                  href="/contact"
-                  className="group text-brand mt-8 inline-flex min-h-12 items-center gap-3 rounded-full bg-white px-6 text-sm font-semibold"
-                >
-                  Discuss pricing{' '}
-                  <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-                </a>
-              </div>
-            </motion.div>
-            <motion.div
-              initial={{ opacity: 0, x: 20 }}
-              animate={{ opacity: 1, x: 0 }}
-              className="border-mist rounded-[38px] border bg-white p-8 sm:p-10"
-            >
-              <div className="flex items-center gap-3">
-                <span className="bg-fog text-brand grid h-11 w-11 place-items-center rounded-2xl">
-                  <BadgeIndianRupee className="h-5 w-5" />
-                </span>
-                <div>
-                  <div className="font-semibold">
-                    Included in the proposed model
-                  </div>
-                  <div className="text-slate mt-1 text-xs">
-                    Final packaging is pending review
-                  </div>
-                </div>
-              </div>
-              <div className="mt-8 space-y-4">
-                {included.map((item) => (
-                  <div
-                    key={item}
-                    className="text-graphite flex items-start gap-3 text-sm"
-                  >
-                    <Check className="text-brand mt-0.5 h-4 w-4 shrink-0" />
-                    {item}
-                  </div>
-                ))}
-              </div>
-              <div className="bg-background mt-8 rounded-2xl p-4 text-xs leading-5 text-amber-900">
-                <CircleAlert className="mb-2 h-4 w-4" />
-                Taxes, telephony, model costs, minimum recharge, refunds, and
-                validity rules are still to be confirmed.
-              </div>
-            </motion.div>
-          </div>
-        </div>
-      </section>
-      <section className="px-5 py-16 sm:px-8 lg:py-24">
-        <div className="mx-auto max-w-[1440px]">
-          <div className="max-w-[720px]">
-            <div className="text-brand text-xs font-bold tracking-[.14em] uppercase">
-              How a call may be priced
-            </div>
-            <h2 className="mt-5 text-[clamp(2.8rem,5vw,4.7rem)] font-bold tracking-[-.025em] leading-[1.06] lg:font-semibold lg:tracking-[-.06em] lg:leading-[.97]">
-              Three cost layers to confirm.
-            </h2>
-            <p className="text-slate mt-5 text-base leading-7">
-              The final rate shown to a customer should make every applicable
-              layer clear before calls begin.
+            <p className="text-slate mx-auto mt-7 max-w-[680px] text-base leading-7 sm:text-lg sm:leading-8">
+              Monthly AI receptionist packages with generous call minutes,
+              managed telephony and a white-labelled dashboard — so your team
+              focuses on customers, not call queues.
             </p>
           </div>
-          <div className="mt-12 grid gap-4 md:grid-cols-3">
-            {layers.map((item, index) => (
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.08 }}
-                key={item.title}
-                className="border-mist rounded-[28px] border p-7"
-              >
-                <div className="text-brand text-xs font-bold">
-                  0{index + 1}
-                </div>
-                <h3 className="mt-8 text-xl font-semibold">{item.title}</h3>
-                <p className="text-slate mt-3 text-sm leading-7">{item.text}</p>
-              </motion.div>
+
+          <div className="mt-14 grid gap-5 lg:mt-20 lg:grid-cols-3 lg:gap-6">
+            {pricingPlans.map((plan) => (
+              <PlanCard key={plan.id} plan={plan} />
             ))}
           </div>
-          <div className="bg-fog text-graphite mt-5 flex items-center gap-3 rounded-3xl p-5 text-sm">
-            <PhoneCall className="text-brand h-5 w-5 shrink-0" />
-            Final rates and billing rules will be added after commercial,
-            provider, and compliance review.
+        </div>
+      </section>
+
+      <section className="px-5 pb-14 sm:px-8 sm:pb-16">
+        <div className="bg-brand-tint mx-auto max-w-[1440px] rounded-[36px] p-8 sm:p-12">
+          <h2 className="text-[clamp(1.9rem,3vw,2.8rem)] leading-[1.05] font-bold tracking-[-.04em] lg:font-semibold">
+            What is included in every package?
+          </h2>
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {includedInEveryPackage.map((item) => (
+              <div
+                key={item}
+                className="flex items-start gap-3 rounded-2xl border border-white/70 bg-white/70 p-4 backdrop-blur"
+              >
+                <span className="bg-brand grid h-8 w-8 shrink-0 place-items-center rounded-full text-white">
+                  <Check className="h-4 w-4" />
+                </span>
+                <span className="text-graphite text-sm leading-6 font-medium">
+                  {item}
+                </span>
+              </div>
+            ))}
           </div>
         </div>
       </section>
+
+      <section className="px-5 pb-14 sm:px-8 sm:pb-16">
+        <div className="border-mist mx-auto max-w-[1440px] rounded-[32px] border p-8 sm:p-10">
+          <div className="flex items-center gap-3">
+            <span className="bg-gold-tint text-gold-deep grid h-11 w-11 place-items-center rounded-2xl">
+              <CircleAlert className="h-5 w-5" />
+            </span>
+            <h2 className="text-xl font-bold tracking-[-.02em] sm:text-2xl">
+              Important package information
+            </h2>
+          </div>
+          <ul className="mt-6 grid gap-3 sm:grid-cols-2">
+            {importantPackageInfo.map((item) => (
+              <li
+                key={item}
+                className="text-slate flex items-start gap-2.5 text-sm leading-6"
+              >
+                <span className="bg-gold-deep mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full" />
+                {item}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="px-5 pb-16 sm:px-8 sm:pb-20">
+        <div className="bg-midnight-ink relative mx-auto max-w-[1440px] overflow-hidden rounded-[44px] p-9 text-center text-white sm:p-16">
+          <div className="bg-brand/30 pointer-events-none absolute -top-32 -left-24 h-96 w-96 rounded-full blur-[110px]" />
+          <div className="bg-gold/15 pointer-events-none absolute -right-24 -bottom-32 h-96 w-96 rounded-full blur-[110px]" />
+          <div className="relative mx-auto max-w-[820px]">
+            <h2 className="text-[clamp(2rem,4vw,3.6rem)] leading-[1.05] font-bold tracking-[-.045em] lg:font-semibold lg:tracking-[-.06em]">
+              Let our AI receptionist handle your calls, while your team
+              focuses on running your business.
+            </h2>
+            <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
+              <a
+                href="/contact"
+                className="group inline-flex min-h-13 items-center justify-center gap-2 rounded-full bg-white px-7 text-sm font-semibold text-midnight-ink transition-transform hover:-translate-y-0.5"
+              >
+                Talk to sales
+                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+              </a>
+              <a
+                href={WHATSAPP_HREF}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex min-h-13 items-center justify-center gap-2 rounded-full bg-[#25D366] px-7 text-sm font-semibold text-white transition-transform hover:-translate-y-0.5"
+              >
+                WhatsApp us
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <Footer />
     </main>
   );

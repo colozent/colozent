@@ -226,6 +226,23 @@
   }
 }
 
+/* Floating WhatsApp button pulse */
+@keyframes wa-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgb(37 211 102 / 40%);
+  }
+  70% {
+    box-shadow: 0 0 0 18px rgb(37 211 102 / 0%);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgb(37 211 102 / 0%);
+  }
+}
+
+.wa-pulse {
+  animation: wa-pulse 2.6s ease-out infinite;
+}
+
 /* Brand gradient headline treatment */
 .text-gradient-brand {
   background: linear-gradient(
