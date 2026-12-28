@@ -1,4 +1,8 @@
+"use client";
+
 import { ArrowUpRight, Mail, Radio } from "lucide-react";
+
+import { useSectionNav } from "@/components/section-link";
 
 import { LogoMark } from "./primitives";
 
@@ -98,6 +102,7 @@ const SocialIcon = ({ platform }: { platform: string }) => {
 };
 
 export default function Footer() {
+  const navigateToSection = useSectionNav();
   return (
     <footer className="px-5 pb-6 sm:px-8">
       <div className="bg-midnight-ink relative mx-auto flex min-h-[590px] max-w-[1440px] flex-col justify-between overflow-hidden rounded-[44px] p-8 text-white sm:p-12 lg:p-20">
@@ -158,6 +163,11 @@ export default function Footer() {
                     <a
                       key={label}
                       href={href}
+                      onClick={
+                        href.startsWith("/#")
+                          ? navigateToSection(href.slice(2))
+                          : undefined
+                      }
                       target={href.startsWith("http") ? "_blank" : undefined}
                       rel={href.startsWith("http") ? "noreferrer" : undefined}
                       className="group flex w-fit items-center gap-1.5 text-sm text-white/78 transition-colors hover:text-white"

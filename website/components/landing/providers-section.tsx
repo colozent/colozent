@@ -8,6 +8,7 @@ import {
   SlidersHorizontal,
 } from 'lucide-react';
 import Image from 'next/image';
+import Link from 'next/link';
 
 const providers = [
   { logo: '/images/providers/openai.png', name: 'OpenAI', rate: 'from ₹5.20/min' },
@@ -106,13 +107,13 @@ export default function ProvidersSection() {
                 </motion.div>
               ))}
             </div>
-            <a
-              href="#pricing"
+            <Link
+              href="/pricing"
               className="group bg-midnight-ink mt-5 flex items-center justify-between rounded-full px-5 py-4 text-sm font-semibold text-white"
             >
               See how usage is priced{' '}
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-            </a>
+            </Link>
           </div>
         </div>
       </div>

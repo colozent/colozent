@@ -16,6 +16,7 @@ import {
 import { useEffect, useState } from "react";
 
 import { ArrowButton, LogoMark } from "./primitives";
+import { useSectionNav } from "@/components/section-link";
 
 const links = [
   { href: "/about", icon: UserRound, label: "About" },
@@ -46,6 +47,13 @@ const linkVariants = {
 export default function Header() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const navigateToSection = useSectionNav();
+
+  /** intercept in-page anchors so the URL never gains a #fragment */
+  const clickTo = (href: string) =>
+    href.startsWith("/#")
+      ? navigateToSection(href.slice(2))
+      : () => {};
 
   useEffect(() => {
     window.history.scrollRestoration = "manual";
@@ -106,6 +114,7 @@ export default function Header() {
               <a
                 key={item.href}
                 href={item.href}
+                onClick={clickTo(item.href)}
                 className="group hover:bg-fog hover:text-brand relative flex items-center gap-1.5 rounded-full px-3 py-2 transition-all"
               >
                 <Icon className="text-slate group-hover:text-brand h-3.5 w-3.5 transition-colors" />
@@ -185,8 +194,9 @@ export default function Header() {
                       variants={linkVariants}
                       key={item.href}
                       href={item.href}
-                      onClick={() => {
+                      onClick={(event) => {
                         setOpen(false);
+                        clickTo(item.href)(event);
                       }}
                       className="group flex min-h-[66px] items-center rounded-[22px] border border-white/80 bg-white/65 px-3.5 shadow-[0_10px_35px_rgba(70,25,25,.05)] backdrop-blur-xl transition-colors hover:bg-white"
                     >

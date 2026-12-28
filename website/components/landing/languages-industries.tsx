@@ -2,6 +2,8 @@
 
 import { AnimatePresence, motion } from 'framer-motion';
 import { ArrowRight, Check, Languages, Play, Square } from 'lucide-react';
+
+import { useSectionNav } from '@/components/section-link';
 import { useState } from 'react';
 
 import { cn } from '@/lib/utils';
@@ -76,6 +78,7 @@ const languages = [
 ];
 
 export default function LanguagesIndustries() {
+  const navigateToSection = useSectionNav();
   const [active, setActive] = useState(0);
   const [playing, setPlaying] = useState(false);
   const current = languages[active];
@@ -138,6 +141,7 @@ export default function LanguagesIndustries() {
             </p>
             <a
               href="#final-cta"
+              onClick={navigateToSection("final-cta")}
               className="group text-brand mt-5 inline-flex items-center gap-2 text-sm font-semibold"
             >
               Request a language

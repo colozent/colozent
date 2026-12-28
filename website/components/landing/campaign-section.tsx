@@ -2,11 +2,14 @@
 import { motion } from 'framer-motion';
 import { ArrowRight, Check, FileSpreadsheet, Pause } from 'lucide-react';
 
+import { useSectionNav } from '@/components/section-link';
+
 import { cn } from '@/lib/utils';
 
 import { ArrowButton, SectionHeading } from './primitives';
 
 export default function CampaignSection() {
+  const navigateToSection = useSectionNav();
   return (
     <section id="campaigns" className="px-5 py-8 sm:px-8 sm:py-10 lg:py-12">
       <div className="mx-auto max-w-[1440px]">
@@ -22,7 +25,7 @@ export default function CampaignSection() {
             }
             body="Upload your leads, choose an agent, and launch structured outbound calls without dialing one contact at a time."
           />
-          <ArrowButton dark href="#final-cta">
+          <ArrowButton dark href="#final-cta" onClick={navigateToSection("final-cta")}>
             Create a campaign
           </ArrowButton>
         </div>

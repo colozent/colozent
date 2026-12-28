@@ -5,6 +5,7 @@ import CreationSection from "./landing/creation-section";
 import FaqSection from "./landing/faq-section";
 import Footer from "./landing/footer";
 import Header from "./landing/header";
+import { HashCleaner } from "./section-link";
 import Hero from "./landing/hero";
 import IndustryTrustSection from "./landing/industry-trust-section";
 import ProvidersSection from "./landing/providers-section";
@@ -19,6 +20,7 @@ export default function LandingPage() {
       <StructuredData />
       <ScrollProgress />
       <Header />
+      <HashCleaner />
       <main>
         <Hero />
         <CreationSection />
