@@ -1,5 +1,5 @@
 import AgentsSection from "./landing/agents-section";
-import BillingSection from "./landing/billing-section";
+import CostCalculatorSection from "./landing/cost-calculator-section";
 import ConversationSection from "./landing/conversation-section";
 import CreationSection from "./landing/creation-section";
 import FaqSection from "./landing/faq-section";
@@ -26,7 +26,7 @@ export default function LandingPage() {
         <AgentsSection />
         <VoiceDemoSection />
         <ProvidersSection />
-        <BillingSection />
+        <CostCalculatorSection />
         <VisionAndCta />
         {/* <IndustryTrustSection /> */}
         <FaqSection />
