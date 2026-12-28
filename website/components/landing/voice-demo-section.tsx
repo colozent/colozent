@@ -32,7 +32,7 @@ const industryIcons: Record<IndustryId, typeof Building2> = {
   support: Headphones,
 };
 
-export default function VoiceDemoSection() {
+export default function VoiceDemoSection({ standalone = false }: { standalone?: boolean }) {
   const [industry, setIndustry] = useState<IndustryId>("real-estate");
   const [lang, setLang] = useState("hi-IN");
   const [playing, setPlaying] = useState(false);
@@ -100,6 +100,7 @@ export default function VoiceDemoSection() {
   return (
     <section id="demo" className="px-5 py-8 sm:px-8 sm:py-10 lg:py-12">
       <div className="mx-auto max-w-[1440px]">
+{!standalone && (
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
           <div>
             <Eyebrow>
@@ -114,6 +115,7 @@ export default function VoiceDemoSection() {
             free for anyone to test — no login, no wallet, no commitment.
           </p>
         </div>
+        )}
 
         <div className="border-mist bg-muted/60 mt-10 overflow-hidden rounded-[32px] border sm:mt-12">
           {/* industry tabs */}
@@ -191,7 +193,10 @@ export default function VoiceDemoSection() {
             </div>
 
             {/* language / voice picker */}
-            <div className="bg-white/80 p-4 backdrop-blur sm:p-5">
+            <div
+              id="languages"
+              className="bg-white/80 p-4 backdrop-blur sm:p-5"
+            >
               <div className="text-graphite px-1 text-[11px] font-bold tracking-[.14em] uppercase">
                 Choose a language
               </div>

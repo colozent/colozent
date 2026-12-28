@@ -27,13 +27,16 @@ export const ArrowButton = ({
   children,
   dark = false,
   href = "#",
+  onClick,
 }: {
   children: React.ReactNode;
   dark?: boolean;
   href?: string;
+  onClick?: React.MouseEventHandler<HTMLAnchorElement>;
 }) => (
   <a
     href={href}
+    onClick={onClick}
     className={cn(
       "group inline-flex min-h-12 items-center justify-center gap-3 rounded-full px-6 py-3 text-base font-semibold transition-all duration-300 active:scale-[.98]",
       dark

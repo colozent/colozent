@@ -19,10 +19,28 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${BASE}/pricing`,
     },
     {
+      changeFrequency: "weekly",
+      lastModified,
+      priority: 0.9,
+      url: `${BASE}/calculator`,
+    },
+    {
+      changeFrequency: "weekly",
+      lastModified,
+      priority: 0.9,
+      url: `${BASE}/demo`,
+    },
+    {
       changeFrequency: "monthly",
       lastModified,
       priority: 0.8,
       url: `${BASE}/contact`,
+    },
+    {
+      changeFrequency: "monthly",
+      lastModified,
+      priority: 0.7,
+      url: `${BASE}/inside-call`,
     },
     {
       changeFrequency: "monthly",

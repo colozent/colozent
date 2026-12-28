@@ -1,4 +1,10 @@
+"use client";
+
 import { ArrowUpRight, Mail, Radio } from "lucide-react";
+
+import Link from "next/link";
+
+import { useSectionNav } from "@/components/section-link";
 
 import { LogoMark } from "./primitives";
 
@@ -6,9 +12,9 @@ const groups = [
   {
     links: [
       ["Platform", "/#platform"],
-      ["Inside a call", "/#inside-call"],
-      ["Free demo", "/#demo"],
-      ["Languages", "/#languages"],
+      ["Inside a call", "/inside-call"],
+      ["Free demo", "/demo"],
+      ["Cost calculator", "/calculator"],
     ],
     title: "Product",
   },
@@ -98,6 +104,7 @@ const SocialIcon = ({ platform }: { platform: string }) => {
 };
 
 export default function Footer() {
+  const navigateToSection = useSectionNav();
   return (
     <footer className="px-5 pb-6 sm:px-8">
       <div className="bg-midnight-ink relative mx-auto flex min-h-[590px] max-w-[1440px] flex-col justify-between overflow-hidden rounded-[44px] p-8 text-white sm:p-12 lg:p-20">
@@ -154,18 +161,39 @@ export default function Footer() {
                   {group.title}
                 </div>
                 <div className="mt-6 space-y-4">
-                  {group.links.map(([label, href]) => (
-                    <a
-                      key={label}
-                      href={href}
-                      target={href.startsWith("http") ? "_blank" : undefined}
-                      rel={href.startsWith("http") ? "noreferrer" : undefined}
-                      className="group flex w-fit items-center gap-1.5 text-sm text-white/78 transition-colors hover:text-white"
-                    >
-                      {label}
-                      <ArrowUpRight className="h-3 w-3 opacity-0 transition-all group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:opacity-100" />
-                    </a>
-                  ))}
+                  {group.links.map(([label, href]) => {
+                    const inner = (
+                      <>
+                        {label}
+                        <ArrowUpRight className="h-3 w-3 opacity-0 transition-all group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:opacity-100" />
+                      </>
+                    );
+                    const className =
+                      "group flex w-fit items-center gap-1.5 text-sm text-white/78 transition-colors hover:text-white";
+                    if (href.startsWith("/#")) {
+                      return (
+                        <a
+                          key={label}
+                          href={href}
+                          onClick={navigateToSection(href.slice(2))}
+                          className={className}
+                        >
+                          {inner}
+                        </a>
+                      );
+                    }
+                    return (
+                      <Link
+                        key={label}
+                        href={href}
+                        target={href.startsWith("http") ? "_blank" : undefined}
+                        rel={href.startsWith("http") ? "noreferrer" : undefined}
+                        className={className}
+                      >
+                        {inner}
+                      </Link>
+                    );
+                  })}
                 </div>
               </div>
             ))}
