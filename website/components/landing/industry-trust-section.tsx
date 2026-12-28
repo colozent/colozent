@@ -61,7 +61,7 @@ export default function IndustryTrustSection() {
   // }[industry];
   // const Icon = data.icon;
   // return (
-  //   <section className="px-5 py-14 sm:px-8 sm:py-16 lg:py-20">
+  //   <section className="px-5 py-8 sm:px-8 sm:py-10 lg:py-12">
   //     <div className="mx-auto max-w-[1440px]">
   //       <div className="grid gap-5 lg:grid-cols-[1.12fr_.88fr]">
   //         <div className="bg-fog overflow-hidden rounded-[36px] p-7 sm:p-10">

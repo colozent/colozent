@@ -109,7 +109,7 @@ export default function LanguagesIndustries() {
   };
 
   return (
-    <section id="languages" className="px-5 py-14 sm:px-8 sm:py-16 lg:py-20">
+    <section id="languages" className="px-5 py-8 sm:px-8 sm:py-10 lg:py-12">
       <div className="mx-auto max-w-360">
         <div className="grid gap-8 lg:grid-cols-[.82fr_1.18fr] lg:items-end">
           <motion.div

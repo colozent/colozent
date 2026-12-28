@@ -62,7 +62,7 @@ export default function Hero() {
   };
 
   return (
-    <section id="top" className="px-4 pt-22 pb-14 sm:px-6 sm:pt-24 sm:pb-16">
+    <section id="top" className="px-4 pt-22 pb-8 sm:px-6 sm:pt-24 sm:pb-10">
       <motion.div
         initial={{ opacity: 0, scale: 0.985, y: 24 }}
         animate={{ opacity: 1, scale: 1, y: 0 }}

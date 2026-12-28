@@ -10,15 +10,15 @@ import {
 import Image from 'next/image';
 
 const providers = [
-  { logo: '/images/providers/openai.png', name: 'OpenAI', rate: '₹7.20/min' },
-  { logo: '/images/providers/gemini.png', name: 'Gemini', rate: '₹5.80/min' },
-  { logo: '/images/providers/grok.png', name: 'Groq', rate: '₹4.90/min' },
-  { logo: '/images/providers/sarvam.png', name: 'Sarvam', rate: '₹6.40/min' },
+  { logo: '/images/providers/openai.png', name: 'OpenAI', rate: 'from ₹5.20/min' },
+  { logo: '/images/providers/gemini.png', name: 'Gemini', rate: 'from ₹4.60/min' },
+  { logo: '/images/providers/grok.png', name: 'Groq', rate: 'from ₹4.50/min' },
+  { logo: '/images/providers/sarvam.png', name: 'Sarvam', rate: 'from ₹4.30/min' },
 ];
 
 export default function ProvidersSection() {
   return (
-    <section className="px-5 py-14 sm:px-8 sm:py-16 lg:py-20">
+    <section className="px-5 py-8 sm:px-8 sm:py-10 lg:py-12">
       <div className="bg-brand-tint rounded-featured mx-auto max-w-[1440px] overflow-hidden p-7 sm:p-12 lg:p-16">
         <div className="grid gap-14 lg:grid-cols-[.9fr_1.1fr] lg:items-center">
           <div>
@@ -30,7 +30,9 @@ export default function ProvidersSection() {
             </h2>
             <p className="text-graphite mt-6 max-w-[560px] text-base leading-7 sm:text-lg">
               Select one model for each agent based on language quality,
-              response needs, and cost per minute.
+              response needs, and cost per minute. Indicative all-inclusive
+              call rates — the calculator below breaks down the raw STT, LLM
+              and TTS model rates in INR.
             </p>
             <div className="mt-9 grid gap-3 sm:grid-cols-3">
               {[

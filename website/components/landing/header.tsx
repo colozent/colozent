@@ -3,12 +3,12 @@
 import { AnimatePresence, motion } from "framer-motion";
 import {
   ArrowUpRight,
-  AudioLines,
   BadgeIndianRupee,
   Headphones,
   Languages,
   Menu,
   MessageCircle,
+  MessageSquare,
   Sparkles,
   UserRound,
   X,
@@ -19,7 +19,7 @@ import { ArrowButton, LogoMark } from "./primitives";
 
 const links = [
   { href: "/about", icon: UserRound, label: "About" },
-  { href: "/#agents", icon: AudioLines, label: "Voices" },
+  { href: "/#inside-call", icon: MessageSquare, label: "Inside a call" },
   { href: "/#demo", icon: Headphones, label: "Free demo" },
   { href: "/#languages", icon: Languages, label: "Languages" },
   { href: "/pricing", icon: BadgeIndianRupee, label: "Pricing" },

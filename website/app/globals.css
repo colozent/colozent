@@ -226,6 +226,64 @@
   }
 }
 
+/* Horizontal volume-style range slider (cost calculator) */
+.range-brand {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 8px;
+  border-radius: 9999px;
+  background: linear-gradient(
+    90deg,
+    var(--brand) var(--fill, 50%),
+    var(--mist) var(--fill, 50%)
+  );
+  cursor: pointer;
+}
+
+.range-brand::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 22px;
+  width: 22px;
+  border-radius: 50%;
+  background: #fff;
+  border: 6px solid var(--brand);
+  box-shadow: 0 4px 14px rgb(215 20 26 / 35%);
+  cursor: grab;
+  transition: transform 0.15s ease;
+}
+
+.range-brand::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+.range-brand::-moz-range-thumb {
+  height: 22px;
+  width: 22px;
+  border-radius: 50%;
+  background: #fff;
+  border: 6px solid var(--brand);
+  box-shadow: 0 4px 14px rgb(215 20 26 / 35%);
+  cursor: grab;
+}
+
+/* Floating WhatsApp button pulse */
+@keyframes wa-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgb(37 211 102 / 40%);
+  }
+  70% {
+    box-shadow: 0 0 0 18px rgb(37 211 102 / 0%);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgb(37 211 102 / 0%);
+  }
+}
+
+.wa-pulse {
+  animation: wa-pulse 2.6s ease-out infinite;
+}
+
 /* Brand gradient headline treatment */
 .text-gradient-brand {
   background: linear-gradient(

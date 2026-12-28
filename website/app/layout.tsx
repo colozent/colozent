@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 
+import FloatingContact from "@/components/floating-contact";
+
 import "./globals.css";
 
 // Self-hosted variable font (vendored, OFL-1.1): no third-party requests,
@@ -86,7 +88,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={`${sora.className} ${sora.variable}`}>{children}</body>
+      <body className={`${sora.className} ${sora.variable}`}>
+        {children}
+        <FloatingContact />
+      </body>
     </html>
   );
 }

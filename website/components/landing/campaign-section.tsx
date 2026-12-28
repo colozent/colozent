@@ -8,7 +8,7 @@ import { ArrowButton, SectionHeading } from './primitives';
 
 export default function CampaignSection() {
   return (
-    <section id="campaigns" className="px-5 py-14 sm:px-8 sm:py-16 lg:py-20">
+    <section id="campaigns" className="px-5 py-8 sm:px-8 sm:py-10 lg:py-12">
       <div className="mx-auto max-w-[1440px]">
         <div className="flex flex-col justify-between gap-7 lg:flex-row lg:items-end">
           <SectionHeading

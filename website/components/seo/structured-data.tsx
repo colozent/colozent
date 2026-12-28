@@ -47,7 +47,7 @@ export default function StructuredData() {
       "Inbound AI voice agent for support, reception and appointments",
       "Outbound AI calling campaigns and reminders",
       "Multilingual voice agents in 11+ languages",
-      "Usage-based pay-per-minute wallet billing",
+      "Transparent INR cost calculator with monthly service plans",
       "Call recordings and conversation review",
     ],
     name: "Colozent AI Voice Agents",

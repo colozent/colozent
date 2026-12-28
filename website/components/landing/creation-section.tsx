@@ -17,7 +17,7 @@ const reveal = {
 };
 export default function CreationSection() {
   return (
-    <section id="platform" className="px-5 py-14 sm:px-8 sm:py-16 lg:py-20">
+    <section id="platform" className="px-5 py-8 sm:px-8 sm:py-10 lg:py-12">
       <motion.div
         initial="hidden"
         whileInView="visible"
