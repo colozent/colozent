@@ -1,3 +1,5 @@
+import path from "node:path";
+
 import nodemailer from "nodemailer";
 
 import {
@@ -51,6 +53,29 @@ const escapeHtml = (value: string) =>
 
 const nl2br = (value: string) => escapeHtml(value).replace(/\n/g, "<br />");
 
+/** The exact logo files the website uses, embedded so mails never depend
+ *  on the public site being up (works in Gmail/Outlook via cid:). */
+function brandAttachments() {
+  const publicDir = path.join(process.cwd(), "public");
+  return [
+    {
+      cid: "colozent-mark",
+      filename: "logo-mark.png",
+      path: path.join(publicDir, "logo-mark.png"),
+    },
+    {
+      cid: "colozent-wordmark",
+      filename: "logo-wordmark.png",
+      path: path.join(publicDir, "logo-wordmark.png"),
+    },
+    {
+      cid: "colozent-wordmark-white",
+      filename: "logo-wordmark-white.png",
+      path: path.join(publicDir, "logo-wordmark-white.png"),
+    },
+  ];
+}
+
 /** Branded shell shared by every outgoing mail: logo header + dark footer. */
 function layout(intro: string, inner: string, cta: string, ctaHref: string) {
   return `<!doctype html>
@@ -65,7 +90,14 @@ function layout(intro: string, inner: string, cta: string, ctaHref: string) {
                 <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
                   <tr>
                     <td>
-                      <img src="${SITE_URL}/logo-wordmark.png" alt="Colozent" width="168" height="36" style="display:block;height:36px;width:auto;" />
+                      <table role="presentation" cellpadding="0" cellspacing="0"><tr>
+                        <td style="padding-right:10px;">
+                          <img src="cid:colozent-mark" alt="" width="38" height="40" style="display:block;height:40px;width:38px;" />
+                        </td>
+                        <td>
+                          <img src="cid:colozent-wordmark" alt="Colozent" width="160" height="17" style="display:block;height:17px;width:160px;" />
+                        </td>
+                      </tr></table>
                     </td>
                     <td align="right" style="color:#a5988f;font-size:11px;letter-spacing:1px;text-transform:uppercase;">AI Voice Agents</td>
                   </tr>
@@ -88,7 +120,7 @@ function layout(intro: string, inner: string, cta: string, ctaHref: string) {
             </tr>
             <tr>
               <td style="background:#141011;padding:24px 32px;color:#ffffff;">
-                <p style="margin:0;font-size:13px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;color:#ffb800;">Colozent</p>
+                <img src="cid:colozent-wordmark-white" alt="Colozent" width="151" height="16" style="display:block;height:16px;width:151px;" />
                 <p style="margin:10px 0 0;font-size:12px;line-height:20px;color:rgba(255,255,255,.78);">
                   ${BUSINESS_ADDRESS_LINES.map(escapeHtml).join(", ")}<br />
                   <a href="mailto:${SALES_EMAIL}" style="color:#ffffff;text-decoration:none;">${SALES_EMAIL}</a> ·
@@ -138,6 +170,7 @@ export async function sendLeadEmail(lead: ContactLead) {
   ].join("\n");
 
   await transporter().sendMail({
+    attachments: brandAttachments(),
     from: `"Colozent Website" <${process.env.SMTP_USER}>`,
     html,
     replyTo: lead.email,
@@ -171,6 +204,7 @@ export async function sendConfirmationEmail(lead: ContactLead) {
   ].join("\n");
 
   await transporter().sendMail({
+    attachments: brandAttachments(),
     from: `"Colozent" <${process.env.SMTP_USER}>`,
     html,
     replyTo: process.env.SALES_EMAIL || SALES_EMAIL,
