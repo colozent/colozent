@@ -1,6 +1,6 @@
 import path from "node:path";
 
-import nodemailer from "nodemailer";
+import nodemailer, { type SendMailOptions } from "nodemailer";
 
 import {
   BUSINESS_ADDRESS_LINES,
@@ -31,16 +31,47 @@ export function isMailConfigured() {
   );
 }
 
-function transporter() {
+function transporter(port: number) {
   return nodemailer.createTransport({
     auth: {
       pass: process.env.SMTP_PASS,
       user: process.env.SMTP_USER,
     },
+    connectionTimeout: 8000,
+    greetingTimeout: 8000,
     host: process.env.SMTP_HOST,
-    port: Number(process.env.SMTP_PORT || 465),
-    secure: Number(process.env.SMTP_PORT || 465) === 465,
+    port,
+    secure: port === 465,
+    socketTimeout: 12000,
   });
+}
+
+const NETWORK_ERRORS = new Set([
+  "ECONNREFUSED",
+  "ECONNRESET",
+  "ETIMEDOUT",
+  "ESOCKET",
+  "EAI_AGAIN",
+  "ENOTFOUND",
+]);
+
+/** Sends via the configured port; if the network blocks it, retries once
+ *  on the alternate port (465 SSL <-> 587 STARTTLS). */
+async function sendWithFallback(mail: SendMailOptions) {
+  const configured = Number(process.env.SMTP_PORT || 465);
+  const ports = configured === 465 ? [465, 587] : [configured, 465];
+  let lastError: unknown;
+  for (const port of ports) {
+    try {
+      return await transporter(port).sendMail(mail);
+    } catch (error) {
+      lastError = error;
+      const code = (error as { code?: string }).code;
+      if (!code || !NETWORK_ERRORS.has(code)) throw error;
+      console.error(`[mail] port ${port} failed (${code}), trying fallback…`);
+    }
+  }
+  throw lastError;
 }
 
 const escapeHtml = (value: string) =>
@@ -169,7 +200,7 @@ export async function sendLeadEmail(lead: ContactLead) {
     `Received: ${receivedAt} IST`,
   ].join("\n");
 
-  await transporter().sendMail({
+  await sendWithFallback({
     attachments: brandAttachments(),
     from: `"Colozent Website" <${process.env.SMTP_USER}>`,
     html,
@@ -203,7 +234,7 @@ export async function sendConfirmationEmail(lead: ContactLead) {
     `Demo: ${SITE_URL}/demo · Calculator: ${SITE_URL}/calculator · WhatsApp: +91 90196 77359`,
   ].join("\n");
 
-  await transporter().sendMail({
+  await sendWithFallback({
     attachments: brandAttachments(),
     from: `"Colozent" <${process.env.SMTP_USER}>`,
     html,

@@ -65,7 +65,7 @@ async function submitContactForm(
 ) {
 
   const controller = new AbortController();
-  const timeout = window.setTimeout(() => controller.abort(), 15000);
+  const timeout = window.setTimeout(() => controller.abort(), 30000);
   try {
     const url = API_BASE_URL ? `${API_BASE_URL}/api/contact` : "/api/contact";
     const response = await fetch(url, {
@@ -176,7 +176,7 @@ export default function ContactForm() {
         type: "error",
         message:
           error.name === "AbortError"
-            ? "The request timed out. Please try again."
+            ? "The request timed out. Please try again — or WhatsApp us at +91 90196 77359."
             : error.message,
       });
     } finally {

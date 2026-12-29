@@ -85,19 +85,17 @@ export async function POST(request: Request) {
     return NextResponse.json(
       {
         message:
-          "We could not send your enquiry right now. Please WhatsApp or call us — +91 90196 77359.",
+          "Our mail server could not be reached right now. Please try again in a minute, or WhatsApp / call us — +91 90196 77359.",
       },
       { status: 502 },
     );
   }
 
-  try {
-    await sendConfirmationEmail(lead);
-  } catch (error) {
-    // The lead already reached sales@ — confirmation failure must not
-    // make the visitor resubmit and duplicate the lead.
+  // The lead already reached sales@ — the visitor's confirmation is sent
+  // in the background so the form answers fast and never duplicates leads.
+  void sendConfirmationEmail(lead).catch((error) => {
     console.error("[contact] confirmation mail failed:", error);
-  }
+  });
 
   return NextResponse.json({
     message:
