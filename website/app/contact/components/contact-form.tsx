@@ -60,13 +60,15 @@ function validateForm(fields: ContactFields) {
   }, {});
 }
 
-async function submitContactForm(payload: ContactFields) {
-  if (!API_BASE_URL) throw new Error("Contact API is not configured.");
+async function submitContactForm(
+  payload: ContactFields & { website?: string },
+) {
 
   const controller = new AbortController();
   const timeout = window.setTimeout(() => controller.abort(), 15000);
   try {
-    const response = await fetch(`${API_BASE_URL}/api/contact`, {
+    const url = API_BASE_URL ? `${API_BASE_URL}/api/contact` : "/api/contact";
+    const response = await fetch(url, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -149,11 +151,13 @@ export default function ContactForm() {
     setSubmitting(true);
     setStatus(null);
     try {
+      const honeypot = new FormData(event.currentTarget).get("website");
       const result = await submitContactForm({
         name: fields.name.trim(),
         phone: fields.phone.trim(),
         email: fields.email.trim().toLowerCase(),
         message: fields.message.trim(),
+        website: typeof honeypot === "string" ? honeypot : "",
       });
       setFields(initialFields);
       setTouched({});
@@ -189,6 +193,15 @@ export default function ContactForm() {
       noValidate
       className="mt-8 rounded-[28px] bg-white p-5 text-midnight-ink sm:p-7"
     >
+      {/* honeypot — humans never see or fill this */}
+      <input
+        name="website"
+        type="text"
+        tabIndex={-1}
+        autoComplete="off"
+        aria-hidden="true"
+        className="hidden"
+      />
       <div className="grid gap-4 sm:grid-cols-2">
         <label className="text-xs font-semibold text-graphite">
           Name
