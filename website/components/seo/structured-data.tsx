@@ -14,12 +14,12 @@ export default function StructuredData() {
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "sales",
-      email: "info@colozent.com",
+      email: "sales@colozent.com",
       url: `${BASE}/contact`,
     },
     description:
       "Colozent builds multilingual AI voice agents for inbound and outbound business calls.",
-    email: "info@colozent.com",
+    email: "sales@colozent.com",
     logo: `${BASE}/logo-mark.png`,
     name: "Colozent",
     sameAs: ["https://www.linkedin.com/company/colozent/"],

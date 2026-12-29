@@ -6,6 +6,8 @@ import { Mail, MessageSquare } from "lucide-react";
 import Footer from "@/components/landing/footer";
 import Header from "@/components/landing/header";
 
+import { SALES_EMAIL } from "@/content/site-contact";
+
 import ContactForm from "./contact-form";
 
 export default function ContactPageContent() {
@@ -46,7 +48,7 @@ export default function ContactPageContent() {
             </div>
 
             <a
-              href="mailto:info@colozent.com"
+              href={`mailto:${SALES_EMAIL}`}
               className="group border-mist hover:border-gold-soft mt-10 inline-flex items-center gap-4 rounded-[22px] border bg-white/80 p-4 pr-6 shadow-[0_16px_45px_rgba(70,25,25,.07)] backdrop-blur transition-all hover:-translate-y-1"
             >
               <span className="bg-brand-tint text-brand grid h-11 w-11 place-items-center rounded-2xl">
@@ -57,7 +59,7 @@ export default function ContactPageContent() {
                   Email
                 </span>
                 <span className="mt-1 block text-sm font-semibold">
-                  info@colozent.com
+                  {SALES_EMAIL}
                 </span>
               </span>
             </a>

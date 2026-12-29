@@ -1,6 +1,13 @@
 "use client";
 
-import { ArrowUpRight, Mail, Radio } from "lucide-react";
+import { ArrowUpRight, Mail, MapPin, Radio } from "lucide-react";
+
+import {
+  BUSINESS_ADDRESS_LINES,
+  GOOGLE_MAPS_EMBED,
+  GOOGLE_MAPS_LINK,
+  SALES_EMAIL,
+} from "@/content/site-contact";
 
 import Link from "next/link";
 
@@ -119,13 +126,47 @@ export default function Footer() {
               multilingual business operations.
             </p>
             <a
-              href="mailto:info@colozent.com"
+              href={`mailto:${SALES_EMAIL}`}
               className="group mt-7 inline-flex items-center gap-3 rounded-full border border-white/12 bg-white/[.055] px-5 py-3 text-sm font-semibold transition-colors hover:bg-white/10"
             >
               <Mail className="text-gold-soft h-4 w-4" />
-              info@colozent.com
+              {SALES_EMAIL}
               <ArrowUpRight className="h-3.5 w-3.5 text-white/75 transition-all group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white" />
             </a>
+            <div className="mt-8">
+              <div className="text-[11px] font-bold tracking-[.14em] text-white/75 uppercase">
+                Visit us
+              </div>
+              <p className="mt-3 text-sm leading-6 text-white/78">
+                {BUSINESS_ADDRESS_LINES.map((line) => (
+                  <span key={line} className="block">
+                    {line}
+                  </span>
+                ))}
+              </p>
+              <a
+                href={GOOGLE_MAPS_LINK}
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Open Colozent office location in Google Maps"
+                className="group relative mt-4 block max-w-[380px]"
+              >
+                <span className="border-white/12 block overflow-hidden rounded-[24px] border bg-white shadow-[0_16px_40px_rgba(0,0,0,.25)] transition-shadow group-hover:shadow-[0_20px_50px_rgba(0,0,0,.35)]">
+                  <iframe
+                    title="Colozent office location — Google Maps"
+                    src={GOOGLE_MAPS_EMBED}
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    className="pointer-events-none block h-40 w-full rounded-[24px] border-0"
+                  />
+                </span>
+                <span className="bg-midnight-ink/85 absolute inset-x-0 bottom-0 flex items-center gap-2 rounded-b-[24px] px-4 py-2.5 text-xs font-semibold text-white backdrop-blur">
+                  <MapPin className="text-gold h-3.5 w-3.5" />
+                  Open in Google Maps
+                  <ArrowUpRight className="h-3 w-3 transition-all group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                </span>
+              </a>
+            </div>
             <div className="mt-8 flex flex-wrap gap-2.5">
               {socials.map((social) => (
                 <a
