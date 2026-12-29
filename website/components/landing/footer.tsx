@@ -149,16 +149,18 @@ export default function Footer() {
                 target="_blank"
                 rel="noreferrer"
                 aria-label="Open Colozent office location in Google Maps"
-                className="group border-white/12 relative mt-4 block max-w-[380px] overflow-hidden rounded-[22px] border"
+                className="group relative mt-4 block max-w-[380px]"
               >
-                <iframe
-                  title="Colozent office location — Google Maps"
-                  src={GOOGLE_MAPS_EMBED}
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  className="pointer-events-none h-40 w-full border-0 transition-transform duration-500 group-hover:scale-[1.04]"
-                />
-                <span className="bg-midnight-ink/85 absolute inset-x-0 bottom-0 flex items-center gap-2 px-4 py-2.5 text-xs font-semibold text-white backdrop-blur">
+                <span className="border-white/12 block overflow-hidden rounded-[24px] border bg-white shadow-[0_16px_40px_rgba(0,0,0,.25)] transition-shadow group-hover:shadow-[0_20px_50px_rgba(0,0,0,.35)]">
+                  <iframe
+                    title="Colozent office location — Google Maps"
+                    src={GOOGLE_MAPS_EMBED}
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    className="pointer-events-none block h-40 w-full rounded-[24px] border-0"
+                  />
+                </span>
+                <span className="bg-midnight-ink/85 absolute inset-x-0 bottom-0 flex items-center gap-2 rounded-b-[24px] px-4 py-2.5 text-xs font-semibold text-white backdrop-blur">
                   <MapPin className="text-gold h-3.5 w-3.5" />
                   Open in Google Maps
                   <ArrowUpRight className="h-3 w-3 transition-all group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
